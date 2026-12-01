@@ -55,7 +55,7 @@
 		<Squadron_Capacity>15</Squadron_Capacity>
 		<Transport_Capacity>12</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>3720</Build_Cost_Credits>
+		<Build_Cost_Credits>3150</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>3600</AI_Combat_Power>
 		<Build_Time_Seconds>40</Build_Time_Seconds>
@@ -164,7 +164,7 @@
 		<Score_Cost_Credits> 2250</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3720</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>3150</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>25</Tactical_Build_Time_Seconds>
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
 		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
@@ -187,6 +187,8 @@
 
 	<SpaceUnit Name="Pentastar_Munificent">
 		<Variant_Of_Existing_Type>Munificent</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>5025</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>5025</Build_Cost_Credits>
 		<Affiliation>Pentastar</Affiliation>
 		<Tech_Level>0</Tech_Level>
 		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 2</Starting_Spawned_Units_Tech_0>

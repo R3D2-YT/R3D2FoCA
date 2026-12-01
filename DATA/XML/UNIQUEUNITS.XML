@@ -30,7 +30,6 @@
 		<HardPoints> 
 			HP_Star_Destroyer_00,
 			HP_Star_Destroyer_01,
-			HP_Star_Destroyer_02,
 			HP_Star_Destroyer_03,
 			HP_Star_Destroyer_04,
 			HP_Star_Destroyer_05,
@@ -90,7 +89,7 @@
 	  
 		<AI_Combat_Power>4000</AI_Combat_Power>
 		<Score_Cost_Credits> 50000 </Score_Cost_Credits>
-        <Build_Cost_Credits>5000</Build_Cost_Credits>
+        <Build_Cost_Credits>19500</Build_Cost_Credits>
 		<CategoryMask> Capital | SpaceHero | AntiFrigate </CategoryMask>
 		<Population_Value>4</Population_Value>
 
@@ -99,7 +98,7 @@
 		<Can_Be_Neutralized_By_Minor_Heroes>No</Can_Be_Neutralized_By_Minor_Heroes>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>5800</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>19500</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>40</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -434,7 +433,7 @@
 		<GUI_Bracket_Height>500</GUI_Bracket_Height>
 		<GUI_Bracket_Size>2</GUI_Bracket_Size>
 
-		<Build_Cost_Credits>5000</Build_Cost_Credits>
+		<Build_Cost_Credits>10445</Build_Cost_Credits>
 
 		<MovementClass> Space </MovementClass>
 		<Space_Layer> Capital </Space_Layer>
@@ -516,7 +515,7 @@
 		<Can_Be_Neutralized_By_Minor_Heroes>No</Can_Be_Neutralized_By_Minor_Heroes>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>5300</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>10445</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>38</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -1423,7 +1422,7 @@
 		<Scale_Factor>0.5</Scale_Factor>
 		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
 
-		<Build_Cost_Credits>3000</Build_Cost_Credits>
+		<Build_Cost_Credits>2185</Build_Cost_Credits>
 
         <Ranking_In_Category>3</Ranking_In_Category>
 		<Max_Speed>4.90</Max_Speed>
@@ -1566,7 +1565,7 @@
 		</Unit_Abilities_Data>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3000</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>4500</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>30</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>

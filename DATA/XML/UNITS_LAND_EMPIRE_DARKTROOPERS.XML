@@ -947,7 +947,7 @@
 		<Damage>70</Damage>
 		<Ship_Class>capital</Ship_Class>
 		<Squadron_Capacity>40</Squadron_Capacity>
-		<Build_Cost_Credits>6000</Build_Cost_Credits>
+		<Build_Cost_Credits>7795</Build_Cost_Credits>
 		<AI_Combat_Power>4800</AI_Combat_Power>
 		<Build_Time_Seconds>100</Build_Time_Seconds>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>

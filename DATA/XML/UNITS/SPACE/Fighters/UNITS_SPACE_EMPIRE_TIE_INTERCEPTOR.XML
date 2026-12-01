@@ -171,7 +171,7 @@
 		<Damage>25</Damage>
 		<Affiliation>Empire</Affiliation>
 		<Political_Control>0</Political_Control>
-		<Build_Cost_Credits>375</Build_Cost_Credits>
+		<Build_Cost_Credits>535</Build_Cost_Credits>
 		<Build_Time_Seconds>15</Build_Time_Seconds>
 		<Build_Tab_Space_Units>No</Build_Tab_Space_Units>
 		<Tech_Level>4</Tech_Level>
@@ -217,7 +217,7 @@
 		</Unit_Abilities_Data>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>550</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>785</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>15</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -237,6 +237,8 @@
 
 	<Squadron Name="181st_Interceptor_Squadron">
 		<Variant_Of_Existing_Type>TIE_Interceptor_Squadron</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>975</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>665</Build_Cost_Credits>
 		<Tech_Level>99</Tech_Level>
 		<Tactical_Health>100</Tactical_Health>
 		<Icon_Name>I_BUTTON_181ST.tga</Icon_Name>

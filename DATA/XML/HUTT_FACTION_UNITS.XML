@@ -696,6 +696,8 @@
 
 	<SpaceUnit Name="Hutt_Refurbished_Venator">
 		<Variant_Of_Existing_Type>Venator_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>8325</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>8325</Build_Cost_Credits>
 		<Tech_Level>99</Tech_Level>
 		<Starting_Spawned_Units_Tech_0>Hutt_VWing_Squadron, 4</Starting_Spawned_Units_Tech_0>
 		<Reserve_Spawned_Units_Tech_0>Hutt_VWing_Squadron, 12</Reserve_Spawned_Units_Tech_0>

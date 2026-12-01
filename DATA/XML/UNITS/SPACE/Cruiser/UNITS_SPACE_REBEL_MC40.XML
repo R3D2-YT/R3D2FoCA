@@ -58,7 +58,7 @@
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
 		<Required_Planets></Required_Planets>
-		<Build_Cost_Credits>3305</Build_Cost_Credits>
+		<Build_Cost_Credits>4180</Build_Cost_Credits>
 		<Build_Time_Seconds>40</Build_Time_Seconds>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
 
@@ -153,7 +153,7 @@
 		<Score_Cost_Credits> 2500</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3305</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>4180</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>40</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>

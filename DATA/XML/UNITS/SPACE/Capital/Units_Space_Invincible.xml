@@ -60,7 +60,7 @@
 		<!--<Political_Control>1</Political_Control>-->
 		<Political_Faction>Empire</Political_Faction>
 		<Squadron_Capacity>40</Squadron_Capacity>
-		<Build_Cost_Credits>5500</Build_Cost_Credits>
+		<Build_Cost_Credits>10125</Build_Cost_Credits>
 		<Piracy_Value_Credits>250</Piracy_Value_Credits>
 		<AI_Combat_Power>3800</AI_Combat_Power>
 		<Build_Time_Seconds>90</Build_Time_Seconds>
@@ -87,7 +87,6 @@
 			HP_Invincible_05,
 			HP_Invincible_06,
 			HP_Invincible_07,
-			HP_Invincible_08,
 			HP_Invincible_09,
 			HP_Invincible_10,
 			HP_Invincible_11,
@@ -186,7 +185,7 @@
 		<Score_Cost_Credits> 45000</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>5000</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>10125</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>35</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -197,6 +196,8 @@
 	
 	<SpaceUnit Name="Invincible_U">
 		<Variant_Of_Existing_Type>Invincible</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>11390</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>11390</Build_Cost_Credits>
 		<Encyclopedia_Good_Against> Ton_Falk_Carrier_No_Fighters Quasar_Carrier R_Dreadnought </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-Wing TIE_Bomber Star_Destroyer_E_No_Fighters </Encyclopedia_Vulnerable_To>
 		<Required_Special_Structures>Tier_III_Shipyard, Rendili</Required_Special_Structures>
@@ -210,6 +211,8 @@
 
 	<SpaceUnit Name="Invincible_E">
 		<Variant_Of_Existing_Type>Invincible</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>11815</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>11815</Build_Cost_Credits>
 		<Encyclopedia_Good_Against> Ton_Falk_Carrier_No_Fighters Quasar_Carrier R_Dreadnought </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-Wing TIE_Bomber Star_Destroyer_E_No_Fighters </Encyclopedia_Vulnerable_To>
 		<Required_Special_Structures>Tier_III_Shipyard, Rendili</Required_Special_Structures>
@@ -223,6 +226,8 @@
 
 	<SpaceUnit Name="Invincible_R">
 		<Variant_Of_Existing_Type>Invincible</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>11390</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>11390</Build_Cost_Credits>
 		<Encyclopedia_Good_Against> Ton_Falk_Carrier_No_Fighters Quasar_Carrier R_Dreadnought </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-Wing TIE_Bomber Star_Destroyer_E_No_Fighters </Encyclopedia_Vulnerable_To>
 		<Required_Special_Structures>Tier_III_Shipyard, Rendili</Required_Special_Structures>

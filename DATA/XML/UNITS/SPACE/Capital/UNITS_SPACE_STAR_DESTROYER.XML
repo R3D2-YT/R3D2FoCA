@@ -27,11 +27,11 @@
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Special_Structures></Required_Special_Structures>
 		<Required_Planets></Required_Planets>
-		<Build_Cost_Credits>6865</Build_Cost_Credits>
+		<Build_Cost_Credits>15585</Build_Cost_Credits>
 		<Build_Time_Seconds>60</Build_Time_Seconds>
 		<Tactical_Bribe_Cost>4000</Tactical_Bribe_Cost>
 		<Score_Cost_Credits> 45000</Score_Cost_Credits>
-		<Tactical_Build_Cost_Multiplayer>6865</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>15585</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>35</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -43,7 +43,6 @@
 		<HardPoints> 
 			HP_Star_Destroyer_00,
 			HP_Star_Destroyer_01,
-			HP_Star_Destroyer_02,
 			HP_Star_Destroyer_03,
 			HP_Star_Destroyer_04,
 			HP_Star_Destroyer_05,
@@ -210,6 +209,8 @@
 	<SpaceUnit Name="Star_Destroyer_E">
 
 		<Variant_Of_Existing_Type>Star_Destroyer_E_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>19155</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>19155</Build_Cost_Credits>
 
 		<!-- Info -->
 
@@ -252,6 +253,8 @@
 	<SpaceUnit Name="Star_Destroyer_ZeroCommand">
 
 		<Variant_Of_Existing_Type>Star_Destroyer_E_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>19155</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>19155</Build_Cost_Credits>
 
 		<!-- Info -->
 

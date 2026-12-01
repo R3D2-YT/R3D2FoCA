@@ -54,7 +54,7 @@
 		<Squadron_Capacity>15</Squadron_Capacity>
 		<Transport_Capacity>12</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>3230</Build_Cost_Credits>
+		<Build_Cost_Credits>2325</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>1600</AI_Combat_Power>
 		<Build_Time_Seconds>30</Build_Time_Seconds>
@@ -168,7 +168,7 @@
 		<Score_Cost_Credits> 2250</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>2400</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>2325</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>25</Tactical_Build_Time_Seconds>
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
 		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
@@ -179,6 +179,8 @@
 
 	<SpaceUnit Name="Strike">
 		<Variant_Of_Existing_Type>Genaric_Strike</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>3290</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>3290</Build_Cost_Credits>
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
 		<Affiliation>Empire</Affiliation>
 		<Required_Special_Structures>Tier_II_Shipyard, Loronar</Required_Special_Structures>
@@ -187,6 +189,8 @@
 
 	<SpaceUnit Name="Strike_Zero_Command">
 		<Variant_Of_Existing_Type>Genaric_Strike</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>3395</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>3395</Build_Cost_Credits>
 		<Starting_Spawned_Units_Tech_0>TIE_Brute_Squadron, 2</Starting_Spawned_Units_Tech_0>
 		<Affiliation>ZeroCommand</Affiliation>
 		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
@@ -195,6 +199,8 @@
 
 	<SpaceUnit Name="Strike_Pentastar">
 		<Variant_Of_Existing_Type>Genaric_Strike</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>3395</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>3395</Build_Cost_Credits>
 		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 2</Starting_Spawned_Units_Tech_0>
 		<Affiliation>Pentastar</Affiliation>
 		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>

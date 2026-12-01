@@ -55,7 +55,7 @@
 		<Squadron_Capacity>15</Squadron_Capacity>
 		<Transport_Capacity>12</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>3320</Build_Cost_Credits>
+		<Build_Cost_Credits>2845</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>3320</AI_Combat_Power>
 		<Build_Time_Seconds>30</Build_Time_Seconds>
@@ -169,7 +169,7 @@
 		<Score_Cost_Credits> 2250</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3400</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>2845</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>25</Tactical_Build_Time_Seconds>
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
 		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
@@ -180,6 +180,8 @@
 
 	<SpaceUnit Name="E_Dreadnought">
 		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>4535</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4535</Build_Cost_Credits>
 		<Affiliation>Empire</Affiliation>
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
 
@@ -191,6 +193,8 @@
 
 	<SpaceUnit Name="Pentastar_Dreadnought">
 		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>4720</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4720</Build_Cost_Credits>
 		<Affiliation>Pentastar</Affiliation>
 		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 2</Starting_Spawned_Units_Tech_0>
 
@@ -202,6 +206,8 @@
 
 	<SpaceUnit Name="Imperial_Support_Cruiser">
 		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>8450</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>8450</Build_Cost_Credits>
 		<Text_ID>TEXT_UNIT_ISC</Text_ID>
 		<Tech_Level>99</Tech_Level>
 		<Affiliation>Empire</Affiliation>

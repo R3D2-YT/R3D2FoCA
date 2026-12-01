@@ -43,6 +43,7 @@
 	<File>StarBases.xml</File>
 	<File>STARBASES_ZERO_COMMAND.xml</File>
 	<File>STARBASES_PENTASTAR.xml</File>
+	<File>STARBASES_ZSINJ.xml</File>
 	<File>STARBASES_INDEPENDANT.XML</File>
 
 	<File>Structures\Shipyards\Shipyards.xml</File>
@@ -262,4 +263,6 @@
 
 
 
+	<!-- Zsinj -->
+	<File>UNITS\Units_Zsinj.xml</File>
 </Game_Object_Files>

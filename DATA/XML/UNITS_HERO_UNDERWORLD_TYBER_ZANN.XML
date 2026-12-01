@@ -527,6 +527,7 @@
 	<UniqueUnit Name="The_Peacebringer">
 
 		<Variant_Of_Existing_Type>Krayt_Class_Destroyer</Variant_Of_Existing_Type>
+		<Build_Cost_Credits>12295</Build_Cost_Credits>
 
 		<Text_ID>TEXT_HERO_PEACEBRINGER</Text_ID>
 		<Encyclopedia_Text> TEXT_TOOLTIP_PEACEBRINGER </Encyclopedia_Text>
@@ -614,7 +615,7 @@
 		<Score_Cost_Credits> 50000 </Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>5800</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>12295</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>20</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>

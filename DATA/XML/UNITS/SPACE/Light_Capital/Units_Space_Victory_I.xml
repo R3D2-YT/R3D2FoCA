@@ -56,7 +56,7 @@
 		<Squadron_Capacity>15</Squadron_Capacity>
 		<Transport_Capacity>12</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>6120</Build_Cost_Credits>
+		<Build_Cost_Credits>6765</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>3800</AI_Combat_Power>
 		<Build_Time_Seconds>30</Build_Time_Seconds>
@@ -190,7 +190,7 @@
 		<Score_Cost_Credits> 2250</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3400</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>6765</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>25</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -201,6 +201,8 @@
 	
 	<SpaceUnit Name="Victory_Destroyer_I_E">
 		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>8455</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>8455</Build_Cost_Credits>
 		<Required_Special_Structures> Tier_II_Shipyard </Required_Special_Structures>
 		<Affiliation>Empire</Affiliation>
 		<Tech_Level>1</Tech_Level>
@@ -217,6 +219,8 @@
 
 	<SpaceUnit Name="Victory_Destroyer_I_ZeroCommand">
 		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>8635</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>8635</Build_Cost_Credits>
 		<Required_Special_Structures> Tier_II_Shipyard </Required_Special_Structures>
 		<Affiliation>ZeroCommand</Affiliation>
 		<Tech_Level>1</Tech_Level>
