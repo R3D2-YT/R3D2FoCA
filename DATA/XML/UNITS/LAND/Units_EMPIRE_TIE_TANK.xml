@@ -197,7 +197,7 @@
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>24</Damage>
 		<Autoresolve_Health>200</Autoresolve_Health>
-		<Affiliation>ZeroCommand, Zsinj</Affiliation>
+		<Affiliation>ZeroCommand, Zsinj, Maldrood, Eriadu, Independant</Affiliation>
 		<Build_Cost_Credits>750</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<Build_Time_Seconds>40</Build_Time_Seconds>

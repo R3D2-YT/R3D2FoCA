@@ -525,6 +525,7 @@
 	<!-- Tyber's Flagship  -->
 
 	<UniqueUnit Name="The_Peacebringer">
+		<Population_Value>6</Population_Value>
 
 		<Variant_Of_Existing_Type>Krayt_Class_Destroyer</Variant_Of_Existing_Type>
 		<Build_Cost_Credits>12295</Build_Cost_Credits>
@@ -568,10 +569,10 @@
 			HP_KRAYT_TURBOLASER_RIGHT_1,
 			HP_KRAYT_TURBOLASER_RIGHT_2,
 			HP_KRAYT_TURBOLASER_RIGHT_3,
-			HP_KRAYT_TRACTOR_DUMMY,
+			<!-- HP_KRAYT_TRACTOR_DUMMY: decorative, needs HP_trac_00_bone which the Aggressor models don't have -->
 			HP_KRAYT_ENGINES_1,
-			HP_KRAYT_ENGINES_2
-			HP_Krayt_Fighter_Bay_00,
+			HP_KRAYT_ENGINES_2,
+			HP_Krayt_Fighter_Bay_00
 		</HardPoints>
 
 		<SFXEvent_Select>Unit_Select_Tyber_Zann_Space</SFXEvent_Select>

@@ -177,6 +177,7 @@
 
 	<SpaceUnit Name="Ton_Falk_Carrier">
 		<Variant_Of_Existing_Type>Ton_Falk_Carrier_No_Fighters</Variant_Of_Existing_Type>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Tactical_Build_Cost_Multiplayer>5595</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>5595</Build_Cost_Credits>
 		<Tech_Level>1</Tech_Level>

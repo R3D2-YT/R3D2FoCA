@@ -4,6 +4,7 @@
 <Template>
 
     <SpaceUnit Name="Venator_Destroyer_No_Fighters">
+		<Population_Value>4</Population_Value>
 		<Text_ID>TEXT_UNIT_JEDI_CRUISER</Text_ID>
 		<Encyclopedia_Good_Against> Corellian_Corvette Corellian_Gunboat Crusader_Gunship </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-wing Skipray_Blastboat Calamari_Cruiser </Encyclopedia_Vulnerable_To>
@@ -179,7 +180,7 @@
 		<Tactical_Build_Cost_Multiplayer>9015</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>9015</Build_Cost_Credits>
 		<Icon_Name>i_button_jedi_cruiser_E.tga</Icon_Name>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Space_Model_Name>Venator_Empire.alo</Space_Model_Name>
 		
 		<Tech_Level>1</Tech_Level>
@@ -191,7 +192,7 @@
 		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 9</Reserve_Spawned_Units_Tech_0> 
 		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 5</Reserve_Spawned_Units_Tech_0> 
 		<SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
-		<Population_Value>6</Population_Value>
+		<Population_Value>4</Population_Value>
 		<Tactical_Build_Prerequisites>  </Tactical_Build_Prerequisites>
 		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
 		
@@ -214,7 +215,7 @@
 		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 9</Reserve_Spawned_Units_Tech_0> 
 		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 5</Reserve_Spawned_Units_Tech_0> 
 		<SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
-		<Population_Value>6</Population_Value>
+		<Population_Value>4</Population_Value>
 		<Tactical_Build_Prerequisites>  </Tactical_Build_Prerequisites>
 		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
 		
@@ -237,7 +238,7 @@
 		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 9</Reserve_Spawned_Units_Tech_0> 
 		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 5</Reserve_Spawned_Units_Tech_0> 
 		<SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
-		<Population_Value>3</Population_Value>
+		<Population_Value>4</Population_Value>
 		<Tactical_Build_Prerequisites>  </Tactical_Build_Prerequisites>
 		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
 		
@@ -293,7 +294,7 @@
 		<Tactical_Build_Time_Seconds>20</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
-		<Population_Value>3</Population_Value>
+		<Population_Value>4</Population_Value>
 		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->

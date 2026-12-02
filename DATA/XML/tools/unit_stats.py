@@ -140,6 +140,9 @@ def unit_row(u, units, hps, projs):
             WARN.append(f"{name}: hardpoint '{h}' not found in mod files")
             continue
         hp_health += num(first(hp, "Health", hps))
+        # Swap-weapons units (ROCKET_ATTACK) carry two loadouts; price the normal-mode one only.
+        if (first(hp, "Fire_When_In_Normal_Attack_Mode", hps) or "yes").strip().lower() in ("no", "false"):
+            continue
         d, dt = hardpoint_dps(hp, hps, projs, f"{name}/{h}")
         if d:
             wlist.append((dt, d))

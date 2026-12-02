@@ -175,14 +175,14 @@
 		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
-		<Population_Value>5</Population_Value>
+		<Population_Value>4</Population_Value>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Gladiator">
 		<Variant_Of_Existing_Type>Genaric_Gladiator</Variant_Of_Existing_Type>
 		<Tactical_Build_Cost_Multiplayer>4585</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4585</Build_Cost_Credits>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Independant</Affiliation>
 
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 1</Starting_Spawned_Units_Tech_0>
 		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>

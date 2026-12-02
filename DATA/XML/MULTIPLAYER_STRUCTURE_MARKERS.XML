@@ -118,7 +118,7 @@
 		<Text_ID>TEXT_ORBITAL_STATION_POSITION</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
-		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1 </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1, Skirmish_ZeroCommand_Star_Base_1, Skirmish_Pentastar_Star_Base_1, Skirmish_Zsinj_Star_Base_1, Skirmish_Maldrood_Star_Base_1, Skirmish_Eriadu_Star_Base_1 </Marker_For_Specific_Object_Type>
 		<Space_Model_Name>RB_STATION_01.ALO</Space_Model_Name>
 		<Land_Model_Name />
 		<Behavior>MARKER</Behavior>
@@ -292,7 +292,7 @@
 		<Text_ID>TEXT_ORBITAL_STATION_POSITION</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
-		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1 </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1, Skirmish_ZeroCommand_Star_Base_1, Skirmish_Pentastar_Star_Base_1, Skirmish_Zsinj_Star_Base_1, Skirmish_Maldrood_Star_Base_1, Skirmish_Eriadu_Star_Base_1 </Marker_For_Specific_Object_Type>
 		<Space_Model_Name>EB_STATION_01.ALO</Space_Model_Name>
 		<Land_Model_Name />
 		<Behavior>MARKER</Behavior>
@@ -473,7 +473,7 @@
 		<Text_ID>TEXT_ORBITAL_STATION_POSITION</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
-		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1 </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1, Skirmish_ZeroCommand_Star_Base_1, Skirmish_Pentastar_Star_Base_1, Skirmish_Zsinj_Star_Base_1, Skirmish_Maldrood_Star_Base_1, Skirmish_Eriadu_Star_Base_1 </Marker_For_Specific_Object_Type>
 		<Space_Model_Name>EB_STATION_01.ALO</Space_Model_Name>
 		<Land_Model_Name />
 		<Behavior>MARKER</Behavior>
@@ -654,7 +654,7 @@
 		<Text_ID>TEXT_ORBITAL_STATION_POSITION</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
-		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1 </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1, Skirmish_ZeroCommand_Star_Base_1, Skirmish_Pentastar_Star_Base_1, Skirmish_Zsinj_Star_Base_1, Skirmish_Maldrood_Star_Base_1, Skirmish_Eriadu_Star_Base_1 </Marker_For_Specific_Object_Type>
 		<Space_Model_Name>EB_STATION_01.ALO</Space_Model_Name>
 		<Land_Model_Name />
 		<Behavior>MARKER</Behavior>

@@ -1,0 +1,105 @@
+<?xml version="1.0"?>
+<!-- Resurgent battlecruiser (Resurgent.ALO), 2026-12-02. Empire Tier III battlecruiser, more powerful than an ISD
+     (between the Starhawk and the Praetor). Variant of the generic Star_Destroyer_E_No_Fighters (ISD voice lines, abilities,
+     sounds); registered after UNITS_SPACE_STAR_DESTROYER.XML. Hardpoints/HardPoints_Resurgent.xml.
+     Icon is the ISD's until a Resurgent icon exists. One starts at Rework_Coruscant in every campaign. -->
+<Resurgent_Units>
+
+	<SpaceUnit Name="Resurgent_Battlecruiser">
+		<Variant_Of_Existing_Type>Star_Destroyer_E_No_Fighters</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_RESURGENT</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_RESURGENT </Encyclopedia_Text>
+		<Space_Model_Name>Resurgent.ALO</Space_Model_Name>
+		<GUI_Model_Name>Resurgent.ALO</GUI_Model_Name>
+		<Scale_Factor>0.7</Scale_Factor>
+		<Select_Box_Scale>1000</Select_Box_Scale>
+		<Death_Clone>Damage_Normal</Death_Clone>
+		<Affiliation>Empire</Affiliation>
+		<Tech_Level>5</Tech_Level>
+		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
+		<Population_Value>8</Population_Value>
+		<Build_Limit_Current_Per_Player>3</Build_Limit_Current_Per_Player>
+		<Max_Speed>1.2</Max_Speed>
+		<Tactical_Health>11000</Tactical_Health>
+		<Autoresolve_Health>11000</Autoresolve_Health>
+		<Shield_Points>5500</Shield_Points>
+		<Shield_Refresh_Rate>70</Shield_Refresh_Rate>
+		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 3</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 8</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+		<AI_Combat_Power>9000</AI_Combat_Power>
+		<Build_Cost_Credits>24750</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>24750</Tactical_Build_Cost_Multiplayer>
+		<HardPoints>
+			HP_Resurgent_Heavy_TL_01,
+			HP_Resurgent_Heavy_TL_02,
+			HP_Resurgent_Heavy_TL_03,
+			HP_Resurgent_Heavy_TL_04,
+			HP_Resurgent_Heavy_TL_05,
+			HP_Resurgent_Heavy_TL_06,
+			HP_Resurgent_Heavy_TL_07,
+			HP_Resurgent_Heavy_TL_08,
+			HP_Resurgent_Heavy_TL_09,
+			HP_Resurgent_Heavy_TL_10,
+			HP_Resurgent_Heavy_TL_11,
+			HP_Resurgent_Heavy_TL_12,
+			HP_Resurgent_Heavy_TL_13,
+			HP_Resurgent_Heavy_TL_14,
+			HP_Resurgent_Heavy_TL_15,
+			HP_Resurgent_Heavy_TL_16,
+			HP_Resurgent_Heavy_TL_17,
+			HP_Resurgent_Heavy_TL_18,
+			HP_Resurgent_Heavy_TL_19,
+			HP_Resurgent_Heavy_TL_20,
+			HP_Resurgent_Heavy_TL_21,
+			HP_Resurgent_Heavy_TL_22,
+			HP_Resurgent_Heavy_TL_23,
+			HP_Resurgent_Heavy_TL_24,
+			HP_Resurgent_Heavy_TL_25,
+			HP_Resurgent_Heavy_TL_26,
+			HP_Resurgent_Heavy_TL_27,
+			HP_Resurgent_Heavy_TL_28,
+			HP_Resurgent_Medium_TL_01,
+			HP_Resurgent_Medium_TL_02,
+			HP_Resurgent_Medium_TL_03,
+			HP_Resurgent_Medium_TL_04,
+			HP_Resurgent_Medium_TL_05,
+			HP_Resurgent_Medium_TL_06,
+			HP_Resurgent_Medium_TL_07,
+			HP_Resurgent_Medium_TL_08,
+			HP_Resurgent_Medium_TL_09,
+			HP_Resurgent_Medium_TL_10,
+			HP_Resurgent_Medium_TL_11,
+			HP_Resurgent_Medium_TL_12,
+			HP_Resurgent_Medium_TL_13,
+			HP_Resurgent_Medium_TL_14,
+			HP_Resurgent_Medium_TL_15,
+			HP_Resurgent_Medium_TL_16,
+			HP_Resurgent_Medium_TL_17,
+			HP_Resurgent_Ion_01,
+			HP_Resurgent_Ion_02,
+			HP_Resurgent_Ion_03,
+			HP_Resurgent_Ion_04,
+			HP_Resurgent_Ion_05,
+			HP_Resurgent_Ion_06,
+			HP_Resurgent_Laser_01,
+			HP_Resurgent_Laser_02,
+			HP_Resurgent_Laser_03,
+			HP_Resurgent_Laser_04,
+			HP_Resurgent_Laser_05,
+			HP_Resurgent_Laser_06,
+			HP_Resurgent_Laser_07,
+			HP_Resurgent_Laser_08,
+			HP_Resurgent_Shield,
+			HP_Resurgent_Engines,
+			HP_Resurgent_Fighter_Bay,
+			HP_Resurgent_Fighter_Bay_01,
+			HP_Resurgent_Fighter_Bay_02
+		</HardPoints>
+	</SpaceUnit>
+
+</Resurgent_Units>

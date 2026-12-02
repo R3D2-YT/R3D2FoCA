@@ -175,7 +175,7 @@
 		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
 		<Build_Limit_Lifetime_For_All_Allies>1</Build_Limit_Lifetime_For_All_Allies>
 		<Affiliation>Empire</Affiliation>
-		<Tech_Level>5</Tech_Level>
+		<Tech_Level>99</Tech_Level>	<!-- story-spawned or cut: never built -->
 		<Build_Time_Seconds>60</Build_Time_Seconds>
 		<Build_Cost_Credits>5500</Build_Cost_Credits>
 		<Text_ID>TEXT_NEW_FLEET_INIATIVE</Text_ID>
@@ -197,7 +197,7 @@
 		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
 		<Build_Limit_Lifetime_For_All_Allies>1</Build_Limit_Lifetime_For_All_Allies>
 		<Affiliation>Empire</Affiliation>
-		<Tech_Level>5</Tech_Level>
+		<Tech_Level>99</Tech_Level>	<!-- promotions cut for now -->
 		<Build_Time_Seconds>60</Build_Time_Seconds>
 		<Build_Cost_Credits>7500</Build_Cost_Credits>
 		<Text_ID>TEXT_PROMOTE_THRAWN_TO_COMMODORE</Text_ID>
@@ -221,7 +221,7 @@
 		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
 		<Build_Limit_Lifetime_For_All_Allies>1</Build_Limit_Lifetime_For_All_Allies>
 		<Affiliation>Empire</Affiliation>
-		<Tech_Level>5</Tech_Level>
+		<Tech_Level>99</Tech_Level>	<!-- promotions cut for now -->
 		<Build_Time_Seconds>60</Build_Time_Seconds>
 		<Build_Cost_Credits>8500</Build_Cost_Credits>
 		<Text_ID>TEXT_PROMOTE_THRAWN_TO_GA</Text_ID>
@@ -245,7 +245,7 @@
 		<Build_Limit_Lifetime_For_All_Allies>1</Build_Limit_Lifetime_For_All_Allies>
 		<Build_Limit_Lifetime_Per_Player>1</Build_Limit_Lifetime_Per_Player>
 		<Affiliation>Empire</Affiliation>
-		<Tech_Level>5</Tech_Level>
+		<Tech_Level>99</Tech_Level>	<!-- promotions cut for now -->
 		<Build_Time_Seconds>30</Build_Time_Seconds>
 		<Build_Cost_Credits>2500</Build_Cost_Credits>
 		<Text_ID>TEXT_PROMOTE_VEERS_TO_COLONEL</Text_ID>
@@ -270,7 +270,7 @@
 		<Build_Limit_Lifetime_For_All_Allies>1</Build_Limit_Lifetime_For_All_Allies>
 		<Build_Limit_Lifetime_Per_Player>1</Build_Limit_Lifetime_Per_Player>
 		<Affiliation>Empire</Affiliation>
-		<Tech_Level>5</Tech_Level>
+		<Tech_Level>99</Tech_Level>	<!-- promotions cut for now -->
 		<Build_Time_Seconds>30</Build_Time_Seconds>
 		<Build_Cost_Credits>4500</Build_Cost_Credits>
 		<Text_ID>TEXT_PROMOTE_VEERS_TO_GENERAL</Text_ID>

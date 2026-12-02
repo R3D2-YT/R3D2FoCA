@@ -4,6 +4,7 @@
 <Template>
 
     <SpaceUnit Name="Victory_Destroyer_I_No_Fighters">
+		<Population_Value>4</Population_Value>
 		<Text_ID>TEXT_UNIT_VICTORY_I</Text_ID>
 		<Encyclopedia_Good_Against> Corellian_Corvette Corellian_Gunboat Crusader_Gunship </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-wing Skipray_Blastboat Calamari_Cruiser </Encyclopedia_Vulnerable_To>
@@ -204,14 +205,14 @@
 		<Tactical_Build_Cost_Multiplayer>8455</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>8455</Build_Cost_Credits>
 		<Required_Special_Structures> Tier_II_Shipyard </Required_Special_Structures>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Tech_Level>1</Tech_Level>
 		<!-- Fighter complement -->
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
 		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 6</Reserve_Spawned_Units_Tech_0> 
 		<SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
-		<Population_Value>6</Population_Value>
+		<Population_Value>4</Population_Value>
 		<Tactical_Build_Prerequisites>  </Tactical_Build_Prerequisites>
 		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
 		
@@ -229,7 +230,27 @@
 		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 		<Reserve_Spawned_Units_Tech_0>TIE_Brute_Squadron, 6</Reserve_Spawned_Units_Tech_0> 
 		<SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
-		<Population_Value>6</Population_Value>
+		<Population_Value>4</Population_Value>
+		<Tactical_Build_Prerequisites>  </Tactical_Build_Prerequisites>
+		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
+		
+	</SpaceUnit>
+
+	<SpaceUnit Name="Victory_Destroyer_Crimson_Command">
+		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>8455</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>8455</Build_Cost_Credits>
+		<Required_Special_Structures> Tier_II_Shipyard </Required_Special_Structures>
+		<Affiliation>Maldrood, Independant</Affiliation>
+		<Space_Model_Name>Ev_VSD-1_CC.ALO</Space_Model_Name>
+		<Icon_Name>i_button_cc.tga</Icon_Name>
+		<Tech_Level>1</Tech_Level>
+		<!-- Fighter complement -->
+		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 6</Reserve_Spawned_Units_Tech_0> 
+		<SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+		<Population_Value>4</Population_Value>
 		<Tactical_Build_Prerequisites>  </Tactical_Build_Prerequisites>
 		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
 		

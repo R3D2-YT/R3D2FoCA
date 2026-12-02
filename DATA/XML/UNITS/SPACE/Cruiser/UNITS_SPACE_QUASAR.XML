@@ -160,6 +160,7 @@
 
 	<SpaceUnit Name="Quasar_Carrier">
 		<Variant_Of_Existing_Type>Quasar_Carrier_No_Fighters</Variant_Of_Existing_Type>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Tactical_Build_Cost_Multiplayer>2965</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>2965</Build_Cost_Credits>
 		<Tech_Level>1</Tech_Level>
@@ -182,8 +183,8 @@
 		<Variant_Of_Existing_Type>Quasar_Carrier_No_Fighters</Variant_Of_Existing_Type>
 		<Tactical_Build_Cost_Multiplayer>2750</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>2750</Build_Cost_Credits>
-		<Tech_Level>0</Tech_Level>
-		<Affiliation>Rebel</Affiliation>
+		<Tech_Level>1</Tech_Level>
+		<Affiliation>Rebel, Independant</Affiliation>
 		<Required_Special_Structures>Tier_II_Shipyard, SoroSuub</Required_Special_Structures>
 
 		<HardPoints>

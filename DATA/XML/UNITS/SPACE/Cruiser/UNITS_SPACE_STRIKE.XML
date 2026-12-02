@@ -182,7 +182,7 @@
 		<Tactical_Build_Cost_Multiplayer>3290</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>3290</Build_Cost_Credits>
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Required_Special_Structures>Tier_II_Shipyard, Loronar</Required_Special_Structures>
 		<Tech_Level>1</Tech_Level>
 	</SpaceUnit>

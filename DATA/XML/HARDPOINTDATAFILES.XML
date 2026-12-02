@@ -51,4 +51,18 @@
 
 	<!-- Dreadnoughts -->
 	<File>HardPoints\HardPoints_Executor.xml</File>
+
+	<!-- Battlecruisers -->
+	<File>HardPoints\HardPoints_Praetor.xml</File>
+	<File>HardPoints\HardPoints_Neutron_Star.xml</File>
+	<File>HardPoints\HardPoints_MC80.xml</File>
+	<File>HardPoints\HardPoints_MC80B.xml</File>
+	<File>HardPoints\HardPoints_Starhawk.xml</File>
+	<File>HardPoints\HardPoints_Nebula.xml</File>
+	<File>HardPoints\HardPoints_Endurance.xml</File>
+	<File>HardPoints\HardPoints_Procursator.xml</File>
+	<File>HardPoints\HardPoints_Nebulon_C.xml</File>
+	<File>HardPoints\HardPoints_Missile_Boat.xml</File>
+	<File>HardPoints\HardPoints_Resurgent.xml</File>
+	<File>HardPoints\HardPoints_MC85.xml</File>
 </Hard_Point_Files>

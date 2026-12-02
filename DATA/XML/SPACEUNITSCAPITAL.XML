@@ -35,11 +35,11 @@
 
 		<Death_Clone>Damage_Normal, Calamari_Cruiser_Death_Clone</Death_Clone>
 
-		<Affiliation>Rebel</Affiliation>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
-		<Build_Can_Be_Unlocked_By_Slicer>Yes</Build_Can_Be_Unlocked_By_Slicer>
+		<Affiliation>Rebel, Independant</Affiliation>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
+		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Slice_Cost_Credits>2000</Slice_Cost_Credits>
-		<Tech_Level>3</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -74,8 +74,24 @@
 		<Death_Clone />
 		<CategoryMask> Capital | AntiFrigate </CategoryMask>
 
-		<HardPoints> 
-			HP_Calamari_Cruiser_Weapon_FL, HP_Calamari_Cruiser_Weapon_FR, HP_Calamari_Cruiser_Weapon_BL, HP_Calamari_Cruiser_Weapon_BR, HP_Calamari_Cruiser_Weapon_ML, HP_Calamari_Cruiser_Weapon_MR, HP_Calamari_Cruiser_Engines
+		<HardPoints>
+			HP_MC80_Ion_00,
+			HP_MC80_Ion_01,
+			HP_MC80_Ion_02,
+			HP_MC80_Ion_03,
+			HP_MC80_Ion_04,
+			HP_MC80_Turbo_00,
+			HP_MC80_Turbo_01,
+			HP_MC80_Turbo_02,
+			HP_MC80_Turbo_03,
+			HP_MC80_Turbo_04,
+			HP_MC80_Turbo_05,
+			HP_MC80_Turbo_06,
+			HP_MC80_Shield_00,
+			HP_MC80_Shield_01,
+			HP_MC80_Engines_01,
+			HP_MC80_Engines_02,
+			HP_Calamari_Cruiser_Engines
 		</HardPoints>
 
 		<Icon_Name>i_button_mon_calimari_cruiser.tga</Icon_Name>
@@ -176,7 +192,7 @@
 		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
-		<Population_Value>4</Population_Value>
+		<Population_Value>6</Population_Value>
 		<Lua_Script>ObjectScript_PowerToShields</Lua_Script>
 	</SpaceUnit>
 
@@ -206,6 +222,7 @@
 		<Is_Named_Hero>no</Is_Named_Hero>
 
 		<Variant_Of_Existing_Type>Calamari_Cruiser</Variant_Of_Existing_Type>
+		<Tech_Level>99</Tech_Level>	<!-- story-spawned or cut: never built -->
 
 		<Icon_Name>i_button_mon_calimari_cruiser_home_one.tga</Icon_Name>
 		<Space_Model_Name>Rv_MC80a.ALO</Space_Model_Name>
@@ -295,7 +312,7 @@
 
 		<Death_SFXEvent_Start_Die>SFX_Death_Bombard</Death_SFXEvent_Start_Die>
 
-		<Population_Value>4</Population_Value>
+		<Population_Value>8</Population_Value>
 
 		<Neutralization_Cost>3000.0</Neutralization_Cost>
 		<Can_Be_Neutralized_By_Major_Heroes>Yes</Can_Be_Neutralized_By_Major_Heroes>
@@ -345,6 +362,7 @@
 	</UniqueUnit>
 
 	<SpaceUnit Name="Generic_Star_Destroyer">
+		<Population_Value>6</Population_Value>
 		<Text_ID>TEXT_UNIT_STAR_DESTROYER</Text_ID>
 		<Encyclopedia_Good_Against> Corellian_Corvette Interceptor4_Frigate Nebulon_B_Frigate </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-wing Skipray_Blastboat MC30_Frigate </Encyclopedia_Vulnerable_To>
@@ -563,7 +581,7 @@
 			HP_Star_Destroyer_DUMMY_00, HP_Star_Destroyer_DUMMY_01, HP_Star_Destroyer_DUMMY_02,
 			HP_Star_Destroyer_DUMMY_03, HP_Star_Destroyer_DUMMY_04, HP_Star_Destroyer_DUMMY_05
 		</HardPoints>
-		<Population_Value>4</Population_Value>
+		<Population_Value>6</Population_Value>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Tector_Star_Destroyer">
@@ -583,7 +601,7 @@
 			HP_Star_Destroyer_DUMMY_00, HP_Star_Destroyer_DUMMY_01, HP_Star_Destroyer_DUMMY_02,
 			HP_Star_Destroyer_DUMMY_03, HP_Star_Destroyer_DUMMY_04, HP_Star_Destroyer_DUMMY_05
 		</HardPoints>
-		<Population_Value>4</Population_Value>
+		<Population_Value>6</Population_Value>
 	</SpaceUnit>
 	
 	<SpaceUnit Name="Star_Destroyer_Death_Clone">

@@ -1,0 +1,135 @@
+<?xml version="1.0"?>
+<!-- Rebel capitals added 2026-12-02. Both are variants of Calamari_Cruiser (Calamari engine sounds, Power to Shields)
+     with the Dauntless's voice lines.
+     Nebula_Star_Destroyer: a little stronger than the MC80B, carries E-wings. Hardpoints/HardPoints_Nebula.xml.
+     Endurance_Fleet_Carrier: weaker than the Calamari Cruiser, carries E-wings and B-wings. Hardpoints/HardPoints_Endurance.xml. -->
+<NR_Capital_Units>
+
+	<SpaceUnit Name="Nebula_Star_Destroyer">
+		<Variant_Of_Existing_Type>Calamari_Cruiser</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_NEBULA_STAR_DESTROYER</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_NEBULA_STAR_DESTROYER </Encyclopedia_Text>
+		<Space_Model_Name>Rv_NebulaStarDestroyer.ALO</Space_Model_Name>
+		<GUI_Model_Name>Rv_NebulaStarDestroyer.ALO</GUI_Model_Name>
+		<Scale_Factor>0.48</Scale_Factor>
+		<Select_Box_Scale>650</Select_Box_Scale>
+		<Death_Clone>Damage_Normal</Death_Clone>
+		<Tactical_Build_Cost_Multiplayer>14655</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>14655</Build_Cost_Credits>
+		<Tech_Level>3</Tech_Level>
+		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
+		<Population_Value>6</Population_Value>
+		<Tactical_Health>11000</Tactical_Health>
+		<Autoresolve_Health>11000</Autoresolve_Health>
+		<Shield_Points>2800</Shield_Points>
+		<Shield_Refresh_Rate>60</Shield_Refresh_Rate>
+		<SFXEvent_Build_Complete>Unit_Complete_Dauntless</SFXEvent_Build_Complete>
+		<SFXEvent_Select>Unit_Select_Dauntless</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Dauntless</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Move_Dauntless</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_Dauntless</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Attack_Dauntless</SFXEvent_Guard>
+		<SFXEvent_Stop>Unit_Attack_Dauntless</SFXEvent_Stop>
+		<SFXEvent_Barrage>Unit_Barrage_Assault_Frigate</SFXEvent_Barrage>
+		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Assault_Frigate</SFXEvent_Move_Into_Asteroid_Field>
+		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Assault_Frigate</SFXEvent_Move_Into_Nebula>
+		<SpaceBehavior>ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, TARGETING, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, ASTEROID_FIELD_DAMAGE, SPAWN_SQUADRON, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+		<Starting_Spawned_Units_Tech_0>Rebel_E-Wing_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Rebel_E-Wing_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+		<HardPoints>
+			HP_Nebula_Ultra_Heavy_Turbo,
+			HP_Nebula_Triple_Turbo_00,
+			HP_Nebula_Triple_Turbo_01,
+			HP_Nebula_Triple_Turbo_02,
+			HP_Nebula_Triple_Turbo_03,
+			HP_Nebula_Triple_Turbo_04,
+			HP_Nebula_Dual_Turbo_00,
+			HP_Nebula_Dual_Turbo_01,
+			HP_Nebula_Dual_Turbo_02,
+			HP_Nebula_Dual_Turbo_03,
+			HP_Nebula_Dual_Turbo_04,
+			HP_Nebula_Dual_Turbo_05,
+			HP_Nebula_Dual_Turbo_06,
+			HP_Nebula_Dual_Turbo_07,
+			HP_Nebula_Ion_00,
+			HP_Nebula_Ion_01,
+			HP_Nebula_Ion_02,
+			HP_Nebula_Ion_03,
+			HP_Nebula_Laser_00,
+			HP_Nebula_Laser_01,
+			HP_Nebula_Laser_02,
+			HP_Nebula_Laser_03,
+			HP_Nebula_Laser_04,
+			HP_Nebula_Laser_05,
+			HP_Nebula_Missile_00,
+			HP_Nebula_Missile_01,
+			HP_Nebula_Shield,
+			HP_Nebula_Engines,
+			HP_Nebula_Fighter_Bay
+		</HardPoints>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Endurance_Fleet_Carrier">
+		<Variant_Of_Existing_Type>Calamari_Cruiser</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_ENDURANCE_FLEET_CARRIER</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_ENDURANCE_FLEET_CARRIER </Encyclopedia_Text>
+		<Space_Model_Name>Rv_EnduranceFleetCarrier.ALO</Space_Model_Name>
+		<GUI_Model_Name>Rv_EnduranceFleetCarrier.ALO</GUI_Model_Name>
+		<Scale_Factor>0.45</Scale_Factor>
+		<Select_Box_Scale>600</Select_Box_Scale>
+		<Death_Clone>Damage_Normal</Death_Clone>
+		<Tactical_Build_Cost_Multiplayer>11710</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>11710</Build_Cost_Credits>
+		<Tech_Level>3</Tech_Level>
+		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
+		<Population_Value>5</Population_Value>
+		<Tactical_Health>6500</Tactical_Health>
+		<Autoresolve_Health>6500</Autoresolve_Health>
+		<Shield_Points>1800</Shield_Points>
+		<Shield_Refresh_Rate>55</Shield_Refresh_Rate>
+		<SFXEvent_Build_Complete>Unit_Complete_Dauntless</SFXEvent_Build_Complete>
+		<SFXEvent_Select>Unit_Select_Dauntless</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Dauntless</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Move_Dauntless</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_Dauntless</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Attack_Dauntless</SFXEvent_Guard>
+		<SFXEvent_Stop>Unit_Attack_Dauntless</SFXEvent_Stop>
+		<SFXEvent_Barrage>Unit_Barrage_Assault_Frigate</SFXEvent_Barrage>
+		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Assault_Frigate</SFXEvent_Move_Into_Asteroid_Field>
+		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Assault_Frigate</SFXEvent_Move_Into_Nebula>
+		<SpaceBehavior>ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, TARGETING, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, ASTEROID_FIELD_DAMAGE, SPAWN_SQUADRON, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+		<Starting_Spawned_Units_Tech_0>Rebel_E-Wing_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>B-Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Rebel_E-Wing_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>B-Wing_Squadron, 2</Reserve_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>4</Spawned_Squadron_Delay_Seconds>
+		<HardPoints>
+			HP_Endurance_Triple_Turbo_00,
+			HP_Endurance_Triple_Turbo_01,
+			HP_Endurance_Triple_Turbo_02,
+			HP_Endurance_Dual_Turbo_00,
+			HP_Endurance_Dual_Turbo_01,
+			HP_Endurance_Dual_Turbo_02,
+			HP_Endurance_Dual_Turbo_03,
+			HP_Endurance_Dual_Turbo_04,
+			HP_Endurance_Dual_Turbo_05,
+			HP_Endurance_Dual_Turbo_06,
+			HP_Endurance_Dual_Turbo_07,
+			HP_Endurance_Ion_00,
+			HP_Endurance_Ion_01,
+			HP_Endurance_Ion_02,
+			HP_Endurance_Ion_03,
+			HP_Endurance_Laser_00,
+			HP_Endurance_Laser_01,
+			HP_Endurance_Laser_02,
+			HP_Endurance_Laser_03,
+			HP_Endurance_Laser_04,
+			HP_Endurance_Laser_05,
+			HP_Endurance_Shield,
+			HP_Endurance_Engines,
+			HP_Endurance_Fighter_Bay
+		</HardPoints>
+	</SpaceUnit>
+
+</NR_Capital_Units>

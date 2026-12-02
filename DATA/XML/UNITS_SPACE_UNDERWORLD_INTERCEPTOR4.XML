@@ -50,7 +50,7 @@
 		<Hyperspace_Speed>1.8</Hyperspace_Speed>
 		<Maintenance_Cost>0.2</Maintenance_Cost>
 
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -64,7 +64,7 @@
 		<Expensive_Bribe_Cost>220</Expensive_Bribe_Cost>
 		<Tactical_Bribe_Cost>1600</Tactical_Bribe_Cost>
 
-		<Affiliation>Underworld</Affiliation>
+		<Affiliation>Underworld, Independant</Affiliation>
 		<Ship_Class>frigate</Ship_Class>
 		<Formation_Priority>3</Formation_Priority>
 		<Is_Escort>yes</Is_Escort>

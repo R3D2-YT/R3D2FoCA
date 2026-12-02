@@ -874,7 +874,7 @@
 
 		<Influences_Capture_Point>True</Influences_Capture_Point>
 		<Control_Point_Domination_Condition_Relevant>Yes</Control_Point_Domination_Condition_Relevant>
-		<Affiliation>Neutral, Rebel, ZeroCommand, Empire, Pentastar, Zsinj, Pirates, Underworld, Hutts</Affiliation>
+		<Affiliation>Neutral, Rebel, ZeroCommand, Empire, Pentastar, Zsinj, Maldrood, Pirates, Underworld, Hutts, Eriadu</Affiliation>
 		<Last_State_Visible_Under_FOW> Yes </Last_State_Visible_Under_FOW>
 		<Initial_State_Visible_Under_FOW>True</Initial_State_Visible_Under_FOW>
 		<Additional_Population_Capacity>100</Additional_Population_Capacity>

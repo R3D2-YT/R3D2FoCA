@@ -448,7 +448,7 @@
 		<Fire_Max_Recharge_Seconds>15.0</Fire_Max_Recharge_Seconds>
 		<Fire_Pulse_Count>6</Fire_Pulse_Count>
 		<Fire_Pulse_Delay_Seconds>0.4</Fire_Pulse_Delay_Seconds>
-		<Fire_Range_Distance>3000.0</Fire_Range_Distance>
+		<Fire_Range_Distance>2100.0</Fire_Range_Distance>
 		<Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
    </HardPoint>
    
@@ -476,7 +476,7 @@
 		<Fire_Max_Recharge_Seconds>15.0</Fire_Max_Recharge_Seconds>
 		<Fire_Pulse_Count>6</Fire_Pulse_Count>
 		<Fire_Pulse_Delay_Seconds>0.4</Fire_Pulse_Delay_Seconds>
-		<Fire_Range_Distance>3000.0</Fire_Range_Distance>
+		<Fire_Range_Distance>2100.0</Fire_Range_Distance>
 		<Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
    </HardPoint>
    
@@ -504,7 +504,7 @@
 		<Fire_Max_Recharge_Seconds>15.0</Fire_Max_Recharge_Seconds>
 		<Fire_Pulse_Count>6</Fire_Pulse_Count>
 		<Fire_Pulse_Delay_Seconds>0.4</Fire_Pulse_Delay_Seconds>
-		<Fire_Range_Distance>3000.0</Fire_Range_Distance>
+		<Fire_Range_Distance>2100.0</Fire_Range_Distance>
 		<Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
    </HardPoint>
    
@@ -532,7 +532,7 @@
 		<Fire_Max_Recharge_Seconds>15.0</Fire_Max_Recharge_Seconds>
 		<Fire_Pulse_Count>6</Fire_Pulse_Count>
 		<Fire_Pulse_Delay_Seconds>0.4</Fire_Pulse_Delay_Seconds>
-		<Fire_Range_Distance>3000.0</Fire_Range_Distance>
+		<Fire_Range_Distance>2100.0</Fire_Range_Distance>
 		<Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
    </HardPoint>
    

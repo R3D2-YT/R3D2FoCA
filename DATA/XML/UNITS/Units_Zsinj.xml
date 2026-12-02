@@ -89,4 +89,15 @@
 		<Affiliation>Zsinj</Affiliation>
 	</SpaceUnit>
 
+	<!-- Stand-in starbase fighter until the TIE Raptor model is ready -->
+	<Squadron Name="Zsinj_TIE_Interceptor_Squadron">
+		<Variant_Of_Existing_Type>TIE_Interceptor_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+	</Squadron>
+
+	<SpaceUnit Name="Zsinj_Interdictor">
+		<Variant_Of_Existing_Type>Interdictor_Cruiser</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+	</SpaceUnit>
+
 </Zsinj_Units>

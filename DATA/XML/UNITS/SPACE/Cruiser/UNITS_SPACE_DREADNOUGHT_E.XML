@@ -182,7 +182,7 @@
 		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
 		<Tactical_Build_Cost_Multiplayer>4535</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4535</Build_Cost_Credits>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
 
 		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 6</Reserve_Spawned_Units_Tech_0>
@@ -191,71 +191,100 @@
 		</HardPoints>
 	</SpaceUnit>
 
-	<SpaceUnit Name="Pentastar_Dreadnought">
-		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
-		<Tactical_Build_Cost_Multiplayer>4720</Tactical_Build_Cost_Multiplayer>
-		<Build_Cost_Credits>4720</Build_Cost_Credits>
-		<Affiliation>Pentastar</Affiliation>
-		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 2</Starting_Spawned_Units_Tech_0>
-
-		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 6</Reserve_Spawned_Units_Tech_0>
-		<HardPoints>
-			HP_Dreadnought_Weapon_05, HP_Dreadnought_Weapon_04, HP_Dreadnought_Weapon_03, HP_Dreadnought_Weapon_02, HP_Dreadnought_Weapon_01, HP_Dreadnought_Weapon_00, HP_Dreadnought_Fighter_Bay, HP_Dreadnought_Engines_01
-		</HardPoints>
-	</SpaceUnit>
-
 	<SpaceUnit Name="Imperial_Support_Cruiser">
 		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
-		<Tactical_Build_Cost_Multiplayer>8450</Tactical_Build_Cost_Multiplayer>
-		<Build_Cost_Credits>8450</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>4270</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4270</Build_Cost_Credits>
 		<Text_ID>TEXT_UNIT_ISC</Text_ID>
-		<Tech_Level>99</Tech_Level>
-		<Affiliation>Empire</Affiliation>
+		<Tech_Level>1</Tech_Level>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Space_Model_Name>Imperial_Support_Vessel.alo</Space_Model_Name>
-		<Icon_Name>i_button_Imperial_Support_Cruiser.tga</Icon_Name>
+		<Icon_Name>I_BUTTON_ISC.tga</Icon_Name>
 		<Scale_Factor>1.2</Scale_Factor>
+		<Death_Clone>Damage_Normal</Death_Clone>	<!-- no wreck: the inherited one was a Victory Star Destroyer -->
 
 		<Encyclopedia_Text>
 			TEXT_TOOLTIP_ISC
 		</Encyclopedia_Text>
 
 		<HardPoints>
-    		HP_Imperial_Support_Vessel_Hangar,
+			HP_Imperial_Support_Vessel_Hangar,
 			HP_Imperial_Support_Vessel_ENGINE_01,
-	 		HP_Imperial_Support_Vessel_ENGINE_02,
-	 		H_Imperial_Support_Vessel_SHIELD_01,
-	 		H_Imperial_Support_Vessel_DTL_01,
-	 		H_Imperial_Support_Vessel_DTL_02,
-	 		H_Imperial_Support_Vessel_DTL_03,
-	 		H_Imperial_Support_Vessel_DTL_04,
-	 		H_Imperial_Support_Vessel_DTL_05,
-	 		H_Imperial_Support_Vessel_DTL_06,
-	 		H_Imperial_Support_Vessel_DTL_07,
-	 		H_Imperial_Support_Vessel_TL_01,
-	 		H_Imperial_Support_Vessel_TL_02,
-	 		H_Imperial_Support_Vessel_TL_03,
-	 		H_Imperial_Support_Vessel_TL_04,
-	 		H_Imperial_Support_Vessel_PROTON_01
+			HP_Imperial_Support_Vessel_ENGINE_02,
+			H_Imperial_Support_Vessel_SHIELD_01,
+			H_Imperial_Support_Vessel_DTL_03,
+			H_Imperial_Support_Vessel_DTL_04,
+			H_Imperial_Support_Vessel_TL_01,
+			H_Imperial_Support_Vessel_TL_02,
+			H_Imperial_Support_Vessel_TL_03,
+			H_Imperial_Support_Vessel_TL_04,
+			H_Imperial_Support_Vessel_PROTON_01,
+			H_Imperial_Support_Vessel_DTL_01_Dummy,
+			H_Imperial_Support_Vessel_DTL_02_Dummy,
+			H_Imperial_Support_Vessel_DTL_05_Dummy,
+			H_Imperial_Support_Vessel_DTL_06_Dummy,
+			H_Imperial_Support_Vessel_DTL_07_Dummy
 		</HardPoints>
 
 		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 2</Starting_Spawned_Units_Tech_0>
 
-		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 6</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<!-- removed a second, pasted-in Dreadnought HardPoints list: its bones (ION_00, Turbo_02, DUALTURBO_00...) aren't on Imperial_Support_Vessel.alo -->
+	</SpaceUnit>
+
+	<!-- Faction copies of the Imperial Support Cruiser (Pentastar's replaces its old Dreadnought) -->
+	<SpaceUnit Name="Pentastar_Imperial_Support_Cruiser">
+		<Variant_Of_Existing_Type>Imperial_Support_Cruiser</Variant_Of_Existing_Type>
+		<Affiliation>Pentastar</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="ZeroCommand_Imperial_Support_Cruiser">
+		<Variant_Of_Existing_Type>Imperial_Support_Cruiser</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand</Affiliation>
+	</SpaceUnit>
+
+	<!-- Neutron Star Bulk Cruiser: essentially a Dreadnought without ion cannons, carrying a fighter and a bomber squadron.
+	     Hardpoints: Hardpoints/HardPoints_Neutron_Star.xml. Zsinj and Maldrood (plus the Independant filler faction). -->
+	<SpaceUnit Name="Neutron_Star_Bulk_Cruiser">
+		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>4765</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4765</Build_Cost_Credits>
+		<Text_ID>TEXT_UNIT_NEUTRON_STAR</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_NEUTRON_STAR </Encyclopedia_Text>
+		<Space_Model_Name>Rv_NeutronStarBulkCruiser.ALO</Space_Model_Name>
+		<GUI_Model_Name>Rv_NeutronStarBulkCruiser.ALO</GUI_Model_Name>
+		<Scale_Factor>0.3</Scale_Factor>
+		<Icon_Name>i_button_dreadnought.tga</Icon_Name>	<!-- placeholder until a Neutron Star icon exists -->
+		<Affiliation>Zsinj, Maldrood, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+		<Death_Clone>Damage_Normal</Death_Clone>
 		<HardPoints>
-			HP_Dreadnought_Weapon_05, HP_Dreadnought_Weapon_04, HP_Dreadnought_Weapon_03, HP_Dreadnought_Weapon_02, HP_Dreadnought_Weapon_01, HP_Dreadnought_Weapon_00, HP_Dreadnought_Fighter_Bay, HP_Dreadnought_Engines_01
+			HP_NeutronStar_Turbo_00,
+			HP_NeutronStar_Turbo_01,
+			HP_NeutronStar_Turbo_02,
+			HP_NeutronStar_Turbo_03,
+			HP_NeutronStar_Turbo_04,
+			HP_NeutronStar_Engines,
+			HP_NeutronStar_Fighter_Bay
 		</HardPoints>
+		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 	</SpaceUnit>
 
 	<SpaceUnit Name="R_Dreadnought">
 		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
-		<Affiliation>Rebel</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<Affiliation>Rebel, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
 		<Space_Model_Name>Nv_DreadnaughtHeavyCruiser_Rebel.alo</Space_Model_Name>
 	</SpaceUnit>
 
 	<SpaceUnit Name="U_Dreadnought">
 		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
-		<Affiliation>Underworld</Affiliation>
+		<Affiliation>Underworld, Independant</Affiliation>
 	</SpaceUnit>
 
 

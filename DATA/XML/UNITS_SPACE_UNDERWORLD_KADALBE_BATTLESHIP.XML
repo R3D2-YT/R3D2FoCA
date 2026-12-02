@@ -40,8 +40,8 @@
 		<OverrideAcceleration> .02 </OverrideAcceleration>
 		<OverrideDeceleration> .02 </OverrideDeceleration>
 
-		<Affiliation>Underworld</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<Affiliation>Underworld, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -161,7 +161,7 @@
 		<Multisample_FOW_Check>Yes</Multisample_FOW_Check>
 		<Ranking_In_Category>5</Ranking_In_Category>
 		<Score_Cost_Credits> 42500 </Score_Cost_Credits>
-		<Population_Value>4</Population_Value>
+		<Population_Value>8</Population_Value>
 		<Victory_Relevant>yes</Victory_Relevant>
 		<Has_Space_Evaluator>True</Has_Space_Evaluator>
 

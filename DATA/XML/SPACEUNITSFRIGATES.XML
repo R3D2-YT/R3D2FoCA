@@ -226,6 +226,7 @@
 	</SpaceUnit>
 
 	<SpaceUnit Name="Victory_Destroyer_No_Fighters">
+		<Population_Value>4</Population_Value>
 		<Text_ID>TEXT_UNIT_VICTORY_DESTROYER</Text_ID>
 		<Encyclopedia_Good_Against> Corellian_Corvette Corellian_Gunboat Crusader_Gunship </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-wing Skipray_Blastboat Calamari_Cruiser </Encyclopedia_Vulnerable_To>
@@ -1056,6 +1057,7 @@
 
 	<!-- Used in Empire mission 3 "Pirate Menace" -->
 	<SpaceUnit Name="Pirate_Frigate_Leader">
+	<Population_Value>3</Population_Value>
 	<Text_ID>TEXT_UNIT_PIRATE_LEADER</Text_ID>
 		<Encyclopedia_Good_Against> Corellian_Corvette Corellian_Gunboat Tartan_Patrol_Cruiser </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Alliance_Assault_Frigate Y-wing TIE_Bomber </Encyclopedia_Vulnerable_To>

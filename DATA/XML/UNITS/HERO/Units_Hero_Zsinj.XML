@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<!-- Warlord Zsinj's flagship: named hero version of the Reaper (Executor-class) -->
+<Zsinj_Heroes>
+
+	<UniqueUnit Name="Iron_Fist">
+		<Variant_Of_Existing_Type>Reaper_Super_Star_Destroyer</Variant_Of_Existing_Type>
+
+		<Icon_Name>I_BUTTON_ZSINJ.TGA</Icon_Name>
+
+		<Text_ID>TEXT_HERO_IRONFIST</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_ZSINJ </Encyclopedia_Text>
+
+		<Affiliation>Zsinj</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Is_Named_Hero>Yes</Is_Named_Hero>
+
+	</UniqueUnit>
+
+</Zsinj_Heroes>

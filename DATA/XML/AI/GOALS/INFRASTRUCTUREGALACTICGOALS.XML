@@ -477,4 +477,63 @@
 		</Is_Like>		
 	</Build_Base_Component_Barracks>
 
+
+	<!-- R3D2FoCA: galactic shipyards. Units that need Tier_I/II/III_Shipyard (or Asteroid_Shipyard)
+	     can only be produced once one of these exists, so the AI has to build them itself. -->
+	<Build_Shipyard_Tier_I>
+		<AIGoalApplicationFlags> Friendly </AIGoalApplicationFlags>
+		<GameMode> Galactic </GameMode>
+		<Category> Infrastructure </Category>
+		<Reachability> Any </Reachability>
+		<Time_Limit> 30.0 </Time_Limit>
+		<Build_Time_Delay_Tolerance>1.5</Build_Time_Delay_Tolerance>
+		<Is_Like>
+			Build_Shipyard_Tier_II,
+			Build_Shipyard_Tier_III,
+			Build_Shipyard_Asteroid
+		</Is_Like>
+	</Build_Shipyard_Tier_I>
+
+	<Build_Shipyard_Tier_II>
+		<AIGoalApplicationFlags> Friendly </AIGoalApplicationFlags>
+		<GameMode> Galactic </GameMode>
+		<Category> Infrastructure </Category>
+		<Reachability> Any </Reachability>
+		<Time_Limit> 30.0 </Time_Limit>
+		<Build_Time_Delay_Tolerance>1.5</Build_Time_Delay_Tolerance>
+		<Is_Like>
+			Build_Shipyard_Tier_I,
+			Build_Shipyard_Tier_III,
+			Build_Shipyard_Asteroid
+		</Is_Like>
+	</Build_Shipyard_Tier_II>
+
+	<Build_Shipyard_Tier_III>
+		<AIGoalApplicationFlags> Friendly </AIGoalApplicationFlags>
+		<GameMode> Galactic </GameMode>
+		<Category> Infrastructure </Category>
+		<Reachability> Any </Reachability>
+		<Time_Limit> 30.0 </Time_Limit>
+		<Build_Time_Delay_Tolerance>1.5</Build_Time_Delay_Tolerance>
+		<Is_Like>
+			Build_Shipyard_Tier_I,
+			Build_Shipyard_Tier_II,
+			Build_Shipyard_Asteroid
+		</Is_Like>
+	</Build_Shipyard_Tier_III>
+
+	<Build_Shipyard_Asteroid>
+		<AIGoalApplicationFlags> Friendly </AIGoalApplicationFlags>
+		<GameMode> Galactic </GameMode>
+		<Category> Infrastructure </Category>
+		<Reachability> Any </Reachability>
+		<Time_Limit> 30.0 </Time_Limit>
+		<Build_Time_Delay_Tolerance>1.5</Build_Time_Delay_Tolerance>
+		<Is_Like>
+			Build_Shipyard_Tier_I,
+			Build_Shipyard_Tier_II,
+			Build_Shipyard_Tier_III
+		</Is_Like>
+	</Build_Shipyard_Asteroid>
+
 </Goals>

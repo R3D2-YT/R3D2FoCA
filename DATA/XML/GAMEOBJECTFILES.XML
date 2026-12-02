@@ -23,6 +23,11 @@
 	<File>SpaceProps.xml</File>
 	<File>Research_Dummies.xml</File>
 	<File>SpaceUnitsCapital.xml</File>
+	<File>UNITS\SPACE\Capital\Units_Space_MC80B.xml</File>	<!-- after SpaceUnitsCapital: variant of Calamari_Cruiser -->
+	<File>UNITS\SPACE\Capital\Units_Space_Starhawk.xml</File>	<!-- after SpaceUnitsCapital: variant of Calamari_Cruiser -->
+	<File>UNITS\SPACE\Capital\Units_Space_NR_Capitals.xml</File>	<!-- after SpaceUnitsCapital: variants of Calamari_Cruiser -->
+	<File>UNITS\SPACE\Capital\Units_Space_MC85.xml</File>	<!-- after SpaceUnitsCapital: variant of Calamari_Cruiser -->
+	<File>UNITS\HERO\Units_Hero_Mon_Remonda.XML</File>
 	<File>SpaceUnitsFighters.xml</File>
 	<File>SpaceUnitsCorvettes.xml</File>
 	<File>SpaceUnitsFrigates.xml</File>
@@ -44,6 +49,8 @@
 	<File>STARBASES_ZERO_COMMAND.xml</File>
 	<File>STARBASES_PENTASTAR.xml</File>
 	<File>STARBASES_ZSINJ.xml</File>
+	<File>STARBASES_MALDROOD.xml</File>
+	<File>STARBASES_ERIADU.xml</File>
 	<File>STARBASES_INDEPENDANT.XML</File>
 
 	<File>Structures\Shipyards\Shipyards.xml</File>
@@ -122,6 +129,7 @@
 	<File>UNITS\SPACE\FIGHTERS\Units_Space_Empire_TIE_Defender.xml</File>
 	<File>UNITS\SPACE\FIGHTERS\Units_Space_Empire_TIE_Interceptor.xml</File>
 	<File>UNITS\SPACE\FIGHTERS\Units_Space_Empire_TIE_Phantom.xml</File>
+	<File>UNITS\SPACE\FIGHTERS\UNITS_SPACE_REBEL_EWING.XML</File>
 
 	<!-- Corvettes-->
 	<File>UNITS\SPACE\CORVETTE\UNITS_SPACE_RAIDER.XML</File>
@@ -157,11 +165,16 @@
 	<File>UNITS\SPACE\LIGHT_CAPITAL\UNITS_SPACE_GLADIATOR.XML</File>
 	<File>UNITS\SPACE\LIGHT_CAPITAL\Units_Space_VENATOR.XML</File>
 	<File>UNITS\SPACE\LIGHT_CAPITAL\Units_Space_Victory_I.XML</File>
+	<File>UNITS\SPACE\LIGHT_CAPITAL\Units_Space_Procursator.xml</File>	<!-- after Units_Space_Victory_I: variant of Victory_Destroyer_I_No_Fighters -->
+	<File>UNITS\SPACE\FRIGATE\UNITS_SPACE_NEBULONC.XML</File>
+	<File>UNITS\SPACE\FIGHTERS\UNITS_SPACE_EMPIRE_MISSILE_BOAT.XML</File>
+	<File>UNITS\SPACE\FIGHTERS\UNITS_SPACE_EMPIRE_PREYBIRD.XML</File>
 	<File>UNITS\SPACE\LIGHT_CAPITAL\Units_Space_Dauntless.XML</File>
 
 	<!-- Capital Ships -->
 	<File>UNITS\SPACE\CAPITAL\Units_Space_Invincible.Xml</File>
 	<File>UNITS\SPACE\CAPITAL\UNITS_SPACE_STAR_DESTROYER.XML</File>
+	<File>UNITS\SPACE\Capital\Units_Space_Resurgent.xml</File>	<!-- after UNITS_SPACE_STAR_DESTROYER: variant of Star_Destroyer_E_No_Fighters -->
 	<File>UNITS\SPACE\CAPITAL\UNITS_SPACE_STAR_DESTROYER_II.XML</File>
 	<File>UNITS\SPACE\CAPITAL\UNITS_SPACE_TECTOR_STAR_DESTROYER.XML</File>
 
@@ -173,6 +186,8 @@
 	<File>UNITS\HERO\Units_Hero_Kaine.xml</File>
 	<File>UNITS\HERO\Units_Hero_Isard.xml</File>
 	<File>UNITS\HERO\Units_Hero_Harrsk.xml</File>
+	<File>UNITS\HERO\Units_Hero_Teradoc.XML</File>
+	<File>UNITS\HERO\Units_Hero_Zsinj.XML</File>
 
 
 
@@ -259,10 +274,16 @@
 	<File>Mobile_Defense_Units.XML</File>
 	<File>Multiplayer_Structure_Markers.XML</File>
 	<File>UpgradeObjects_Underworld.XML</File>
+	<File>UpgradeObjects_Factions.xml</File>
 	<File>Corruption_Special_Units.XML</File>
 
 
 
 	<!-- Zsinj -->
 	<File>UNITS\Units_Zsinj.xml</File>
+	<!-- Maldrood -->
+	<File>UNITS\Units_Maldrood.xml</File>
+	<!-- Eriadu -->
+	<File>UNITS\Units_Eriadu.xml</File>
+	<File>UNITS\HERO\Units_Hero_Delvardus.XML</File>	<!-- after Units_Eriadu: variant of Eriadu_Praetor_Battlecruiser -->
 </Game_Object_Files>

@@ -2915,13 +2915,14 @@
  			<Allow_Opportunity_Fire_When_Targeting>False</Allow_Opportunity_Fire_When_Targeting>
 	</HardPoint>
 
+	<!-- Uv_CrusaderGunship_Underworld.alo has MuzzleA_00-09 only; 10 and 11 fire from the forward MuzzleC_00/01 bones. -->
     <HardPoint Name="HP_Crusader_Gunship_10">
 			<Type> HARD_POINT_WEAPON_LASER </Type>
             <Is_Targetable>No</Is_Targetable>
             <Is_Destroyable>No</Is_Destroyable>
 
-            <Fire_Bone_A>MuzzleA_10</Fire_Bone_A>
-            <Fire_Bone_B>MuzzleA_10</Fire_Bone_B>
+            <Fire_Bone_A>MuzzleC_00</Fire_Bone_A>
+            <Fire_Bone_B>MuzzleC_00</Fire_Bone_B>
             <Fire_Cone_Width>110.0</Fire_Cone_Width>
             <Fire_Cone_Height>90.0</Fire_Cone_Height>
             <Fire_Projectile_Type>Proj_Ship_Medium_Laser_Cannon_Red</Fire_Projectile_Type>
@@ -2948,8 +2949,8 @@
             <Is_Targetable>No</Is_Targetable>
             <Is_Destroyable>No</Is_Destroyable>
 
-            <Fire_Bone_A>MuzzleA_11</Fire_Bone_A>
-            <Fire_Bone_B>MuzzleA_11</Fire_Bone_B>
+            <Fire_Bone_A>MuzzleC_01</Fire_Bone_A>
+            <Fire_Bone_B>MuzzleC_01</Fire_Bone_B>
             <Fire_Cone_Width>90.0</Fire_Cone_Width>
             <Fire_Cone_Height>90.0</Fire_Cone_Height>
             <Fire_Projectile_Type>Proj_Ship_Medium_Laser_Cannon_Red</Fire_Projectile_Type>
@@ -3669,13 +3670,14 @@
 
 	</HardPoint>
 
+    <!-- EV_Skipray.ALO has MuzzleA_00 and MuzzleA_02 (no MuzzleA_01) -->
     <HardPoint Name="HP_SKIPRAY_ION_00">
 			<Type> HARD_POINT_WEAPON_LASER </Type>
             <Is_Targetable>No</Is_Targetable>
             <Is_Destroyable>No</Is_Destroyable>
 
-            <Fire_Bone_A>MuzzleA_01</Fire_Bone_A>
-            <Fire_Bone_B>MuzzleA_01</Fire_Bone_B>
+            <Fire_Bone_A>MuzzleA_02</Fire_Bone_A>
+            <Fire_Bone_B>MuzzleA_02</Fire_Bone_B>
             <Fire_Cone_Width>180.0</Fire_Cone_Width>
             <Fire_Cone_Height>20.0</Fire_Cone_Height>
             <Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Small</Fire_Projectile_Type>
@@ -4625,6 +4627,7 @@
 
     </HardPoint>
 
+    <!-- UB_03/04/05_STATION.ALO have no MUZZLEA_00: main cannon fires from HP03_GUN_BONE -->
     <HardPoint Name="HP_Underworld_L3_Station_Main_Cannon">
 		<Type> HARD_POINT_WEAPON_SPECIAL </Type>
 		<Is_Targetable>Yes</Is_Targetable>
@@ -4644,7 +4647,7 @@
 		<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
 		<Death_Explosion_SFXEvent>Unit_Hardpoint_Torpedo_Death</Death_Explosion_SFXEvent>
 
-		<Fire_Bone_A>MUZZLEA_00</Fire_Bone_A>
+		<Fire_Bone_A>HP03_GUN_BONE</Fire_Bone_A>
 		<Fire_Bone_B></Fire_Bone_B>
 		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
 		<Fire_Cone_Width>40.0</Fire_Cone_Width>		<!-- 20 degrees on either side -->
@@ -5053,6 +5056,7 @@
         <Damage_Particles>HP_rightshieldgen_00_EMITDAMAGE</Damage_Particles>
 	</HardPoint>
 
+	<!-- RV_GARGANTUAN.ALO has no MUZZLEA_/MUZZLEB_ bones: turrets fire from their own HP_turret_*_BONE -->
 	<HardPoint Name="HP_Gargantuan_Main_Turret_Front">
 		<Type> HARD_POINT_WEAPON_LASER </Type>
 		<Is_Targetable>Yes</Is_Targetable>
@@ -5071,7 +5075,7 @@
 
 		<Death_Breakoff_Prop> Hardpoint_Breakoff_Gargantuan_Main_Gun_Front </Death_Breakoff_Prop>
 
-		<Fire_Bone_A>MUZZLEB_00</Fire_Bone_A>
+		<Fire_Bone_A>HP_turret_front_00_BONE</Fire_Bone_A>
 		<Fire_Bone_B></Fire_Bone_B>
 		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
 		<Fire_Cone_Width>20.0</Fire_Cone_Width>
@@ -5120,7 +5124,7 @@
 
 		<Death_Breakoff_Prop> Hardpoint_Breakoff_Gargantuan_Main_Gun_Back </Death_Breakoff_Prop>
 
-		<Fire_Bone_A>MUZZLEB_01</Fire_Bone_A>
+		<Fire_Bone_A>HP_turret_back_00_BONE</Fire_Bone_A>
 		<Fire_Bone_B></Fire_Bone_B>
 		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
 		<Fire_Cone_Width>20.0</Fire_Cone_Width>
@@ -5169,7 +5173,7 @@
 
 		<Death_Breakoff_Prop> Hardpoint_Breakoff_Gargantuan_Small_Gun_Front_Left </Death_Breakoff_Prop>
 
-		<Fire_Bone_A>MUZZLEA_00</Fire_Bone_A>
+		<Fire_Bone_A>HP_turret_FRONT_L_00_BONE</Fire_Bone_A>
 		<Fire_Bone_B></Fire_Bone_B>
 		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
 		<Fire_Cone_Width>220.0</Fire_Cone_Width>
@@ -5218,7 +5222,7 @@
 
 		<Death_Breakoff_Prop> Hardpoint_Breakoff_Gargantuan_Small_Gun_Front_Right </Death_Breakoff_Prop>
 
-		<Fire_Bone_A>MUZZLEA_01</Fire_Bone_A>
+		<Fire_Bone_A>HP_turret_FRONT_R_00_BONE</Fire_Bone_A>
 		<Fire_Bone_B></Fire_Bone_B>
 		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
 		<Fire_Cone_Width>220.0</Fire_Cone_Width>
@@ -5267,7 +5271,7 @@
 
 		<Death_Breakoff_Prop> Hardpoint_Breakoff_Gargantuan_Small_Gun_Back_Left </Death_Breakoff_Prop>
 
-		<Fire_Bone_A>MUZZLEA_03</Fire_Bone_A>
+		<Fire_Bone_A>HP_turret_BACK_L_00_BONE</Fire_Bone_A>
 		<Fire_Bone_B></Fire_Bone_B>
 		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
 		<Fire_Cone_Width>220.0</Fire_Cone_Width>
@@ -5316,7 +5320,7 @@
 
 		<Death_Breakoff_Prop> Hardpoint_Breakoff_Gargantuan_Small_Gun_Back_Right </Death_Breakoff_Prop>
 
-		<Fire_Bone_A>MUZZLEA_02</Fire_Bone_A>
+		<Fire_Bone_A>HP_turret_BACK_R_00_BONE</Fire_Bone_A>
 		<Fire_Bone_B></Fire_Bone_B>
 		<Randomize_Between_Fire_Bones> No </Randomize_Between_Fire_Bones>
 		<Fire_Cone_Width>220.0</Fire_Cone_Width>

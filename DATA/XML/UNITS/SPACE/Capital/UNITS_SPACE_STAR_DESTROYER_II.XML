@@ -85,7 +85,7 @@
 			HP_Star_Destroyer_28
 		</HardPoints>
 
-		<Population_Value>7</Population_Value>
+		<Population_Value>6</Population_Value>
 
 		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 
@@ -241,7 +241,7 @@
 
 		<!-- Build Requirements -->
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
@@ -249,7 +249,7 @@
 		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
 		<Lua_Script>StarDestroyer</Lua_Script>
 
-		<Population_Value>7</Population_Value>
+		<Population_Value>6</Population_Value>
 
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
 		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
@@ -295,7 +295,7 @@
 		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
 		<Lua_Script>StarDestroyer</Lua_Script>
 
-		<Population_Value>7</Population_Value>
+		<Population_Value>6</Population_Value>
 
 		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 3</Starting_Spawned_Units_Tech_0>
 		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>

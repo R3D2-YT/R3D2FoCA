@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<!-- Nebulon-C escort frigate (NRv_NebulonC_Base.ALO), 2026-12-02. The Rebels' replacement for the Nebulon-B: a little
+     tougher and better armed, same role (Tier II, Power to Shields, Defend ability, Nebulon-B voice lines).
+     Variant of Nebulon_B_Frigate; hardpoints in Hardpoints/HardPoints_Nebulon_C.xml. Icon is the Nebulon-B's for now. -->
+<Nebulon_C_Units>
+
+	<SpaceUnit Name="Nebulon_C_Frigate">
+		<Variant_Of_Existing_Type>Nebulon_B_Frigate</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_NEBULON_C</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_NEBULON_C </Encyclopedia_Text>
+		<Space_Model_Name>NRv_NebulonC_Base.ALO</Space_Model_Name>
+		<GUI_Model_Name>NRv_NebulonC_Base.ALO</GUI_Model_Name>
+		<Scale_Factor>0.2</Scale_Factor>
+		<Select_Box_Scale>360</Select_Box_Scale>
+		<Death_Clone>Damage_Normal</Death_Clone>
+		<Affiliation>Rebel, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
+		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
+		<Required_Star_Base_Level>1</Required_Star_Base_Level>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+		<Target_Bones> Shield_00, Engines_00 </Target_Bones>
+		<Max_Speed>2.1</Max_Speed>
+		<Tactical_Health>1150</Tactical_Health>
+		<Autoresolve_Health>2000</Autoresolve_Health>
+		<Shield_Points>560</Shield_Points>
+		<AI_Combat_Power>1500</AI_Combat_Power>
+		<Population_Value>3</Population_Value>
+		<Build_Cost_Credits>1385</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>1385</Tactical_Build_Cost_Multiplayer>
+		<HardPoints>
+			HP_Nebulon_C_Turbo_00,
+			HP_Nebulon_C_Turbo_01,
+			HP_Nebulon_C_Turbo_02,
+			HP_Nebulon_C_Turbo_03,
+			HP_Nebulon_C_Turbo_04,
+			HP_Nebulon_C_Laser_00,
+			HP_Nebulon_C_Laser_01,
+			HP_Nebulon_C_Laser_02,
+			HP_Nebulon_C_Laser_03,
+			HP_Nebulon_C_Shield,
+			HP_Nebulon_C_Engines
+		</HardPoints>
+	</SpaceUnit>
+
+</Nebulon_C_Units>

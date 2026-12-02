@@ -956,4 +956,27 @@
 		(2500 > Variable_Target.DistanceToNearestEnemy {Parameter_Category = GameObjectCategoryType[Frigate | Capital]})
 	</Need_To_Defend_Space_Station>
 
+
+	<!-- R3D2FoCA: skirmish only (campaign shipyards can't build mid-battle).
+	Want the next shipyard as soon as the starbase level offers it and we don't own one yet.
+	Ranked above generic unit building (~1-11), but yields while saving for a station upgrade or refinery.
+	-->
+	<Tactical_Multiplayer_Should_Build_Shipyard_Space>
+		(Game.IsCampaignGame == 0)
+		*
+		(1 - Function_Is_Saving_For_Refineries_Space.Evaluate)
+		*
+		(1 - Function_Skirmish_Needs_New_Space_Station.Evaluate)
+		*
+		25.0
+		*
+		(
+			(Variable_Self.BaseLevel >= 2.0) * (Variable_Self.HasUnit {Parameter_Type = "Tier_I_Shipyard_Skirmish"} == 0)
+			+
+			(Variable_Self.BaseLevel >= 3.0) * (Variable_Self.HasUnit {Parameter_Type = "Tier_II_Shipyard_Skirmish"} == 0)
+			+
+			(Variable_Self.BaseLevel >= 4.0) * (Variable_Self.HasUnit {Parameter_Type = "Tier_III_Shipyard_Skirmish"} == 0)
+		)
+	</Tactical_Multiplayer_Should_Build_Shipyard_Space>
+
 </Equations>

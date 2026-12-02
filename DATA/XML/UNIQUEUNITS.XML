@@ -91,7 +91,7 @@
 		<Score_Cost_Credits> 50000 </Score_Cost_Credits>
         <Build_Cost_Credits>19500</Build_Cost_Credits>
 		<CategoryMask> Capital | SpaceHero | AntiFrigate </CategoryMask>
-		<Population_Value>4</Population_Value>
+		<Population_Value>6</Population_Value>
 
 		<Neutralization_Cost>2000.0</Neutralization_Cost>
 		<Can_Be_Neutralized_By_Major_Heroes>Yes</Can_Be_Neutralized_By_Major_Heroes>
@@ -414,6 +414,7 @@
 	
 	<!-- Home One is used by Admiral Ackbar (Rebel Major Hero) during space battles - released during story arc -->
 	<UniqueUnit Name="Home_One">
+		<Tech_Level>99</Tech_Level>	<!-- story-spawned or cut: never built -->
 		<Text_ID>TEXT_UNIT_HOME_ONE</Text_ID>
 		<Encyclopedia_Text> TEXT_TOOLTIP_HOME_ONE_01 </Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_FLEET_COMMANDER </Encyclopedia_Unit_Class>
@@ -508,7 +509,7 @@
 
 		<Death_SFXEvent_Start_Die>SFX_Death_Bombard</Death_SFXEvent_Start_Die>
 
-		<Population_Value>4</Population_Value>
+		<Population_Value>8</Population_Value>
 
 		<Neutralization_Cost>3000.0</Neutralization_Cost>
 		<Can_Be_Neutralized_By_Major_Heroes>Yes</Can_Be_Neutralized_By_Major_Heroes>
@@ -933,6 +934,7 @@
 
 	<!-- The Millennium Falcon is used by Han Solo & Chewbacca (Rebel Major Hero) during space battles -->
 	<UniqueUnit Name="Millennium_Falcon">
+		<Tech_Level>99</Tech_Level>	<!-- story-spawned or cut: never built -->
 		<Text_ID>TEXT_UNIT_MILLENNIUM_FALCON</Text_ID>
 		<Encyclopedia_Good_Against> TIE_Fighter TIE_Scout Skipray_Blastboat</Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Tartan_Patrol_Cruiser Crusader_Gunship</Encyclopedia_Vulnerable_To>
@@ -1444,9 +1446,9 @@
 		<Max_Lift>0.0</Max_Lift>
 
 		<Affiliation>Rebel</Affiliation>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>99</Tech_Level>
 		<Autoresolve_Health>1800</Autoresolve_Health>
 		<Damage>20</Damage>
 		<Shield_Points>1000</Shield_Points>
@@ -1592,6 +1594,7 @@
 
 	<UniqueUnit Name="Sundered_Heart_Cinematic_Clone">
 		<Variant_Of_Existing_Type>Sundered_Heart</Variant_Of_Existing_Type>
+		<Tech_Level>99</Tech_Level>
 	</UniqueUnit>
 
 
@@ -2348,6 +2351,7 @@
 
 
 	<UniqueUnit Name="Moldy_Crow">
+		<Population_Value>2</Population_Value>
 		<Text_ID>TEXT_UNIT_MOLDY_CROW</Text_ID>
 		<Land_Model_Name>NV_MOLDYCROW_LANDING.ALO</Land_Model_Name>
 		<Space_Model_Name>NV_MOLDYCROW.ALO</Space_Model_Name>

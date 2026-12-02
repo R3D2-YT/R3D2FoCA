@@ -169,12 +169,12 @@
 		<Is_Bomber>no</Is_Bomber>
 		<Autoresolve_Health>300</Autoresolve_Health>
 		<Damage>25</Damage>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Build_Cost_Credits>535</Build_Cost_Credits>
 		<Build_Time_Seconds>15</Build_Time_Seconds>
 		<Build_Tab_Space_Units>No</Build_Tab_Space_Units>
-		<Tech_Level>4</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline />
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Special_Structures />
@@ -248,6 +248,9 @@
 		
 	</Squadron>
 
-
+	<Squadron Name="TIE_Interceptor_Squadron_Pentastar">
+		<Variant_Of_Existing_Type>TIE_Interceptor_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Pentastar</Affiliation>
+	</Squadron>
 
 </TIE_Interceptor_Files>

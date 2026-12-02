@@ -9,7 +9,7 @@
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>30</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Rebel, Independant</Affiliation>
 		<Build_Cost_Credits>500</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<Build_Time_Seconds>45</Build_Time_Seconds>

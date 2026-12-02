@@ -1,0 +1,209 @@
+<?xml version="1.0"?>
+<!-- Eriadu Authority: faction variants of existing units. Each inherits everything from its parent and overrides
+     affiliation, requirements Eriadu cannot build (KDY), and hangars: TIE Interceptors are Eriadu's primary fighter,
+     so every TIE Fighter squadron in a hangar is replaced by a TIE Interceptor squadron (bombers unchanged). -->
+<Eriadu_Units>
+	<Squadron Name="Eriadu_TIE_Interceptor_Squadron">
+		<Variant_Of_Existing_Type>TIE_Interceptor_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</Squadron>
+
+	<Squadron Name="Eriadu_TIE_Defender_Squadron">
+		<Variant_Of_Existing_Type>TIE_Defender_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</Squadron>
+
+	<Squadron Name="Eriadu_TIE_Scout_Squadron">
+		<Variant_Of_Existing_Type>TIE_Scout_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</Squadron>
+
+	<SpaceUnit Name="Eriadu_Raider">
+		<Variant_Of_Existing_Type>Raider_I</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Dreadnought">
+		<Variant_Of_Existing_Type>E_Dreadnought</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>4720</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4720</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 6</Reserve_Spawned_Units_Tech_0>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Acclamator">
+		<Variant_Of_Existing_Type>Acclamator_Assault_Ship</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>4885</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4885</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Interdictor">
+		<Variant_Of_Existing_Type>Interdictor_Cruiser</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Victory_Destroyer_I">
+		<Variant_Of_Existing_Type>Victory_Destroyer_I_E</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>8635</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>8635</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 6</Reserve_Spawned_Units_Tech_0>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Gladiator">
+		<Variant_Of_Existing_Type>Gladiator</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>4675</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4675</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Venator">
+		<Variant_Of_Existing_Type>Venator_Destroyer</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>9290</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>9290</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 3</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 9</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 5</Reserve_Spawned_Units_Tech_0>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Star_Destroyer">
+		<Variant_Of_Existing_Type>Star_Destroyer_E</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>19415</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>19415</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 3</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 8</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Star_Destroyer_II">
+		<Variant_Of_Existing_Type>Star_Destroyer_II_E</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>18550</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>18550</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 3</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 12</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+	</SpaceUnit>
+
+	<!-- Praetor Mk II Battlecruiser (Eriadu only). Built on the ISD so it keeps every ISD sound effect and voice line.
+	     Model is ~4.9x the ISD model's length in model units; scale 0.16 makes it ~2.6x an ISD in game (canon proportion).
+	     Hardpoints: Hardpoints/HardPoints_Praetor.xml. No shield-generator/hangar/engine bones on the model; the fighter bay
+	     hardpoint sits on Root (hull centre) so squadrons can spawn. Shields and engines can't be targeted. -->
+	<SpaceUnit Name="Eriadu_Praetor_Battlecruiser">
+		<Variant_Of_Existing_Type>Star_Destroyer_E_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>29910</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>29910</Build_Cost_Credits>
+		<Text_ID>TEXT_UNIT_PRAETOR</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_PRAETOR </Encyclopedia_Text>
+		<Space_Model_Name>Praetor_MarkII_Battlecruiser.ALO</Space_Model_Name>
+		<GUI_Model_Name>Praetor_MarkII_Battlecruiser.ALO</GUI_Model_Name>
+		<Icon_Name>I_BUTTON_PRAETOR.tga</Icon_Name>
+		<Scale_Factor>0.16</Scale_Factor>
+		<Select_Box_Scale>1600</Select_Box_Scale>
+		<GUI_Bracket_Height>900</GUI_Bracket_Height>
+		<Affiliation>Eriadu, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
+		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
+		<HardPoints>
+			HP_Praetor_Turbolaser_01,
+			HP_Praetor_Turbolaser_02,
+			HP_Praetor_Turbolaser_03,
+			HP_Praetor_Turbolaser_04,
+			HP_Praetor_Turbolaser_05,
+			HP_Praetor_Turbolaser_06,
+			HP_Praetor_Turbolaser_07,
+			HP_Praetor_Turbolaser_08,
+			HP_Praetor_Turbolaser_09,
+			HP_Praetor_Turbolaser_10,
+			HP_Praetor_Turbolaser_11,
+			HP_Praetor_Turbolaser_12,
+			HP_Praetor_Turbolaser_13,
+			HP_Praetor_Turbolaser_14,
+			HP_Praetor_Turbolaser_15,
+			HP_Praetor_Turbolaser_16,
+			HP_Praetor_Turbolaser_17,
+			HP_Praetor_Turbolaser_18,
+			HP_Praetor_Turbolaser_19,
+			HP_Praetor_Turbolaser_20,
+			HP_Praetor_Turbolaser_21,
+			HP_Praetor_Turbolaser_22,
+			HP_Praetor_Ion_01,
+			HP_Praetor_Ion_02,
+			HP_Praetor_Ion_03,
+			HP_Praetor_Ion_04,
+			HP_Praetor_Ion_05,
+			HP_Praetor_Ion_06,
+			HP_Praetor_Ion_07,
+			HP_Praetor_Ion_08,
+			HP_Praetor_Ion_09,
+			HP_Praetor_Ion_10,
+			HP_Praetor_Ion_11,
+			HP_Praetor_Ion_12,
+			HP_Praetor_Ion_13,
+			HP_Praetor_Ion_14,
+			HP_Praetor_Ion_15,
+			HP_Praetor_Ion_16,
+			HP_Praetor_Ion_17,
+			HP_Praetor_Ion_18,
+			HP_Praetor_Ion_19,
+			HP_Praetor_Ion_20,
+			HP_Praetor_Ion_21,
+			HP_Praetor_Ion_22,
+			HP_Praetor_Missile_01,
+			HP_Praetor_Missile_02,
+			HP_Praetor_Fighter_Bay
+		</HardPoints>
+		<Tactical_Health>14000</Tactical_Health>
+		<Autoresolve_Health>14000</Autoresolve_Health>
+		<Shield_Points>7000</Shield_Points>
+		<Shield_Refresh_Rate>90</Shield_Refresh_Rate>
+		<Energy_Capacity>14000</Energy_Capacity>
+		<Energy_Refresh_Rate>1200</Energy_Refresh_Rate>
+		<Max_Speed>1.0</Max_Speed>
+		<Max_Rate_Of_Turn>0.2</Max_Rate_Of_Turn>
+		<Population_Value>10</Population_Value>
+		<AI_Combat_Power>11000</AI_Combat_Power>
+		<Score_Cost_Credits>90000</Score_Cost_Credits>
+		<Space_FOW_Reveal_Range>1500.0</Space_FOW_Reveal_Range>
+		<Targeting_Max_Attack_Distance>2200.0</Targeting_Max_Attack_Distance>
+		<Tactical_Build_Time_Seconds>55</Tactical_Build_Time_Seconds>
+		<Build_Time_Seconds>90</Build_Time_Seconds>
+		<Death_Clone>Damage_Normal</Death_Clone>
+		<!-- Eriadu primary fighter: TIE Interceptors -->
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 4</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 10</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 5</Reserve_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+	</SpaceUnit>
+
+	<!-- 2026-12-02 -->
+	<Squadron Name="Eriadu_Missile_Boat_Squadron">
+		<Variant_Of_Existing_Type>Missile_Boat_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</Squadron>
+
+	<SpaceUnit Name="Eriadu_Procursator">
+		<Variant_Of_Existing_Type>Procursator_Star_Destroyer</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</SpaceUnit>
+
+</Eriadu_Units>

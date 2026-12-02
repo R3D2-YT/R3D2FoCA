@@ -16,7 +16,7 @@
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>15</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health> <!-- changed to reflect unit health w/ size-->
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Rebel, Independant</Affiliation>
 		<Build_Cost_Credits>52</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<Build_Time_Seconds>10</Build_Time_Seconds>
@@ -79,6 +79,7 @@
 	
 	<GroundCompany Name="Rebel_Mini_Infantry_Squad">
 		<Variant_Of_Existing_Type>Rebel_Infantry_Squad</Variant_Of_Existing_Type>
+		<Affiliation>Rebel, Independant</Affiliation>
 		<Company_Units> Squad_Rebel_Trooper, Squad_Rebel_Trooper, Squad_Rebel_Trooper, Squad_Rebel_Trooper, Squad_Rebel_Trooper</Company_Units>
 		<Tech_Level>6</Tech_Level>
 		<Build_Tab_Land_Units>No</Build_Tab_Land_Units>
@@ -100,6 +101,7 @@
 	
 	
 	<GroundCompany Name="Rebel_Pod_Walker_Company">
+		<Tech_Level>99</Tech_Level>
 		<Text_ID>TEXT_UNIT_POD_WALKER_COMPANY</Text_ID>
 		<Encyclopedia_Good_Against> Stormtrooper Scout_Trooper </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> M1_Repulsor_Tank UC_Empire_Buildable_Anti_Vehicle_Turret  </Encyclopedia_Vulnerable_To>
@@ -125,7 +127,7 @@
 		<Ship_Class>tank</Ship_Class>
 		<Company_Transport_Unit>Gallofree_Transport</Company_Transport_Unit>
 		<Company_Units>Pod_Walker_Rebel, Pod_Walker_Rebel, Pod_Walker_Rebel</Company_Units>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		
   		<Encyclopedia_Text>TEXT_TOOLTIP_PODWALKER</Encyclopedia_Text>
@@ -161,11 +163,12 @@
 	<!--multiplayer cantina-->
 	<GroundCompany Name="RN_Rebel_Pod_Walker_Company">
 		<Variant_Of_Existing_Type>Rebel_Pod_Walker_Company</Variant_Of_Existing_Type>
+		<Tech_Level>99</Tech_Level>
 		<Company_Units>Pod_Walker_Rebel, Pod_Walker_Rebel</Company_Units>
 		<Tactical_Build_Cost_Multiplayer>250</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>6</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 	</GroundCompany>
 	<!--multiplayer cantina-->
@@ -175,6 +178,7 @@
 <!-- Used for exploding Rebel buildings -->
 
 	<GroundCompany Name="Rebel_Survivors_Small">
+		<Tech_Level>99</Tech_Level>
 		<Text_ID>TEXT_UNIT_REBEL_TROOPER</Text_ID>
 		
 		<Is_Dummy>Yes</Is_Dummy>
@@ -182,7 +186,7 @@
 		<Autoresolve_Health>100</Autoresolve_Health>
 		<Affiliation>Rebel</Affiliation>
 		<Build_Tab_Land_Units>No</Build_Tab_Land_Units>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
 		<Formation_Priority>1</Formation_Priority>
@@ -211,13 +215,14 @@
 
 
 	<GroundCompany Name="Rebel_Survivors_Medium">
+		<Tech_Level>99</Tech_Level>
 		<Text_ID>TEXT_UNIT_REBEL_TROOPER</Text_ID>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>8</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
 		<Affiliation>Rebel</Affiliation>
 		<Build_Tab_Land_Units>No</Build_Tab_Land_Units>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
 		<Formation_Priority>1</Formation_Priority>
@@ -245,13 +250,14 @@
 
 
 	<GroundCompany Name="Rebel_Survivors_Large">
+		<Tech_Level>99</Tech_Level>
 		<Text_ID>TEXT_UNIT_REBEL_TROOPER</Text_ID>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>8</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
 		<Affiliation>Rebel</Affiliation>
 		<Build_Tab_Land_Units>No</Build_Tab_Land_Units>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
 		<Formation_Priority>1</Formation_Priority>
@@ -280,13 +286,14 @@
 
 
 	<GroundCompany Name="Rebel_Prisoner_Team">
+		<Tech_Level>99</Tech_Level>
 		<Text_ID>TEXT_UNIT_REBEL_TROOPER</Text_ID>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>8</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
 		<Affiliation>Rebel</Affiliation>
 		<Build_Tab_Land_Units>No</Build_Tab_Land_Units>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
 		<Formation_Priority>1</Formation_Priority>

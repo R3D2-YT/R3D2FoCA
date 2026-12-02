@@ -173,7 +173,7 @@
 
 		<Tactical_Bribe_Cost>4000</Tactical_Bribe_Cost>
 		<Tech_Level>1</Tech_Level>
-		<Population_Value>4</Population_Value>
+		<Population_Value>8</Population_Value>
 
 		<Encyclopedia_Text>
 			TEXT_TOOLTIP_INVINCIBLE
@@ -201,8 +201,8 @@
 		<Encyclopedia_Good_Against> Ton_Falk_Carrier_No_Fighters Quasar_Carrier R_Dreadnought </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-Wing TIE_Bomber Star_Destroyer_E_No_Fighters </Encyclopedia_Vulnerable_To>
 		<Required_Special_Structures>Tier_III_Shipyard, Rendili</Required_Special_Structures>
-		<Affiliation>Underworld</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<Affiliation>Underworld, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
 
 		<Starting_Spawned_Units_Tech_0>Z95_Headhunter_Underworld_Squadron, 2</Starting_Spawned_Units_Tech_0>
 		<Reserve_Spawned_Units_Tech_0>Z95_Headhunter_Underworld_Squadron, 6</Reserve_Spawned_Units_Tech_0>
@@ -216,8 +216,8 @@
 		<Encyclopedia_Good_Against> Ton_Falk_Carrier_No_Fighters Quasar_Carrier R_Dreadnought </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-Wing TIE_Bomber Star_Destroyer_E_No_Fighters </Encyclopedia_Vulnerable_To>
 		<Required_Special_Structures>Tier_III_Shipyard, Rendili</Required_Special_Structures>
-		<Affiliation>Empire</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<Affiliation>Empire, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
 
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
 		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 6</Reserve_Spawned_Units_Tech_0>
@@ -231,8 +231,8 @@
 		<Encyclopedia_Good_Against> Ton_Falk_Carrier_No_Fighters Quasar_Carrier R_Dreadnought </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-Wing TIE_Bomber Star_Destroyer_E_No_Fighters </Encyclopedia_Vulnerable_To>
 		<Required_Special_Structures>Tier_III_Shipyard, Rendili</Required_Special_Structures>
-		<Affiliation>Rebel</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<Affiliation>Rebel, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
 
 		<Starting_Spawned_Units_Tech_0>Z95_Headhunter_Rebel_Squadron, 2</Starting_Spawned_Units_Tech_0>
 		<Reserve_Spawned_Units_Tech_0>Z95_Headhunter_Rebel_Squadron, 6</Reserve_Spawned_Units_Tech_0>

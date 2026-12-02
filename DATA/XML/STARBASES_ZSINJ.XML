@@ -23,7 +23,7 @@
 		<Build_Time_Seconds>25</Build_Time_Seconds>
 		<Build_Tab_Space_Station>Yes</Build_Tab_Space_Station>
 		<Size_Value>10</Size_Value>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>1</Base_Level>
 		<Behavior>DUMMY_STAR_BASE, SELECTABLE</Behavior>
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, SPAWN_SQUADRON, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, ION_STUN_EFFECT</SpaceBehavior>
@@ -306,7 +306,7 @@
 		<Build_Time_Seconds>60</Build_Time_Seconds>
 		<Build_Tab_Space_Station>Yes</Build_Tab_Space_Station>
 		<Size_Value>30</Size_Value>
-		<Tech_Level>2</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>3</Base_Level>
 		<Behavior>DUMMY_STAR_BASE, SELECTABLE</Behavior>
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, SPAWN_SQUADRON, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, ION_STUN_EFFECT</SpaceBehavior>
@@ -459,7 +459,7 @@
 		<Build_Time_Seconds>90</Build_Time_Seconds>
 		<Build_Tab_Space_Station>Yes</Build_Tab_Space_Station>
 		<Size_Value>40</Size_Value>
-		<Tech_Level>3</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>4</Base_Level>
 		<Behavior>DUMMY_STAR_BASE, SELECTABLE</Behavior>
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, SPAWN_SQUADRON, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, ION_STUN_EFFECT</SpaceBehavior>
@@ -613,7 +613,7 @@
 		<Build_Time_Seconds>150</Build_Time_Seconds>
 		<Build_Tab_Space_Station>Yes</Build_Tab_Space_Station>
 		<Size_Value>50</Size_Value>
-		<Tech_Level>4</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>5</Base_Level>
 		<Behavior>DUMMY_STAR_BASE, SELECTABLE</Behavior>
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, SPAWN_SQUADRON, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, ION_STUN_EFFECT</SpaceBehavior>
@@ -779,10 +779,10 @@
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, SPAWN_SQUADRON, ION_STUN_EFFECT</SpaceBehavior>
 		<Tactical_Buildable_Objects_Multiplayer> 
 			Zsinj,
-				TIE_Interceptor_Squadron,
-				ES_Enhanced_Reactors_L1_Upgrade,
-				ES_Reinforced_Armor_L1_Upgrade,
-				ES_Level_Two_Starbase_Upgrade,
+				Zsinj_TIE_Interceptor_Squadron,
+				Zsinj_ES_Enhanced_Reactors_L1_Upgrade,
+				Zsinj_ES_Reinforced_Armor_L1_Upgrade,
+				Zsinj_ES_Level_Two_Starbase_Upgrade
 		</Tactical_Buildable_Objects_Multiplayer>
 		<Visible_To_Enemies_When_Empty>True</Visible_To_Enemies_When_Empty>
 	
@@ -848,14 +848,12 @@
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, SPAWN_SQUADRON, ION_STUN_EFFECT</SpaceBehavior>
 		<Tactical_Buildable_Objects_Multiplayer> 
 			Zsinj,
-				TIE_Interceptor_Squadron,
-				TIE_Scout_Squadron,
+				Zsinj_TIE_Interceptor_Squadron,
 				Tier_I_Shipyard_Skirmish,
-				Boba_Fett_Team_Space_MP,
-				ES_Enhanced_Reactors_L1_Upgrade,
-				ES_Reinforced_Armor_L1_Upgrade,
-				ES_Improved_Weapons_L1_Upgrade,
-				ES_Level_Three_Starbase_Upgrade,
+				Zsinj_ES_Enhanced_Reactors_L1_Upgrade,
+				Zsinj_ES_Reinforced_Armor_L1_Upgrade,
+				Zsinj_ES_Improved_Weapons_L1_Upgrade,
+				Zsinj_ES_Level_Three_Starbase_Upgrade
 		</Tactical_Buildable_Objects_Multiplayer>
 		<Visible_To_Enemies_When_Empty>True</Visible_To_Enemies_When_Empty>
 	
@@ -920,20 +918,18 @@
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, SPAWN_SQUADRON, ION_STUN_EFFECT</SpaceBehavior>
 		<Tactical_Buildable_Objects_Multiplayer> 
 			Zsinj,
-				TIE_Fighter_Squadron,
-				Boba_Fett_Team_Space_MP,
-				Darth_Team_Space_MP,
+				Zsinj_TIE_Interceptor_Squadron,
 				Tier_I_Shipyard_Skirmish,
 				Tier_II_Shipyard_Skirmish,
-				ES_Enhanced_Reactors_L1_Upgrade,
-				ES_Enhanced_Reactors_L2_Upgrade,
-				ES_Reinforced_Armor_L1_Upgrade,
-				ES_Reinforced_Armor_L2_Upgrade,
-				ES_Improved_Weapons_L1_Upgrade,
-				ES_Improved_Weapons_L2_Upgrade,
-				ES_Improved_Defenses_L1_Upgrade,
-				ES_Hypervelocity_Gun_Use_Upgrade,
-				ES_Level_Four_Starbase_Upgrade,
+				Zsinj_ES_Enhanced_Reactors_L1_Upgrade,
+				Zsinj_ES_Enhanced_Reactors_L2_Upgrade,
+				Zsinj_ES_Reinforced_Armor_L1_Upgrade,
+				Zsinj_ES_Reinforced_Armor_L2_Upgrade,
+				Zsinj_ES_Improved_Weapons_L1_Upgrade,
+				Zsinj_ES_Improved_Weapons_L2_Upgrade,
+				Zsinj_ES_Improved_Defenses_L1_Upgrade,
+				Zsinj_ES_Hypervelocity_Gun_Use_Upgrade,
+				Zsinj_ES_Level_Four_Starbase_Upgrade
 		</Tactical_Buildable_Objects_Multiplayer>
 		<Visible_To_Enemies_When_Empty>True</Visible_To_Enemies_When_Empty>
 	
@@ -998,25 +994,20 @@
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, SPAWN_SQUADRON, ION_STUN_EFFECT</SpaceBehavior>
 		<Tactical_Buildable_Objects_Multiplayer> 
 			Zsinj,
-				TIE_Fighter_Squadron,
-				TIE_Defender_Squadron,
-				Boba_Fett_Team_Space_MP,
-				Darth_Team_Space_MP,
-				Admonitor_Star_Destroyer,
+				Zsinj_TIE_Interceptor_Squadron,
 				Tier_I_Shipyard_Skirmish,
 				Tier_II_Shipyard_Skirmish,
 				Tier_III_Shipyard_Skirmish,
-				ES_Enhanced_Reactors_L1_Upgrade,
-				ES_Enhanced_Reactors_L2_Upgrade,
-				ES_Reinforced_Armor_L1_Upgrade,
-				ES_Reinforced_Armor_L2_Upgrade,
-				ES_Improved_Weapons_L1_Upgrade,
-				ES_Improved_Weapons_L2_Upgrade,
-				ES_Improved_Defenses_L1_Upgrade,
-				ES_Improved_Defenses_L2_Upgrade,
-				ES_Hypervelocity_Gun_Use_Upgrade,
-				ES_Level_Five_Starbase_Upgrade,
-
+				Zsinj_ES_Enhanced_Reactors_L1_Upgrade,
+				Zsinj_ES_Enhanced_Reactors_L2_Upgrade,
+				Zsinj_ES_Reinforced_Armor_L1_Upgrade,
+				Zsinj_ES_Reinforced_Armor_L2_Upgrade,
+				Zsinj_ES_Improved_Weapons_L1_Upgrade,
+				Zsinj_ES_Improved_Weapons_L2_Upgrade,
+				Zsinj_ES_Improved_Defenses_L1_Upgrade,
+				Zsinj_ES_Improved_Defenses_L2_Upgrade,
+				Zsinj_ES_Hypervelocity_Gun_Use_Upgrade,
+				Zsinj_ES_Level_Five_Starbase_Upgrade
 		</Tactical_Buildable_Objects_Multiplayer>
 		<Visible_To_Enemies_When_Empty>True</Visible_To_Enemies_When_Empty>
 	
@@ -1101,29 +1092,22 @@
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, SPAWN_SQUADRON, ION_STUN_EFFECT</SpaceBehavior>
 		<Tactical_Buildable_Objects_Multiplayer> 
 			Zsinj,
-				TIE_Fighter_Squadron,
-				TIE_Defender_Squadron,
-				Boba_Fett_Team_Space_MP,
-				Darth_Team_Space_MP,
-				Accuser_Star_Destroyer,
-				Admonitor_Star_Destroyer,
+				Zsinj_TIE_Interceptor_Squadron,
 				Tier_I_Shipyard_Skirmish,
 				Tier_II_Shipyard_Skirmish,
 				Tier_III_Shipyard_Skirmish,
-				<!--Executor_Super_Star_Destroyer,-->  <!-- Uncomment this line to use the Executor in multiplayer-->
-				ES_Enhanced_Reactors_L1_Upgrade,
-				ES_Enhanced_Reactors_L2_Upgrade,
-				ES_Enhanced_Reactors_L3_Upgrade,
-				ES_Reinforced_Armor_L1_Upgrade,
-				ES_Reinforced_Armor_L2_Upgrade,
-				ES_Reinforced_Armor_L3_Upgrade,
-				ES_Improved_Weapons_L1_Upgrade,
-				ES_Improved_Weapons_L2_Upgrade,
-				ES_Improved_Weapons_L3_Upgrade,
-				ES_Improved_Defenses_L1_Upgrade,
-				ES_Improved_Defenses_L2_Upgrade,
-				ES_Improved_Defenses_L3_Upgrade,
-				ES_Hypervelocity_Gun_Use_Upgrade,
+				Zsinj_ES_Enhanced_Reactors_L2_Upgrade,
+				Zsinj_ES_Enhanced_Reactors_L3_Upgrade,
+				Zsinj_ES_Reinforced_Armor_L1_Upgrade,
+				Zsinj_ES_Reinforced_Armor_L2_Upgrade,
+				Zsinj_ES_Reinforced_Armor_L3_Upgrade,
+				Zsinj_ES_Improved_Weapons_L1_Upgrade,
+				Zsinj_ES_Improved_Weapons_L2_Upgrade,
+				Zsinj_ES_Improved_Weapons_L3_Upgrade,
+				Zsinj_ES_Improved_Defenses_L1_Upgrade,
+				Zsinj_ES_Improved_Defenses_L2_Upgrade,
+				Zsinj_ES_Improved_Defenses_L3_Upgrade,
+				Zsinj_ES_Hypervelocity_Gun_Use_Upgrade
 		</Tactical_Buildable_Objects_Multiplayer>
 		<Visible_To_Enemies_When_Empty>True</Visible_To_Enemies_When_Empty>
 	

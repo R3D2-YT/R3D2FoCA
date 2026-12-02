@@ -48,11 +48,11 @@
 		<Energy_Capacity>3000</Energy_Capacity>
 		<Energy_Refresh_Rate>500</Energy_Refresh_Rate>
 
-		<Affiliation>Rebel</Affiliation>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
-		<Build_Can_Be_Unlocked_By_Slicer>Yes</Build_Can_Be_Unlocked_By_Slicer>
+		<Affiliation>Rebel, Independant</Affiliation>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
+		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Slice_Cost_Credits>1400</Slice_Cost_Credits>
-		<Tech_Level>4</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -86,7 +86,7 @@
 		<HardPoints>
 			HP_MC30_LASER_00,
 			HP_MC30_LASER_01,
-			HP_MC30_TORP_REAR_DUMMY,
+			<!-- HP_MC30_TORP_REAR_DUMMY: decorative, needs HP_PT_B_Bone which Rv_MC30c.ALO doesn't have -->
 			HP_MC30_TORP_LEFT_FRONT,
 			HP_MC30_TORP_RIGHT_FRONT,
 			HP_MC30_ENGINES_00

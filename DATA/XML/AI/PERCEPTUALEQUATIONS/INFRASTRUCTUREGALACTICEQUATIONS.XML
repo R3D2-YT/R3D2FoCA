@@ -735,4 +735,116 @@
 	</Enemy_Planets_Controlled>
 
 
+
+	<!-- R3D2FoCA: galactic shipyards.
+	Only on planets that don't already have that tier.
+	SCALE DOWN as we approach the desired ratio of shipyards per controlled planet
+	(Tier I ~1 per 2 planets, Tier II ~1 per 3, asteroid ~1 per 4; Tier III: see below).
+	Higher tiers need the tier below somewhere, and prefer planets that already have it.
+	Tier II also prefers Tier III-capable planets, so the yards end up stacked there.
+	Prefer the home planet, planets away from the front and planets with bigger starbases.
+	No shipyard of any kind = big boost, because only starbase fighters can be built without one.
+	-->
+	<Shipyard_Location_Bonus>
+		1.0
+		+
+		2.0 * Function_Is_Home_Planet.Evaluate
+		+
+		(Function_Is_Connected_To_Enemy.Evaluate == 0)
+		+
+		0.5 * Variable_Target.StarbaseLevel
+	</Shipyard_Location_Bonus>
+
+	<Has_No_Shipyards>
+		(0 == Variable_Self.StructureCount {Parameter_Type = "Tier_I_Shipyard", Parameter_Only_Consider_Complete = 0.0}
+				+ Variable_Self.StructureCount {Parameter_Type = "Tier_II_Shipyard", Parameter_Only_Consider_Complete = 0.0}
+				+ Variable_Self.StructureCount {Parameter_Type = "Tier_III_Shipyard", Parameter_Only_Consider_Complete = 0.0}
+				+ Variable_Self.StructureCount {Parameter_Type = "Asteroid_Shipyard", Parameter_Only_Consider_Complete = 0.0})
+	</Has_No_Shipyards>
+
+	<Need_Shipyard_Tier_I>
+		Variable_Self.HasTechToProduce {Parameter_Type = "Tier_I_Shipyard"}
+		*
+		(0 == Variable_Target.StructureCount {Parameter_Type = "Tier_I_Shipyard", Parameter_Only_Consider_Complete = 0.0})
+		*
+		(
+			20 * clamp(0.5 - (Variable_Self.StructureCount {Parameter_Type = "Tier_I_Shipyard", Parameter_Only_Consider_Complete = 0.0} / Variable_Self.PlanetsControlledUnnormalized), 0.0, 0.5)
+			+
+			15 * Function_Has_No_Shipyards.Evaluate
+		)
+		*
+		Function_Shipyard_Location_Bonus.Evaluate
+		*
+		(1.0 - Function_Need_Tech_Upgrade_Unblocked.Evaluate)
+	</Need_Shipyard_Tier_I>
+
+	<Need_Shipyard_Tier_II>
+		Variable_Self.HasTechToProduce {Parameter_Type = "Tier_II_Shipyard"}
+		*
+		(0 == Variable_Target.StructureCount {Parameter_Type = "Tier_II_Shipyard", Parameter_Only_Consider_Complete = 0.0})
+		*
+		(Variable_Self.StructureCount {Parameter_Type = "Tier_I_Shipyard", Parameter_Only_Consider_Complete = 0.0} > 0)
+		*
+		20 * clamp(0.34 - (Variable_Self.StructureCount {Parameter_Type = "Tier_II_Shipyard", Parameter_Only_Consider_Complete = 0.0} / Variable_Self.PlanetsControlledUnnormalized), 0.0, 0.34)
+		*
+		(Function_Shipyard_Location_Bonus.Evaluate + 2.0 * (Variable_Target.StructureCount {Parameter_Type = "Tier_I_Shipyard", Parameter_Only_Consider_Complete = 0.0} > 0) + 2.0 * Function_Is_Tier_III_Shipyard_Planet.Evaluate)
+		*
+		(1.0 - Function_Need_Tech_Upgrade_Unblocked.Evaluate)
+	</Need_Shipyard_Tier_II>
+
+	<!-- Planets that can hold a Tier III shipyard (mirrors Tier_III_Shipyard's Required_Planets in
+	Structures/Shipyards/Shipyards.XML - keep the two lists in sync).
+	Rework_Scarif and Rework_Balmorra are in Required_Planets but don't exist as planets, so they're left out here. -->
+	<Is_Tier_III_Shipyard_Planet>
+		Variable_Target.Type.IsType {Parameter_Type = "Rework_Byss",
+											Parameter_Type = "Rework_Corellia",
+											Parameter_Type = "Rework_Fondor",
+											Parameter_Type = "Rework_Kuat",
+											Parameter_Type = "Rework_Hypori",
+											Parameter_Type = "Rework_Mandalore",
+											Parameter_Type = "Rework_MonCalimari",
+											Parameter_Type = "Rework_The_Maw",
+											Parameter_Type = "Rework_YagaMinor",
+											Parameter_Type = "Rework_Bilbringi",
+											Parameter_Type = "Rework_Rothana",
+											Parameter_Type = "Rework_Foerost",
+											Parameter_Type = "Rework_Jaemus",
+											Parameter_Type = "Rework_OrdTrasi"}
+	</Is_Tier_III_Shipyard_Planet>
+
+	<!-- Tier III: PRIORITY on the planets that can support one. Zero everywhere else.
+	Not scaled down by how many we already own - every eligible planet we hold should get one.
+	Still waits for the first Tier I so basic ship production comes first. -->
+	<Need_Shipyard_Tier_III>
+		Variable_Self.HasTechToProduce {Parameter_Type = "Tier_III_Shipyard"}
+		*
+		Function_Is_Tier_III_Shipyard_Planet.Evaluate
+		*
+		(0 == Variable_Target.StructureCount {Parameter_Type = "Tier_III_Shipyard", Parameter_Only_Consider_Complete = 0.0})
+		*
+		((Variable_Self.StructureCount {Parameter_Type = "Tier_I_Shipyard", Parameter_Only_Consider_Complete = 0.0} + Variable_Self.StructureCount {Parameter_Type = "Tier_II_Shipyard", Parameter_Only_Consider_Complete = 0.0}) > 0)
+		*
+		40.0
+		*
+		(Function_Shipyard_Location_Bonus.Evaluate + 2.0 * (Variable_Target.StructureCount {Parameter_Type = "Tier_II_Shipyard", Parameter_Only_Consider_Complete = 0.0} > 0))
+		*
+		(1.0 - Function_Need_Tech_Upgrade_Unblocked.Evaluate)
+	</Need_Shipyard_Tier_III>
+
+	<Need_Shipyard_Asteroid>
+		Variable_Self.HasTechToProduce {Parameter_Type = "Asteroid_Shipyard"}
+		*
+		(0 == Variable_Target.StructureCount {Parameter_Type = "Asteroid_Shipyard", Parameter_Only_Consider_Complete = 0.0})
+		*
+		(
+			20 * clamp(0.25 - (Variable_Self.StructureCount {Parameter_Type = "Asteroid_Shipyard", Parameter_Only_Consider_Complete = 0.0} / Variable_Self.PlanetsControlledUnnormalized), 0.0, 0.25)
+			+
+			10 * Function_Has_No_Shipyards.Evaluate
+		)
+		*
+		Function_Shipyard_Location_Bonus.Evaluate
+		*
+		(1.0 - Function_Need_Tech_Upgrade_Unblocked.Evaluate)
+	</Need_Shipyard_Asteroid>
+
 </Equations>

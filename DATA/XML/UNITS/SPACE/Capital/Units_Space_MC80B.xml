@@ -1,0 +1,48 @@
+<?xml version="1.0"?>
+<!-- MC80B Star Cruiser: a tougher Mon Calamari Cruiser. Variant of Calamari_Cruiser, so it keeps the Calamari's
+     voice lines and sound effects. Hardpoints: Hardpoints/HardPoints_MC80B.xml. Hero version: UNITS/HERO/Units_Hero_Mon_Remonda.XML -->
+<MC80B_Units>
+
+	<SpaceUnit Name="MC80B_Cruiser">
+		<Variant_Of_Existing_Type>Calamari_Cruiser</Variant_Of_Existing_Type>
+		<Tech_Level>2</Tech_Level>
+		<Tactical_Build_Cost_Multiplayer>12195</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>12195</Build_Cost_Credits>
+		<Text_ID>TEXT_UNIT_MC80B</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_MC80B </Encyclopedia_Text>
+		<Space_Model_Name>MC80b_MonRemonda.ALO</Space_Model_Name>
+		<GUI_Model_Name>MC80b_MonRemonda.ALO</GUI_Model_Name>
+		<Scale_Factor>0.40</Scale_Factor>
+		<Icon_Name>I_BUTTON_MC80B_REMONDA.TGA</Icon_Name>
+		<Death_Clone>Damage_Normal</Death_Clone>
+		<Tactical_Health>10500</Tactical_Health>
+		<Autoresolve_Health>10500</Autoresolve_Health>
+		<Shield_Points>2600</Shield_Points>
+		<Shield_Refresh_Rate>60</Shield_Refresh_Rate>
+		<HardPoints>
+			HP_MC80B_Turbo_01,
+			HP_MC80B_Turbo_02,
+			HP_MC80B_Turbo_03,
+			HP_MC80B_Turbo_04,
+			HP_MC80B_Turbo_05,
+			HP_MC80B_Turbo_06,
+			HP_MC80B_Turbo_07,
+			HP_MC80B_Turbo_08,
+			HP_MC80B_Turbo_09,
+			HP_MC80B_Turbo_10,
+			HP_MC80B_Turbo_11,
+			HP_MC80B_Turbo_12,
+			HP_MC80B_Turbo_13,
+			HP_MC80B_Turbo_14,
+			HP_MC80B_Ion_01,
+			HP_MC80B_Ion_02,
+			HP_MC80B_Ion_03,
+			HP_MC80B_Ion_04,
+			HP_MC80B_Shield_01,
+			HP_MC80B_Shield_02,
+			HP_MC80B_Engines,
+			HP_MC80B_Hangar_Dummy
+		</HardPoints>
+	</SpaceUnit>
+
+</MC80B_Units>

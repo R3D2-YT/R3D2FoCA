@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<!-- High Admiral Teradoc's flagship: named hero version of the Crimson Command Victory Star Destroyer -->
+<Teradoc>
+
+	<SpaceUnit Name="Teradoc_13X">
+		<Variant_Of_Existing_Type>Victory_Destroyer_Crimson_Command</Variant_Of_Existing_Type>
+
+		<Icon_Name>I_BUTTON_TERADOC.TGA</Icon_Name>
+
+		<Text_ID>TEXT_HERO_13X</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_TERADOC </Encyclopedia_Text>
+
+		<Affiliation>Maldrood</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Is_Named_Hero>Yes</Is_Named_Hero>
+
+	</SpaceUnit>
+
+</Teradoc>

@@ -8,7 +8,7 @@
 		<Select_Box_Scale>330</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
 		<Is_Dummy>Yes</Is_Dummy>
-		<Affiliation>Empire, Rebel, Underworld, Independant, ZeroCommand, Pentastar, Zsinj</Affiliation>
+		<Affiliation>Empire, Rebel, Underworld, Independant, ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Build_Cost_Credits>1500</Build_Cost_Credits>
 		<Build_Time_Seconds>60</Build_Time_Seconds>
@@ -80,7 +80,7 @@
 		<Select_Box_Scale>330</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
 		<Is_Dummy>Yes</Is_Dummy>
-		<Affiliation>Empire, Rebel, Underworld, Independant, ZeroCommand, Pentastar, Zsinj</Affiliation>
+		<Affiliation>Empire, Rebel, Underworld, Independant, ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Build_Cost_Credits>3000</Build_Cost_Credits>
 		<Build_Time_Seconds>60</Build_Time_Seconds>
@@ -152,7 +152,7 @@
 		<Select_Box_Scale>330</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
 		<Is_Dummy>Yes</Is_Dummy>
-		<Affiliation>Empire, Rebel, Underworld, Independant, ZeroCommand, Pentastar, Zsinj</Affiliation>
+		<Affiliation>Empire, Rebel, Underworld, Independant, ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
 		<Political_Control>0</Political_Control>
 		<Build_Cost_Credits>7500</Build_Cost_Credits>
 		<Build_Time_Seconds>60</Build_Time_Seconds>
@@ -325,7 +325,7 @@
 		<Base_Position>Orbital</Base_Position>
 		<Shield_Points>300</Shield_Points>
 		<Shield_Refresh_Rate>50</Shield_Refresh_Rate>
-		<Tech_Level>5</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Is_Interdictor>no</Is_Interdictor>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
@@ -428,7 +428,7 @@
 		<Hyperspace_Speed>1.5</Hyperspace_Speed>
 		<Maintenance_Cost>0.05</Maintenance_Cost>
 
-		<Affiliation>Empire, Rebel</Affiliation>
+		<Affiliation>Empire, Rebel, ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
 		<Tech_Level>99</Tech_Level>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -518,6 +518,8 @@
 			Empire,
 				TIE_Fighter_Squadron,
 				TIE_Bomber_Squadron,
+				Missile_Boat_Squadron,
+				Preybird_Squadron,
 				TIE_Interceptor_Squadron,
 				TIE_Avenger_Squadron,
 				TIE_Phantom_Squadron,
@@ -528,6 +530,7 @@
 				E_Lancer,
 			Rebel,
 				Rebel_X-Wing_Squadron, 
+				Rebel_E-Wing_Squadron,
 				Y-Wing_Squadron, 
 				Corellian_Corvette,
 				Nebulon_B_Frigate,
@@ -536,6 +539,32 @@
 				B-Wing_Squadron,
 				Marauder_Missile_Cruiser,
 				Quasar_Carrier_Rebel,
+			ZeroCommand,
+				Lancer_Zero_Command,
+				Raider_II_Zero_Command,
+				TIE_Avenger_Squadron_Zero_Command,
+			Pentastar,
+				Broadside_Class_Cruiser_Pentastar,
+				Pentastar_Lancer,
+				Raider_I,
+				Raider_II,
+				TIE_Defender_Squadron_Pentastar,
+			Zsinj,
+				Zsinj_Crusader_Gunship,
+				Zsinj_Lancer,
+				Zsinj_Raider,
+				Zsinj_Skipray_Squadron,
+			Maldrood,
+				Maldrood_Lancer,
+				Maldrood_TIE_Avenger_Squadron,
+				Maldrood_Missile_Boat_Squadron,
+				Maldrood_TIE_Scout_Squadron,
+				Maldrood_Tartan_Patrol_Cruiser,
+			Eriadu,
+				Eriadu_Raider,
+				Eriadu_Missile_Boat_Squadron,
+				Eriadu_TIE_Defender_Squadron,
+				Eriadu_TIE_Scout_Squadron
 		</Tactical_Buildable_Objects_Multiplayer>
 	
 		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_TIER_I_SHIPYARD</Encyclopedia_Text>
@@ -585,7 +614,7 @@
 		<Hyperspace_Speed>1.5</Hyperspace_Speed>
 		<Maintenance_Cost>0.05</Maintenance_Cost>
 
-		<Affiliation>Empire, Rebel</Affiliation>
+		<Affiliation>Empire, Rebel, ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
 		<Tech_Level>99</Tech_Level>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -672,13 +701,13 @@
 		<Autonomous_Move_Extension_Vs_Attacker>300.0</Autonomous_Move_Extension_Vs_Attacker>
 
 		<Tactical_Buildable_Objects_Multiplayer> 
-			Empire,
+			Empire, Imperial_Support_Cruiser,
 				E_Arquitens,
 				E_Dreadnought,
+				Procursator_Star_Destroyer,
 				Strike,
 				Acclamator_Assault_Ship,
 				Ton_Falk_Carrier,
-				Victory_Destroyer,
 				Vindicator_Cruiser,
 				Interdictor_Cruiser,
 				Gladiator,
@@ -687,6 +716,59 @@
 				Alliance_Assault_Frigate,
 				MC30_Frigate,
 				MC40,
+				Nebulon_C_Frigate,
+			ZeroCommand,
+				ZeroCommand_Imperial_Support_Cruiser,
+				Arquitens_Zero_Command,
+				E_Carrack,
+				Gladiator_Zero_Command,
+				Interdictor_Zero_Command,
+				NebulonB_Zero_Command,
+				Strike_Zero_Command,
+				Victory_Destroyer_I_ZeroCommand,
+				Vindicator_Zero_Command,
+			Pentastar,
+				Acclamator_Assault_Ship_Pentastar,
+				Enforcer_Cruiser,
+				Gladiator_Pentastar,
+				Interdictor_Pentastar,
+				Pentastar_Arquitens,
+				Pentastar_Carrack,
+				Pentastar_Imperial_Support_Cruiser,
+				Pentastar_Munificent,
+				Pentastar_Procursator,
+				Strike_Pentastar,
+				Venator_Destroyer_Pentastar,
+			Zsinj,
+				Neutron_Star_Bulk_Cruiser,
+				Zsinj_Interdictor,
+				Zsinj_Carrack,
+				Zsinj_Dreadnought,
+				Zsinj_Interceptor4_Frigate,
+				Zsinj_Nebulon_B,
+				Zsinj_Quasar_Carrier,
+				Zsinj_Strike,
+				Zsinj_Vengeance_Frigate,
+				Zsinj_Victory_Destroyer_I,
+			Maldrood,
+				Neutron_Star_Bulk_Cruiser,
+				Maldrood_Dreadnought,
+				Maldrood_Interdictor,
+				Maldrood_Arquitens,
+				Maldrood_Carrack,
+				Maldrood_Acclamator,
+				Maldrood_Gladiator,
+				Maldrood_Strike,
+				Maldrood_Ton_Falk_Carrier,
+				Victory_Destroyer_Crimson_Command,
+			Eriadu,
+				Eriadu_Acclamator,
+				Eriadu_Dreadnought,
+				Eriadu_Gladiator,
+				Eriadu_Interdictor,
+				Eriadu_Procursator,
+				Eriadu_Venator,
+				Eriadu_Victory_Destroyer_I
 		</Tactical_Buildable_Objects_Multiplayer>
 	
 		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_TIER_II_SHIPYARD</Encyclopedia_Text>
@@ -736,7 +818,7 @@
 		<Hyperspace_Speed>1.5</Hyperspace_Speed>
 		<Maintenance_Cost>0.05</Maintenance_Cost>
 
-		<Affiliation>Empire, Rebel</Affiliation>
+		<Affiliation>Empire, Rebel, ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
 		<Tech_Level>99</Tech_Level>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -830,10 +912,32 @@
 				Star_Destroyer_E,
 				Star_Destroyer_II_E,
 				Tector_Star_Destroyer_E,
+				Resurgent_Battlecruiser,
 			Rebel,
 				Dauntless,
-				Calamari_Cruiser,
+				Calamari_Cruiser, MC80B_Cruiser, Starhawk_Battlecruiser,
+				Nebula_Star_Destroyer, Endurance_Fleet_Carrier,
+				MC85_Star_Cruiser,
 				Calamari_Cruiser_Home_One,
+			ZeroCommand,
+				Star_Destroyer_ZeroCommand,
+				Tector_ZeroCommand,
+			Pentastar,
+				Star_Destroyer_II_Pentastar,
+				Tyrant_Pentastar,
+			Zsinj,
+				Zsinj_Invincible,
+				Zsinj_Krayt_Destroyer,
+				Zsinj_Star_Destroyer,
+				Zsinj_Star_Destroyer_II,
+			Maldrood,
+				Maldrood_Star_Destroyer,
+				Maldrood_Star_Destroyer_II,
+				Maldrood_Tector,
+			Eriadu,
+				Eriadu_Praetor_Battlecruiser,
+				Eriadu_Star_Destroyer,
+				Eriadu_Star_Destroyer_II
 		</Tactical_Buildable_Objects_Multiplayer>
 	
 		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_TIER_III_SHIPYARD</Encyclopedia_Text>

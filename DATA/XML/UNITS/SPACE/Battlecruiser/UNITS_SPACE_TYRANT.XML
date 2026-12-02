@@ -76,7 +76,7 @@
 			HP_TYRANT_HANGAR
 		</HardPoints>
 
-		<Population_Value>7</Population_Value>
+		<Population_Value>8</Population_Value>
 
 		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 
@@ -216,7 +216,7 @@
 
 		<!-- Build Requirements -->
 
-		<Affiliation>Pentastar</Affiliation>
+		<Affiliation>Pentastar, Independant</Affiliation>
 		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>

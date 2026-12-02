@@ -170,7 +170,7 @@
 		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
-		<Population_Value>4</Population_Value>
+		<Population_Value>3</Population_Value>
 	</SpaceUnit>
 
 	<SpaceUnit Name="CIS_Munificent">
@@ -189,8 +189,8 @@
 		<Variant_Of_Existing_Type>Munificent</Variant_Of_Existing_Type>
 		<Tactical_Build_Cost_Multiplayer>5025</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>5025</Build_Cost_Credits>
-		<Affiliation>Pentastar</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<Affiliation>Pentastar, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
 		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 2</Starting_Spawned_Units_Tech_0>
 
 		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 6</Reserve_Spawned_Units_Tech_0>

@@ -11,7 +11,7 @@ Shields are absorbed first: vs. a target, multiplier = (S+H) / (S/m_shield + H/m
 Usage (from DATA/XML):  python3 tools/balance_report.py [--csv out.csv]
 Report only - nothing is written to the game XML.
 """
-import collections, csv, os, re, statistics, sys
+import collections, csv, json, os, re, statistics, sys
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import unit_stats as us
@@ -32,6 +32,14 @@ RESERVE_WEIGHT = 0.25   # confirmed by user 2026-11-30
 # Multiplayer price = GC price x this ratio. Frozen from the pre-rework XML medians so
 # re-running after costs are written doesn't drift. Revisit when MP pricing is reworked.
 MP_RATIO = {"squadron": 1.4667, "corvette": 2.0606, "frigate": 1.0, "capital": 1.0}
+# Units priced by hand: their worth is strategic, not combat (e.g. Interdictors block retreat
+# and pull fleets out of hyperspace). The formula reports them but never proposes a price.
+MANUAL_PRICE = re.compile(r"Interdictor", re.I)
+# The reference mix (what damage types attackers use, and how each damage type fares against the
+# fleet) is frozen in tools/reference_mix.json so adding a new design doesn't reprice every other
+# unit. Regenerate deliberately with:  python3 tools/balance_report.py --refreeze
+REFERENCE_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "reference_mix.json")
+REFREEZE_EXCLUDE = re.compile(r"$^")   # designs to leave out of the pool when refreezing
 ROUND_TO = 5
 TOLERANCE = 0.10  # deviations within +/-10% are reported as OK
 # -----------------------------------------------------------------------------
@@ -58,34 +66,53 @@ def compute():
     rows = [r for r in everything
             if not r["unpriced"] and r["cls"] in CLASSES and not EXCLUDE.search(r["name"])]
 
-    # Representative pool per class: one entry per distinct design (defences + weapons), so
-    # faction variants that only change affiliation/hangar never shift the reference mix,
-    # and the result doesn't depend on file load order.
-    pool = collections.defaultdict(dict)
-    for r in rows:
-        weapons = tuple(sorted((dt, round(d, 3)) for dt, d in r["wlist"]))
-        pool[r["cls"]].setdefault((r["armor"], r["shield_armor"], r["hull"], r["shields"], weapons), r)
-    # Attacker damage-type mix: DPS-weighted within class, then class-weighted.
-    atk = collections.Counter()
-    for c, w in TARGET_MIX.items():
-        dist = collections.Counter()
-        for r in pool[c].values():
-            for dt, d in r["wlist"]:
-                dist[dt] += d
-        tot = sum(dist.values()) or 1
-        for dt, d in dist.items():
-            atk[dt] += w * d / tot
+    frozen = None
+    if os.path.exists(REFERENCE_FILE) and "--refreeze" not in sys.argv:
+        frozen = json.load(open(REFERENCE_FILE))
+    if frozen:
+        atk = collections.Counter(frozen["attacker_mix"])
+        vs_cache = dict(frozen["vs_mix"])
+        def vs_mix(dtype):
+            if dtype not in vs_cache:
+                raise SystemExit(f"damage type {dtype} not in {REFERENCE_FILE}; run with --refreeze")
+            return vs_cache[dtype]
+    else:
+        # Representative pool per class: one entry per distinct design (defences + weapons), so
+        # faction variants that only change affiliation/hangar never shift the reference mix,
+        # and the result doesn't depend on file load order.
+        pool = collections.defaultdict(dict)
+        for r in rows:
+            if REFREEZE_EXCLUDE.search(r["name"]):
+                continue
+            weapons = tuple(sorted((dt, round(d, 3)) for dt, d in r["wlist"]))
+            pool[r["cls"]].setdefault((r["armor"], r["shield_armor"], r["hull"], r["shields"], weapons), r)
+        # Attacker damage-type mix: DPS-weighted within class, then class-weighted.
+        atk = collections.Counter()
+        for c, w in TARGET_MIX.items():
+            dist = collections.Counter()
+            for r in pool[c].values():
+                for dt, d in r["wlist"]:
+                    dist[dt] += d
+            tot = sum(dist.values()) or 1
+            for dt, d in dist.items():
+                atk[dt] += w * d / tot
 
-    vs_cache = {}
-    def vs_mix(dtype):
-        if dtype not in vs_cache:
-            v = 0.0
-            for c, w in TARGET_MIX.items():
-                ts = list(pool[c].values())
-                v += w * statistics.mean(
-                    mult(tbl, dtype, t["armor"], t["shield_armor"], t["hull"], t["shields"]) for t in ts)
-            vs_cache[dtype] = v
-        return vs_cache[dtype]
+        vs_cache = {}
+        def vs_mix(dtype):
+            if dtype not in vs_cache:
+                v = 0.0
+                for c, w in TARGET_MIX.items():
+                    ts = list(pool[c].values())
+                    v += w * statistics.mean(
+                        mult(tbl, dtype, t["armor"], t["shield_armor"], t["hull"], t["shields"]) for t in ts)
+                vs_cache[dtype] = v
+            return vs_cache[dtype]
+        all_types = {dt for r in everything for dt, _ in r["wlist"]} | set(atk)
+        for dt in all_types:
+            vs_mix(dt)
+        if "--refreeze" in sys.argv or not os.path.exists(REFERENCE_FILE):
+            json.dump({"attacker_mix": dict(atk), "vs_mix": vs_cache}, open(REFERENCE_FILE, "w"), indent=1, sort_keys=True)
+            print(f"froze reference mix -> {REFERENCE_FILE}", file=sys.stderr)
 
     for r in everything:
         r["edps"] = sum(d * vs_mix(dt) for dt, d in r["wlist"])
@@ -136,6 +163,10 @@ def compute():
         if r["hull_price"] is None:
             r["new_cost"] = r["new_mp"] = r["dev"] = None
             r["note"] = "price manually (no class rate)"
+            continue
+        if MANUAL_PRICE.search(r["name"]):
+            r["new_cost"] = r["new_mp"] = r["dev"] = None
+            r["note"] = "priced manually (strategic value)"
             continue
         if r["value"] <= 0 and not r["carrier"]:
             r["new_cost"] = r["new_mp"] = r["dev"] = None
