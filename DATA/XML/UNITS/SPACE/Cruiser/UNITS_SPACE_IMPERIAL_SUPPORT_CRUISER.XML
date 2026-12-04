@@ -1,0 +1,68 @@
+<?xml version="1.0"?>
+<!-- Imperial Support Cruiser (Imperial_Support_Vessel.alo): light support refit of the Dreadnought (2026-12-01 redesign), with its
+     Pentastar and ZeroCommand copies. Hardpoints/HardPoints_Imperial_Support_Cruiser.xml. Registered after the Dreadnought file. -->
+<Imperial_Support_Cruiser_Units>
+
+	<!-- Generic parent (2026-12-02): Imperial_Support_Cruiser without a fighter complement, never buildable (tech 99, no price).
+	     The buildable Imperial_Support_Cruiser below derives from it and adds only tech, price and its own fighters, so new variants
+	     of this design can never stack fighters. -->
+	<SpaceUnit Name="Imperial_Support_Cruiser_No_Fighters">
+		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>0</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>0</Build_Cost_Credits>
+		<Text_ID>TEXT_UNIT_ISC</Text_ID>
+		<Tech_Level>99</Tech_Level>
+		<Affiliation>Empire, Independant</Affiliation>
+		<Space_Model_Name>Imperial_Support_Vessel.alo</Space_Model_Name>
+		<Icon_Name>I_BUTTON_ISC.tga</Icon_Name>
+		<Scale_Factor>1.2</Scale_Factor>
+		<Death_Clone>Damage_Normal</Death_Clone>	<!-- no wreck: the inherited one was a Victory Star Destroyer -->
+
+		<Encyclopedia_Text>
+			TEXT_TOOLTIP_ISC
+		</Encyclopedia_Text>
+
+		<HardPoints>
+			HP_Imperial_Support_Vessel_Hangar,
+			HP_Imperial_Support_Vessel_ENGINE_01,
+			HP_Imperial_Support_Vessel_ENGINE_02,
+			H_Imperial_Support_Vessel_SHIELD_01,
+			H_Imperial_Support_Vessel_DTL_03,
+			H_Imperial_Support_Vessel_DTL_04,
+			H_Imperial_Support_Vessel_TL_01,
+			H_Imperial_Support_Vessel_TL_02,
+			H_Imperial_Support_Vessel_TL_03,
+			H_Imperial_Support_Vessel_TL_04,
+			H_Imperial_Support_Vessel_PROTON_01,
+			H_Imperial_Support_Vessel_DTL_01_Dummy,
+			H_Imperial_Support_Vessel_DTL_02_Dummy,
+			H_Imperial_Support_Vessel_DTL_05_Dummy,
+			H_Imperial_Support_Vessel_DTL_06_Dummy,
+			H_Imperial_Support_Vessel_DTL_07_Dummy
+		</HardPoints>
+
+
+		<!-- removed a second, pasted-in Dreadnought HardPoints list: its bones (ION_00, Turbo_02, DUALTURBO_00...) aren't on Imperial_Support_Vessel.alo -->
+	</SpaceUnit>
+
+	<SpaceUnit Name="Imperial_Support_Cruiser">
+		<Variant_Of_Existing_Type>Imperial_Support_Cruiser_No_Fighters</Variant_Of_Existing_Type>
+		<Tech_Level>1</Tech_Level>
+		<Build_Cost_Credits>4270</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>4270</Tactical_Build_Cost_Multiplayer>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+	</SpaceUnit>
+
+	<!-- Faction copies of the Imperial Support Cruiser (Pentastar's replaces its old Dreadnought) -->
+	<SpaceUnit Name="Pentastar_Imperial_Support_Cruiser">
+		<Variant_Of_Existing_Type>Imperial_Support_Cruiser</Variant_Of_Existing_Type>
+		<Affiliation>Pentastar</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="ZeroCommand_Imperial_Support_Cruiser">
+		<Variant_Of_Existing_Type>Imperial_Support_Cruiser</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand</Affiliation>
+	</SpaceUnit>
+
+</Imperial_Support_Cruiser_Units>

@@ -177,6 +177,11 @@
 		<Population_Value>3</Population_Value>
 	</SpaceUnit>
 
+	<SpaceUnit Name="Maldrood_Arquitens">
+		<Variant_Of_Existing_Type>E_Arquitens</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</SpaceUnit>
+
 	<SpaceUnit Name="Arquitens_Zero_Command">
 		<Variant_Of_Existing_Type>E_Arquitens</Variant_Of_Existing_Type>
 		<Affiliation>ZeroCommand</Affiliation>

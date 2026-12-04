@@ -1,9 +1,9 @@
 <?xml version="1.0"?>
-<!-- E-wing (EWingAhsoka_Base.ALO), 2026-12-02. Variants of the X-wing fighter and squadron: same voice lines, sounds,
-     build requirements (Tier I shipyard) and formation. Faster and a little tougher than the X-wing, and has no S-foils,
-     so it only keeps the Hunt ability. Icon is the X-wing's until an E-wing icon exists. -->
 <EWing_Units>
 
+	<!-- E-wing (EWingAhsoka_Base.ALO), 2026-12-02. Variants of the X-wing fighter and squadron: same voice lines, sounds,
+	     build requirements (Tier I shipyard) and formation. Faster and a little tougher than the X-wing, and has no S-foils,
+	     so it only keeps the Hunt ability. Icon is the X-wing's until an E-wing icon exists. -->
 	<SpaceUnit Name="E-Wing">
 		<Variant_Of_Existing_Type>X-Wing</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_E_WING</Text_ID>

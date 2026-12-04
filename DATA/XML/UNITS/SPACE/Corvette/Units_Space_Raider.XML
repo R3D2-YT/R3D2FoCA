@@ -165,6 +165,16 @@
 		<Population_Value>2</Population_Value>
 	</SpaceUnit>
 
+	<SpaceUnit Name="Zsinj_Raider">
+		<Variant_Of_Existing_Type>Raider_I</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Raider">
+		<Variant_Of_Existing_Type>Raider_I</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</SpaceUnit>
+
 	<SpaceUnit Name="Raider_II">
 		<!-- Changed from Carrack-Class Cruiser -->
 		<Text_ID>TEXT_UNIT_RAIDER_II</Text_ID>

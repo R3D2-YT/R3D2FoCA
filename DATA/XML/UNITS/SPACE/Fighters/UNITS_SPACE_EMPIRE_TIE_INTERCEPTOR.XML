@@ -227,6 +227,17 @@
 
 	</Squadron>
 
+	<!-- Starbase fighter (also built at the skirmish starbase) -->
+	<Squadron Name="Maldrood_TIE_Interceptor_Squadron">
+		<Variant_Of_Existing_Type>TIE_Interceptor_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</Squadron>
+
+	<Squadron Name="Eriadu_TIE_Interceptor_Squadron">
+		<Variant_Of_Existing_Type>TIE_Interceptor_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</Squadron>
+
 	<SpaceUnit Name="181st_Interceptor">
 		<Variant_Of_Existing_Type>TIE_Interceptor</Variant_Of_Existing_Type>
 		<Tech_Level>99</Tech_Level>

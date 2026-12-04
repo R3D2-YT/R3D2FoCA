@@ -177,6 +177,18 @@
 		<Population_Value>3</Population_Value>
 	</SpaceUnit>
 
+	<SpaceUnit Name="Zsinj_Strike">
+		<Variant_Of_Existing_Type>Genaric_STRIKE</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>3365</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>3365</Build_Cost_Credits>
+		<Affiliation>Zsinj</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+		<!-- TIE Raptors are Zsinj's main fighter (replace TIE Fighters) -->
+		<Starting_Spawned_Units_Tech_0>TIE_Raptor_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<!-- Inherited from Strike before re-parenting to Genaric_STRIKE (no double fighters) -->
+		<Tech_Level>1</Tech_Level>
+	</SpaceUnit>
+
 	<SpaceUnit Name="Strike">
 		<Variant_Of_Existing_Type>Genaric_Strike</Variant_Of_Existing_Type>
 		<Tactical_Build_Cost_Multiplayer>3290</Tactical_Build_Cost_Multiplayer>
@@ -185,6 +197,12 @@
 		<Affiliation>Empire, Independant</Affiliation>
 		<Required_Special_Structures>Tier_II_Shipyard, Loronar</Required_Special_Structures>
 		<Tech_Level>1</Tech_Level>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Maldrood_Strike">
+		<Variant_Of_Existing_Type>Strike</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Strike_Zero_Command">

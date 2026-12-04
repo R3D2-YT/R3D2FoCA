@@ -754,4 +754,17 @@
 		<Damage_Particles>HANGAR_DAMAGE_01</Damage_Particles>
 	</HardPoint>
 
+	<HardPoint Name="HP_MC80B_Fighter_Bay">
+		<Type> HARD_POINT_FIGHTER_BAY </Type>
+		<Is_Targetable>No</Is_Targetable>
+		<Is_Destroyable>No</Is_Destroyable>
+		<Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
+		<Health>250.0</Health>
+		<Death_Explosion_Particles> Large_Explosion_Space </Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>
+		<Attachment_Bone>HANGAR_01</Attachment_Bone>
+		<Collision_Mesh>HANGAR_01</Collision_Mesh>
+		<Damage_Particles>HANGAR_DAMAGE_01</Damage_Particles>
+	</HardPoint>
+
 </HardPoints>

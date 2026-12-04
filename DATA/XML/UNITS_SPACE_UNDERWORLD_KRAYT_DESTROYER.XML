@@ -190,6 +190,11 @@
 
 	</SpaceUnit>
 
+	<SpaceUnit Name="Zsinj_Krayt_Destroyer">
+		<Variant_Of_Existing_Type>Krayt_Class_Destroyer</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+	</SpaceUnit>
+
 
 	<SpaceUnit Name="Krayt_Class_Destroyer_Death_Clone">
 		<Text_ID>TEXT_UNIT_KRAYT_DESTROYER</Text_ID>

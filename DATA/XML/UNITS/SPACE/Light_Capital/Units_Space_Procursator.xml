@@ -1,11 +1,14 @@
 <?xml version="1.0"?>
-<!-- Procursator Star Destroyer (Procursator_NewTex.ALO), 2026-12-02. Empire Tier II Victory competitor: a bit beefier and
-     more firepower than the Victory I, but no hangar. Variant of the generic Victory_Destroyer_I_No_Fighters (Victory voice
-     lines, abilities, armour). Hardpoints/HardPoints_Procursator.xml. Eriadu_Procursator is in Units_Eriadu.xml.
-     Icon is the Victory's until a Procursator icon exists. -->
 <Procursator_Units>
 
-	<SpaceUnit Name="Procursator_Star_Destroyer">
+	<!-- Procursator Star Destroyer (Procursator_NewTex.ALO), 2026-12-02. Empire Tier II Victory competitor: a bit beefier and
+	     more firepower than the Victory I, but no hangar. Variant of the generic Victory_Destroyer_I_No_Fighters (Victory voice
+	     lines, abilities, armour). Hardpoints/HardPoints_Procursator.xml. Eriadu_Procursator is in Units_Eriadu.xml.
+	     Icon is the Victory's until a Procursator icon exists. -->
+	<!-- Generic parent (2026-12-02): Procursator_Star_Destroyer without a fighter complement, never buildable (tech 99, no price).
+	     The buildable Procursator_Star_Destroyer below derives from it and adds only tech, price and its own fighters, so new variants
+	     of this design can never stack fighters. -->
+	<SpaceUnit Name="Procursator_Star_Destroyer_No_Fighters">
 		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_PROCURSATOR</Text_ID>
 		<Encyclopedia_Text> TEXT_TOOLTIP_PROCURSATOR </Encyclopedia_Text>
@@ -15,7 +18,7 @@
 		<Select_Box_Scale>420</Select_Box_Scale>
 		<Death_Clone>Damage_Normal</Death_Clone>
 		<Affiliation>Empire</Affiliation>
-		<Tech_Level>1</Tech_Level>
+		<Tech_Level>99</Tech_Level>
 		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
 		<Population_Value>4</Population_Value>
 		<Max_Speed>1.2</Max_Speed>
@@ -25,8 +28,8 @@
 		<Shield_Refresh_Rate>55</Shield_Refresh_Rate>
 		<AI_Combat_Power>4500</AI_Combat_Power>
 		<Tactical_Bribe_Cost>3000</Tactical_Bribe_Cost>
-		<Build_Cost_Credits>6930</Build_Cost_Credits>
-		<Tactical_Build_Cost_Multiplayer>6930</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>0</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>0</Tactical_Build_Cost_Multiplayer>
 		<Unit_Abilities_Data SubObjectList="Yes">
 			<Unit_Ability>
 				<Type>POWER_TO_WEAPONS</Type>
@@ -63,9 +66,21 @@
 		</HardPoints>
 	</SpaceUnit>
 
+	<SpaceUnit Name="Procursator_Star_Destroyer">
+		<Variant_Of_Existing_Type>Procursator_Star_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Tech_Level>1</Tech_Level>
+		<Build_Cost_Credits>6930</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>6930</Tactical_Build_Cost_Multiplayer>
+	</SpaceUnit>
+
 	<SpaceUnit Name="Pentastar_Procursator">
 		<Variant_Of_Existing_Type>Procursator_Star_Destroyer</Variant_Of_Existing_Type>
 		<Affiliation>Pentastar</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Procursator">
+		<Variant_Of_Existing_Type>Procursator_Star_Destroyer</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
 	</SpaceUnit>
 
 </Procursator_Units>

@@ -200,6 +200,11 @@
         </Abilities>
 
 	</SpaceUnit>
+
+	<SpaceUnit Name="Zsinj_Vengeance_Frigate">
+		<Variant_Of_Existing_Type>Vengeance_Frigate</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+	</SpaceUnit>
 	
      <SpaceUnit Name="Vengeance_Death_Clone">
 		<Text_ID>TEXT_UNIT_VENGEANCE_FRIGATE</Text_ID>

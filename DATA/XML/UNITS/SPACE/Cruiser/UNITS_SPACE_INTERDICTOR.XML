@@ -187,6 +187,21 @@
 		<Population_Value>3</Population_Value>
 	</SpaceUnit>
 
+	<SpaceUnit Name="Zsinj_Interdictor">
+		<Variant_Of_Existing_Type>Interdictor_Cruiser</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Maldrood_Interdictor">
+		<Variant_Of_Existing_Type>Interdictor_Cruiser</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Interdictor">
+		<Variant_Of_Existing_Type>Interdictor_Cruiser</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</SpaceUnit>
+
 	<SpaceUnit Name="Interdictor_Zero_Command">
 		<Variant_Of_Existing_Type>Interdictor_Cruiser</Variant_Of_Existing_Type>
 		<Affiliation>ZeroCommand</Affiliation>

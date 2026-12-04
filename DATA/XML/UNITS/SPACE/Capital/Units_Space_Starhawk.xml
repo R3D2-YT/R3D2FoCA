@@ -1,12 +1,15 @@
 <?xml version="1.0"?>
-<!-- Starhawk battlecruiser (NRv_Starhawk.ALO), 2026-12-02. Rebel Tier III battlecruiser that sits between the ISD II and the
-     Praetor. Variant of Calamari_Cruiser, with the Dauntless's voice lines and the Calamari's engine sounds. Max 3 in play per player.
-     Hardpoints: Hardpoints/HardPoints_Starhawk.xml (6 octuple turbolasers, the same weapon as the ISD II). -->
 <Starhawk_Units>
 
-	<SpaceUnit Name="Starhawk_Battlecruiser">
-		<Variant_Of_Existing_Type>Calamari_Cruiser</Variant_Of_Existing_Type>
-		<Tech_Level>2</Tech_Level>
+	<!-- Starhawk battlecruiser (NRv_Starhawk.ALO), 2026-12-02. Rebel Tier III battlecruiser that sits between the ISD II and the
+	     Praetor. Variant of Calamari_Cruiser, with the Dauntless's voice lines and the Calamari's engine sounds. Max 3 in play per player.
+	     Hardpoints: Hardpoints/HardPoints_Starhawk.xml (6 octuple turbolasers, the same weapon as the ISD II). -->
+	<!-- Generic parent (2026-12-02): Starhawk_Battlecruiser without a fighter complement, never buildable (tech 99, no price).
+	     The buildable Starhawk_Battlecruiser below derives from it and adds only tech, price and its own fighters, so new variants
+	     of this design can never stack fighters. -->
+	<SpaceUnit Name="Starhawk_Battlecruiser_No_Fighters">
+		<Variant_Of_Existing_Type>Calamari_Cruiser_No_Fighters</Variant_Of_Existing_Type>
+		<Tech_Level>99</Tech_Level>
 		<Text_ID>TEXT_UNIT_STARHAWK</Text_ID>
 		<Encyclopedia_Text> TEXT_TOOLTIP_STARHAWK </Encyclopedia_Text>
 		<Space_Model_Name>NRv_Starhawk.ALO</Space_Model_Name>
@@ -27,8 +30,8 @@
 		<SFXEvent_Move_Into_Asteroid_Field>Unit_Asteroids_Assault_Frigate</SFXEvent_Move_Into_Asteroid_Field>
 		<SFXEvent_Move_Into_Nebula>Unit_Nebula_Assault_Frigate</SFXEvent_Move_Into_Nebula>
 
-		<Tactical_Build_Cost_Multiplayer>22700</Tactical_Build_Cost_Multiplayer>
-		<Build_Cost_Credits>22700</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>0</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>0</Build_Cost_Credits>
 		<Build_Time_Seconds>80</Build_Time_Seconds>
 		<Tactical_Build_Time_Seconds>45</Tactical_Build_Time_Seconds>
 		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
@@ -43,10 +46,6 @@
 		<Shield_Refresh_Rate>70</Shield_Refresh_Rate>
 
 		<SpaceBehavior>ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, TARGETING, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, ASTEROID_FIELD_DAMAGE, SPAWN_SQUADRON, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
-		<Starting_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 3</Starting_Spawned_Units_Tech_0>
-		<Starting_Spawned_Units_Tech_0>Y-Wing_Squadron, 2</Starting_Spawned_Units_Tech_0>
-		<Reserve_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 6</Reserve_Spawned_Units_Tech_0>
-		<Reserve_Spawned_Units_Tech_0>Y-Wing_Squadron, 4</Reserve_Spawned_Units_Tech_0>
 		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 
 		<HardPoints>
@@ -94,6 +93,18 @@
 			HP_Starhawk_Engines_01,
 			HP_Starhawk_Fighter_Bay
 		</HardPoints>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Starhawk_Battlecruiser">
+		<Variant_Of_Existing_Type>Starhawk_Battlecruiser_No_Fighters</Variant_Of_Existing_Type>
+		<Tech_Level>2</Tech_Level>
+		<Build_Cost_Credits>22700</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>22700</Tactical_Build_Cost_Multiplayer>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+		<Starting_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 3</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Y-Wing_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 6</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Y-Wing_Squadron, 4</Reserve_Spawned_Units_Tech_0>
 	</SpaceUnit>
 
 </Starhawk_Units>

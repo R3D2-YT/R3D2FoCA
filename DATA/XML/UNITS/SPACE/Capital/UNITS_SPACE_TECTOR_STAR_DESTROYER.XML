@@ -198,6 +198,11 @@
 
 	</SpaceUnit>
 
+	<SpaceUnit Name="Maldrood_Tector">
+		<Variant_Of_Existing_Type>Tector_Star_Destroyer_E</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</SpaceUnit>
+
 	<SpaceUnit Name="Tector_ZeroCommand">
 
 		<Variant_Of_Existing_Type>Tector_Star_Destroyer_E</Variant_Of_Existing_Type>

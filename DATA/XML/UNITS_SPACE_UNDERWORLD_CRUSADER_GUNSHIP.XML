@@ -214,6 +214,11 @@
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 
 	</SpaceUnit>
+
+	<SpaceUnit Name="Zsinj_Crusader_Gunship">
+		<Variant_Of_Existing_Type>Crusader_Gunship</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+	</SpaceUnit>
 	
 	<SpaceUnit Name="Crusader_Gunship_Death_Clone">
 		<Text_ID>TEXT_UNIT_CRUSADER_GUNSHIP</Text_ID>

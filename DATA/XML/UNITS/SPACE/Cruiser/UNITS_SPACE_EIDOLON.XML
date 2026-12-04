@@ -1,0 +1,66 @@
+<?xml version="1.0"?>
+<!-- Eidolon Strike Cruiser (Ev_Eidolon.ALO), 2026-12-03. Model & textures Spylakewalker.
+     Carrier take on the Loronar Strike: less firepower than the Strike, but carries a fighter and a bomber squadron.
+     Built on Genaric_STRIKE (no fighters there). Eidolon_No_Fighters is the generic design; the buildable ships derive from it.
+     Pentastar and Eriadu carry TIE Interceptors instead of TIE Fighters (bombers kept). No hardpoint is targetable.
+     Icon I_button_Eidolon.tga. -->
+<Eidolon_Units>
+
+	<!-- Generic parent: the full Eidolon design without a fighter complement, never buildable (tech 99, no price). -->
+	<SpaceUnit Name="Eidolon_No_Fighters">
+		<Variant_Of_Existing_Type>Genaric_STRIKE</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_EIDOLON</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_EIDOLON </Encyclopedia_Text>
+		<Space_Model_Name>Ev_Eidolon.ALO</Space_Model_Name>
+		<GUI_Model_Name>Ev_Eidolon.ALO</GUI_Model_Name>
+		<Icon_Name>I_button_Eidolon.tga</Icon_Name>
+		<Affiliation>Empire</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+		<Tech_Level>99</Tech_Level>
+		<Build_Cost_Credits>0</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>0</Tactical_Build_Cost_Multiplayer>
+		<HardPoints>
+			HP_Eidolon_Turbo_01, HP_Eidolon_Turbo_02, HP_Eidolon_Turbo_03, HP_Eidolon_Turbo_04, HP_Eidolon_Turbo_05,
+			HP_Eidolon_Ion_01, HP_Eidolon_Ion_02, HP_Eidolon_Shields, HP_Eidolon_Engines, HP_Eidolon_Fighter_Bay
+		</HardPoints>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eidolon_Strike_Cruiser">
+		<Variant_Of_Existing_Type>Eidolon_No_Fighters</Variant_Of_Existing_Type>
+		<Tech_Level>1</Tech_Level>
+		<Build_Cost_Credits>3465</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>3465</Tactical_Build_Cost_Multiplayer>
+		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 1</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Reserve_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Pentastar_Eidolon">
+		<Variant_Of_Existing_Type>Eidolon_No_Fighters</Variant_Of_Existing_Type>
+		<Affiliation>Pentastar</Affiliation>
+		<Tech_Level>1</Tech_Level>
+		<Build_Cost_Credits>3530</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>3530</Tactical_Build_Cost_Multiplayer>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Reserve_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Eidolon">
+		<Variant_Of_Existing_Type>Eidolon_No_Fighters</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+		<Tech_Level>1</Tech_Level>
+		<Build_Cost_Credits>3530</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>3530</Tactical_Build_Cost_Multiplayer>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Reserve_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+	</SpaceUnit>
+
+</Eidolon_Units>

@@ -1,12 +1,15 @@
 <?xml version="1.0"?>
-<!-- MC85 Star Cruiser (NR_MC85.ALO), 2026-12-02. Rebel Tier III battlecruiser: a large Mon Calamari cruiser, only slightly
-     more powerful than the ISD II, with a slightly bigger hangar. Variant of Calamari_Cruiser (Mon Calamari voice lines,
-     Power to Shields). Hardpoints/HardPoints_MC85.xml. Icon is the Calamari's until an MC85 icon exists.
-     One starts at Rework_Bespin in every campaign. -->
 <MC85_Units>
 
-	<SpaceUnit Name="MC85_Star_Cruiser">
-		<Variant_Of_Existing_Type>Calamari_Cruiser</Variant_Of_Existing_Type>
+	<!-- MC85 Star Cruiser (NR_MC85.ALO), 2026-12-02. Rebel Tier III battlecruiser: a large Mon Calamari cruiser, only slightly
+	     more powerful than the ISD II, with a slightly bigger hangar. Variant of Calamari_Cruiser (Mon Calamari voice lines,
+	     Power to Shields). Hardpoints/HardPoints_MC85.xml. Icon is the Calamari's until an MC85 icon exists.
+	     One starts at Rework_Bespin in every campaign. -->
+	<!-- Generic parent (2026-12-02): MC85_Star_Cruiser without a fighter complement, never buildable (tech 99, no price).
+	     The buildable MC85_Star_Cruiser below derives from it and adds only tech, price and its own fighters, so new variants
+	     of this design can never stack fighters. -->
+	<SpaceUnit Name="MC85_Star_Cruiser_No_Fighters">
+		<Variant_Of_Existing_Type>Calamari_Cruiser_No_Fighters</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_MC85</Text_ID>
 		<Encyclopedia_Text> TEXT_TOOLTIP_MC85 </Encyclopedia_Text>
 		<Space_Model_Name>NR_MC85.ALO</Space_Model_Name>
@@ -14,7 +17,7 @@
 		<Scale_Factor>0.2</Scale_Factor>
 		<Select_Box_Scale>900</Select_Box_Scale>
 		<Death_Clone>Damage_Normal</Death_Clone>
-		<Tech_Level>2</Tech_Level>
+		<Tech_Level>99</Tech_Level>
 		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
 		<Population_Value>6</Population_Value>
 		<Max_Speed>1.3</Max_Speed>
@@ -23,18 +26,10 @@
 		<Shield_Points>2800</Shield_Points>
 		<Shield_Refresh_Rate>60</Shield_Refresh_Rate>
 		<SpaceBehavior>ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, TARGETING, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, ASTEROID_FIELD_DAMAGE, SPAWN_SQUADRON, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
-		<Starting_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 2</Starting_Spawned_Units_Tech_0>
-		<Starting_Spawned_Units_Tech_0>A_Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>
-		<Starting_Spawned_Units_Tech_0>Y-Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>
-		<Starting_Spawned_Units_Tech_0>B-Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>
-		<Reserve_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 6</Reserve_Spawned_Units_Tech_0>
-		<Reserve_Spawned_Units_Tech_0>A_Wing_Squadron, 4</Reserve_Spawned_Units_Tech_0>
-		<Reserve_Spawned_Units_Tech_0>Y-Wing_Squadron, 4</Reserve_Spawned_Units_Tech_0>
-		<Reserve_Spawned_Units_Tech_0>B-Wing_Squadron, 4</Reserve_Spawned_Units_Tech_0>
 		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 		<AI_Combat_Power>6000</AI_Combat_Power>
-		<Build_Cost_Credits>22275</Build_Cost_Credits>
-		<Tactical_Build_Cost_Multiplayer>22275</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>0</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>0</Tactical_Build_Cost_Multiplayer>
 		<HardPoints>
 			HP_MC85_Dual_TL_01,
 			HP_MC85_Dual_TL_02,
@@ -89,6 +84,22 @@
 			HP_MC85_Engines_02,
 			HP_MC85_Fighter_Bay
 		</HardPoints>
+	</SpaceUnit>
+
+	<SpaceUnit Name="MC85_Star_Cruiser">
+		<Variant_Of_Existing_Type>MC85_Star_Cruiser_No_Fighters</Variant_Of_Existing_Type>
+		<Tech_Level>2</Tech_Level>
+		<Build_Cost_Credits>22275</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>22275</Tactical_Build_Cost_Multiplayer>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+		<Starting_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>A_Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>Y-Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>B-Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 6</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>A_Wing_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Y-Wing_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>B-Wing_Squadron, 4</Reserve_Spawned_Units_Tech_0>
 	</SpaceUnit>
 
 </MC85_Units>

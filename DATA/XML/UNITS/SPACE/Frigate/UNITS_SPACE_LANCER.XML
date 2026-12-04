@@ -212,6 +212,16 @@
 		<Population_Value>3</Population_Value>
 	</SpaceUnit>
 
+	<SpaceUnit Name="Zsinj_Lancer">
+		<Variant_Of_Existing_Type>E_Lancer</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Maldrood_Lancer">
+		<Variant_Of_Existing_Type>E_Lancer</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</SpaceUnit>
+
 	<SpaceUnit Name="Pentastar_Lancer">
 		<Variant_Of_Existing_Type>E_Lancer</Variant_Of_Existing_Type>
 		<Affiliation>Pentastar</Affiliation>

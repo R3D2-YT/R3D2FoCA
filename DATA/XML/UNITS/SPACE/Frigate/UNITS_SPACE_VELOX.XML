@@ -1,0 +1,72 @@
+<?xml version="1.0"?>
+<!-- Velox Star Frigate (EV_Velox_Star_Frigate.ALO), 2026-12-02. Design FractalSponge, model & textures Spylakewalker (free to use with
+     credit, not for monetised projects). The Carrack's successor and the Empire's Nebulon-C equivalent: same toughness and firepower
+     class as the Nebulon-C, plus one TIE Fighter squadron. Built on E_Carrack_No_Fighters (Imperial voices and sounds).
+     Velox_Frigate_No_Fighters is the generic design; the buildable ship and its faction copies derive from it.
+     Eriadu's copy carries a TIE Interceptor squadron (Eriadu's primary-fighter rule). Icon I_BUTTON_UNIT_EMPIRE_VELOX.tga (MT_COMMANDBAR). -->
+<Velox_Units>
+
+	<!-- Generic parent: the full Velox design without a fighter complement, never buildable (tech 99, no price). -->
+	<SpaceUnit Name="Velox_Frigate_No_Fighters">
+		<Variant_Of_Existing_Type>E_Carrack_No_Fighters</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_VELOX</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_VELOX </Encyclopedia_Text>
+		<Space_Model_Name>EV_Velox_Star_Frigate.ALO</Space_Model_Name>
+		<GUI_Model_Name>EV_Velox_Star_Frigate.ALO</GUI_Model_Name>
+		<Scale_Factor>0.3</Scale_Factor>
+		<Select_Box_Scale>300</Select_Box_Scale>
+		<Icon_Name>I_BUTTON_UNIT_EMPIRE_VELOX.tga</Icon_Name>
+		<Death_Clone>Damage_Normal</Death_Clone>
+		<Affiliation>Empire</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+		<Population_Value>3</Population_Value>
+		<Max_Speed>2.4</Max_Speed>
+		<Tactical_Health>1150</Tactical_Health>
+		<Autoresolve_Health>2000</Autoresolve_Health>
+		<Shield_Points>560</Shield_Points>
+		<Shield_Refresh_Rate>50</Shield_Refresh_Rate>
+		<AI_Combat_Power>1500</AI_Combat_Power>
+		<Tech_Level>99</Tech_Level>
+		<Build_Cost_Credits>0</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>0</Tactical_Build_Cost_Multiplayer>
+		<HardPoints>
+
+			HP_Velox_Turbo_01,
+			HP_Velox_Turbo_02,
+			HP_Velox_Turbo_03,
+			HP_Velox_Turbo_04,
+			HP_Velox_Turbo_05,
+			HP_Velox_Turbo_06,
+			HP_Velox_Ion_01,
+			HP_Velox_Ion_02,
+			HP_Velox_Flak_01,
+			HP_Velox_Flak_02,
+			HP_Velox_Fighter_Bay
+		</HardPoints>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Velox_Frigate">
+		<Variant_Of_Existing_Type>Velox_Frigate_No_Fighters</Variant_Of_Existing_Type>
+		<Tech_Level>1</Tech_Level>
+		<Build_Cost_Credits>1845</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>1845</Tactical_Build_Cost_Multiplayer>
+		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+	</SpaceUnit>
+
+	<SpaceUnit Name="ZeroCommand_Velox_Frigate">
+		<Variant_Of_Existing_Type>Velox_Frigate</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Velox_Frigate">
+		<Variant_Of_Existing_Type>Velox_Frigate_No_Fighters</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+		<Tech_Level>1</Tech_Level>
+		<Build_Cost_Credits>1900</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>1900</Tactical_Build_Cost_Multiplayer>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+	</SpaceUnit>
+
+</Velox_Units>

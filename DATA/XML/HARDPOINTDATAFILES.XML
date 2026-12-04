@@ -26,6 +26,8 @@
 	<File>Hardpoints\Hardpoints_TonFalk.xml</File>
 	<File>Hardpoints\Hardpoints_Quasar.xml</File>
 	<File>Hardpoints\HardPoints_Strike.xml</File>
+	<File>Hardpoints\HardPoints_Eidolon.xml</File>
+	<File>Hardpoints\HardPoints_Interdictor_Strike.xml</File>
 	<File>Hardpoints\HardPoints_Vindicator.xml</File>
 	<File>Hardpoints\HardPoints_Imperial_Support_Cruiser.xml</File>
 	<File>Hardpoints\Hardpoints_Assault_Frigate_MKI.xml</File>
@@ -65,4 +67,9 @@
 	<File>HardPoints\HardPoints_Missile_Boat.xml</File>
 	<File>HardPoints\HardPoints_Resurgent.xml</File>
 	<File>HardPoints\HardPoints_MC85.xml</File>
+	<File>HardPoints\HardPoints_T70_X_Wing.xml</File>
+	<File>HardPoints\HardPoints_TIE_Raptor.xml</File>
+	<File>HardPoints\HardPoints_MandatorIV.xml</File>
+	<File>HardPoints\HardPoints_Home_One.xml</File>
+	<File>HardPoints\HardPoints_Velox.xml</File>
 </Hard_Point_Files>

@@ -188,6 +188,12 @@
 		<Lua_Script>ObjectScript_PowerToShields</Lua_Script>
 	</SpaceUnit>
 
+	<SpaceUnit Name="Zsinj_Nebulon_B">
+		<Variant_Of_Existing_Type>Nebulon_B_Frigate</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+	</SpaceUnit>
+
+
 	<SpaceUnit Name="NebulonB_Zero_Command">
 		<Variant_Of_Existing_Type>Nebulon_B_Frigate</Variant_Of_Existing_Type>
 		<Affiliation>ZeroCommand</Affiliation>

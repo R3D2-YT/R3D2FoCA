@@ -199,6 +199,38 @@
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 	</SpaceUnit>
+
+	<SpaceUnit Name="Zsinj_Victory_Destroyer_I">
+		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>8585</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>8585</Build_Cost_Credits>
+		<Affiliation>Zsinj</Affiliation>
+		<!-- TIE Raptors are Zsinj's main fighter (replace TIE Fighters) -->
+		<Starting_Spawned_Units_Tech_0>TIE_Raptor_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Raptor_Squadron, 6</Reserve_Spawned_Units_Tech_0>
+		<!-- Inherited from Victory_Destroyer_I_E before re-parenting to Victory_Destroyer_I_No_Fighters (no double fighters) -->
+		<Tech_Level>1</Tech_Level>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+		<SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Victory_Destroyer_I">
+		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>8635</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>8635</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 6</Reserve_Spawned_Units_Tech_0>
+		<!-- Inherited from Victory_Destroyer_I_E before re-parenting to Victory_Destroyer_I_No_Fighters (no double fighters) -->
+		<Tech_Level>1</Tech_Level>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+		<SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
+	</SpaceUnit>
+
+
+
 	
 	<SpaceUnit Name="Victory_Destroyer_I_E">
 		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>

@@ -178,6 +178,17 @@
 		<Population_Value>4</Population_Value>
 	</SpaceUnit>
 
+	<SpaceUnit Name="Eriadu_Gladiator">
+		<Variant_Of_Existing_Type>Genaric_Gladiator</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>4675</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4675</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+	</SpaceUnit>
+
 	<SpaceUnit Name="Gladiator">
 		<Variant_Of_Existing_Type>Genaric_Gladiator</Variant_Of_Existing_Type>
 		<Tactical_Build_Cost_Multiplayer>4585</Tactical_Build_Cost_Multiplayer>
@@ -192,8 +203,13 @@
 
 	</SpaceUnit>
 
-	<SpaceUnit Name="Gladiator_Pentastar">
+	<SpaceUnit Name="Maldrood_Gladiator">
 		<Variant_Of_Existing_Type>Gladiator</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Gladiator_Pentastar">
+		<Variant_Of_Existing_Type>Genaric_Gladiator</Variant_Of_Existing_Type>
 		<Tactical_Build_Cost_Multiplayer>4675</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4675</Build_Cost_Credits>
 		<Affiliation>Pentastar</Affiliation>
@@ -207,7 +223,7 @@
 	</SpaceUnit>
 
 	<SpaceUnit Name="Gladiator_Zero_Command">
-		<Variant_Of_Existing_Type>Gladiator</Variant_Of_Existing_Type>
+		<Variant_Of_Existing_Type>Genaric_Gladiator</Variant_Of_Existing_Type>
 		<Tactical_Build_Cost_Multiplayer>4675</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4675</Build_Cost_Credits>
 		<Affiliation>ZeroCommand</Affiliation>

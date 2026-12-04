@@ -1,13 +1,16 @@
 <?xml version="1.0"?>
-<!-- MC80B Star Cruiser: a tougher Mon Calamari Cruiser. Variant of Calamari_Cruiser, so it keeps the Calamari's
-     voice lines and sound effects. Hardpoints: Hardpoints/HardPoints_MC80B.xml. Hero version: UNITS/HERO/Units_Hero_Mon_Remonda.XML -->
 <MC80B_Units>
 
-	<SpaceUnit Name="MC80B_Cruiser">
-		<Variant_Of_Existing_Type>Calamari_Cruiser</Variant_Of_Existing_Type>
-		<Tech_Level>2</Tech_Level>
-		<Tactical_Build_Cost_Multiplayer>12195</Tactical_Build_Cost_Multiplayer>
-		<Build_Cost_Credits>12195</Build_Cost_Credits>
+	<!-- MC80B Star Cruiser: a tougher Mon Calamari Cruiser. Variant of Calamari_Cruiser, so it keeps the Calamari's
+	     voice lines and sound effects. Hardpoints: Hardpoints/HardPoints_MC80B.xml. Hero version: UNITS/HERO/Units_Hero_Mon_Remonda.XML -->
+	<!-- Generic parent (2026-12-02): MC80B_Cruiser without a fighter complement, never buildable (tech 99, no price).
+	     The buildable MC80B_Cruiser below derives from it and adds only tech, price and its own fighters, so new variants
+	     of this design can never stack fighters. -->
+	<SpaceUnit Name="MC80B_Cruiser_No_Fighters">
+		<Variant_Of_Existing_Type>Calamari_Cruiser_No_Fighters</Variant_Of_Existing_Type>
+		<Tech_Level>99</Tech_Level>
+		<Tactical_Build_Cost_Multiplayer>0</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>0</Build_Cost_Credits>
 		<Text_ID>TEXT_UNIT_MC80B</Text_ID>
 		<Encyclopedia_Text> TEXT_TOOLTIP_MC80B </Encyclopedia_Text>
 		<Space_Model_Name>MC80b_MonRemonda.ALO</Space_Model_Name>
@@ -41,8 +44,22 @@
 			HP_MC80B_Shield_01,
 			HP_MC80B_Shield_02,
 			HP_MC80B_Engines,
-			HP_MC80B_Hangar_Dummy
+			HP_MC80B_Hangar_Dummy,
+			HP_MC80B_Fighter_Bay
 		</HardPoints>
+		<SpaceBehavior>ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, TARGETING, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, ASTEROID_FIELD_DAMAGE, SPAWN_SQUADRON, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+		<!-- Small X-wing complement (2026-12-02) -->
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+	</SpaceUnit>
+
+	<SpaceUnit Name="MC80B_Cruiser">
+		<Variant_Of_Existing_Type>MC80B_Cruiser_No_Fighters</Variant_Of_Existing_Type>
+		<Tech_Level>2</Tech_Level>
+		<Build_Cost_Credits>13200</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>13200</Tactical_Build_Cost_Multiplayer>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+		<Starting_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 3</Reserve_Spawned_Units_Tech_0>
 	</SpaceUnit>
 
 </MC80B_Units>

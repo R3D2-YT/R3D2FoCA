@@ -174,6 +174,20 @@
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 		<Population_Value>4</Population_Value>
 	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Acclamator">
+		<Variant_Of_Existing_Type>Acclamator_Assault_Ship_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>4885</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4885</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<!-- Inherited from Acclamator_Assault_Ship before re-parenting to Acclamator_Assault_Ship_No_Fighters (no double fighters) -->
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+	</SpaceUnit>
 	
 	<SpaceUnit Name="Acclamator_Assault_Ship">
 		<Text_ID>TEXT_UNIT_ACCLAMATOR</Text_ID>
@@ -354,6 +368,12 @@
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 		<Population_Value>4</Population_Value>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Maldrood_Acclamator">
+		<Variant_Of_Existing_Type>Acclamator_Assault_Ship</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Acclamator_Assault_Ship_Pentastar">

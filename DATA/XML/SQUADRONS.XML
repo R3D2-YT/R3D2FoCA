@@ -86,6 +86,7 @@
 
 
 
+
 	<Squadron Name="Y-Wing_Squadron">
 		<Text_ID>TEXT_Y_WING_SQUADRON</Text_ID>
 		<Encyclopedia_Good_Against> Star_Destroyer Victory_Destroyer Acclamator_Assault_Ship </Encyclopedia_Good_Against>
@@ -669,6 +670,16 @@
 			
 		</Unit_Abilities_Data>
 		
+	</Squadron>
+
+	<Squadron Name="Maldrood_TIE_Scout_Squadron">
+		<Variant_Of_Existing_Type>TIE_Scout_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</Squadron>
+
+	<Squadron Name="Eriadu_TIE_Scout_Squadron">
+		<Variant_Of_Existing_Type>TIE_Scout_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
 	</Squadron>
 	
 	<Squadron Name="Z95_Headhunter_Squadron">

@@ -249,6 +249,11 @@
 
 	</Squadron>
 
+	<Squadron Name="Zsinj_Skipray_Squadron">
+		<Variant_Of_Existing_Type>Skipray_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+	</Squadron>
+
 
 
 

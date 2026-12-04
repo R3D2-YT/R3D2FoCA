@@ -216,4 +216,16 @@
 		</Unit_Abilities_Data>
 	</Squadron>
 
+	<!-- 2026-12-02 -->
+	<Squadron Name="Maldrood_Missile_Boat_Squadron">
+		<Variant_Of_Existing_Type>Missile_Boat_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</Squadron>
+
+	<!-- 2026-12-02 -->
+	<Squadron Name="Eriadu_Missile_Boat_Squadron">
+		<Variant_Of_Existing_Type>Missile_Boat_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</Squadron>
+
 </Missile_Boat_Units>

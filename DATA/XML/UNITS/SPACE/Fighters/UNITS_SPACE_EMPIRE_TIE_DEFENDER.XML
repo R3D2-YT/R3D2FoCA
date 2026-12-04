@@ -241,6 +241,11 @@
 
 	</Squadron>
 
+	<Squadron Name="Eriadu_TIE_Defender_Squadron">
+		<Variant_Of_Existing_Type>TIE_Defender_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</Squadron>
+
 	<Squadron Name="TIE_Defender_Squadron_Pentastar">
 		<Variant_Of_Existing_Type>TIE_Defender_Squadron</Variant_Of_Existing_Type>
 		<Affiliation>Pentastar</Affiliation>

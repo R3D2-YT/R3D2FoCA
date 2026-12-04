@@ -175,6 +175,12 @@
 
 	</SpaceUnit>
 
+	<SpaceUnit Name="Zsinj_Interceptor4_Frigate">
+		<Variant_Of_Existing_Type>Interceptor4_Frigate</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+	</SpaceUnit>
+
 	<SpaceUnit Name="Interceptor4_Frigate_Death_Clone">
 		<Text_ID>TEXT_UNIT_PIRATE_FRIGATE</Text_ID>
 		<Space_Model_Name>UV_InterceptorIV_D.ALO</Space_Model_Name>

@@ -205,6 +205,41 @@
 		<Radar_Icon_Scale_Space>1.0</Radar_Icon_Scale_Space>
 
 	</SpaceUnit>
+
+	<SpaceUnit Name="Zsinj_Star_Destroyer">
+		<Variant_Of_Existing_Type>Star_Destroyer_E_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>19345</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>19345</Build_Cost_Credits>
+		<Affiliation>Zsinj</Affiliation>
+		<!-- TIE Raptors are Zsinj's main fighter (replace TIE Fighters) -->
+		<Starting_Spawned_Units_Tech_0>TIE_Raptor_Squadron, 3</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Raptor_Squadron, 8</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<!-- Inherited from Star_Destroyer_E before re-parenting to Star_Destroyer_E_No_Fighters (no double fighters) -->
+		<Lua_Script>isd</Lua_Script>
+		<Lua_Script>StarDestroyer</Lua_Script>
+		<Tech_Level>1</Tech_Level>
+		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Star_Destroyer">
+		<Variant_Of_Existing_Type>Star_Destroyer_E_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>19415</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>19415</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 3</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 8</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<!-- Inherited from Star_Destroyer_E before re-parenting to Star_Destroyer_E_No_Fighters (no double fighters) -->
+		<Lua_Script>isd</Lua_Script>
+		<Lua_Script>StarDestroyer</Lua_Script>
+		<Tech_Level>1</Tech_Level>
+		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
+	</SpaceUnit>
+
+
 	
 	<SpaceUnit Name="Star_Destroyer_E">
 
@@ -248,6 +283,11 @@
 
 		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 
+	</SpaceUnit>
+
+	<SpaceUnit Name="Maldrood_Star_Destroyer">
+		<Variant_Of_Existing_Type>Star_Destroyer_E</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Star_Destroyer_ZeroCommand">

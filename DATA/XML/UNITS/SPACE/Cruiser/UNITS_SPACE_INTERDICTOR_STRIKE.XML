@@ -1,0 +1,69 @@
+<?xml version="1.0"?>
+<!-- Interdictor (Modified) Strike Cruiser (Rv_ModifiedStrike.ALO), 2026-12-03. Model & textures Spylakewalker.
+     A Loronar Strike refitted with gravity-well projectors: less firepower than the Strike, but the Interdictor Cruiser's
+     gravity well (INTERDICT) and missile jamming field (MISSILE_SHIELD). Zsinj and Maldrood. No hardpoint is targetable.
+     Built on Genaric_STRIKE; Interdictor_Strike_No_Fighters is the generic design. Priced by hand like every Interdictor
+     (tools/balance_report.py MANUAL_PRICE). Icon I_BUTTON_INTERDICTOR_STRIKE.TGA. -->
+<Interdictor_Strike_Units>
+
+	<!-- Generic parent: never buildable (tech 99, no price). -->
+	<SpaceUnit Name="Interdictor_Strike_No_Fighters">
+		<Variant_Of_Existing_Type>Genaric_STRIKE</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_INTERDICTOR_STRIKE</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_INTERDICTOR_STRIKE </Encyclopedia_Text>
+		<Space_Model_Name>Rv_ModifiedStrike.ALO</Space_Model_Name>
+		<GUI_Model_Name>Rv_ModifiedStrike.ALO</GUI_Model_Name>
+		<Icon_Name>I_BUTTON_INTERDICTOR_STRIKE.TGA</Icon_Name>
+		<Affiliation>Zsinj</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+		<Tech_Level>99</Tech_Level>
+		<Build_Cost_Credits>0</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>0</Tactical_Build_Cost_Multiplayer>
+		<AI_Combat_Power>2400</AI_Combat_Power>
+		<Disallows_Hyperspace_Retreat> No </Disallows_Hyperspace_Retreat>  <!-- the gravity well ability handles this -->
+		<SpaceBehavior>ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+		<Is_Interdictor>Yes</Is_Interdictor>
+		<Lua_Script>Interdictor</Lua_Script>
+		<Lua_Script>ObjectScript_MissileShield</Lua_Script>
+		<Targeting_Priority_Set>Corvette</Targeting_Priority_Set>
+		<HardPoints>
+			HP_Interdictor_Strike_01, HP_Interdictor_Strike_02, HP_Interdictor_Strike_03, HP_Interdictor_Strike_04,
+			HP_Interdictor_Strike_05, HP_Interdictor_Strike_06, HP_Interdictor_Strike_GravWell_00, HP_Interdictor_Strike_GravWell_01,
+			HP_Interdictor_Strike_Shields, HP_Interdictor_Strike_Engines
+		</HardPoints>
+		<SFXEvent_Barrage>Unit_Barrage_Interdictor</SFXEvent_Barrage>
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<!-- Primary ability: gravity well (Interdictor Cruiser) -->
+			<Unit_Ability>
+				<Type>INTERDICT</Type>
+				<Disable_Movement>Yes</Disable_Movement>
+				<SFXEvent_GUI_Unit_Ability_Activated>Unit_Interdictor_Interdictor</SFXEvent_GUI_Unit_Ability_Activated>
+				<SFXEvent_GUI_Unit_Ability_Deactivated />
+			</Unit_Ability>
+			<!-- Secondary ability: missile jamming field (Interdictor Cruiser) -->
+			<Unit_Ability>
+				<Type>MISSILE_SHIELD</Type>
+				<Disable_Movement>Yes</Disable_Movement>
+				<Effective_Radius>750</Effective_Radius>
+				<Recharge_Seconds>0</Recharge_Seconds>
+				<Expiration_Seconds>0</Expiration_Seconds>
+				<SFXEvent_GUI_Unit_Ability_Activated>Unit_Missile_Field_Interdictor</SFXEvent_GUI_Unit_Ability_Activated>
+				<SFXEvent_GUI_Unit_Ability_Deactivated />
+				<Supports_Autofire>True</Supports_Autofire>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Zsinj_Interdictor_Strike">
+		<Variant_Of_Existing_Type>Interdictor_Strike_No_Fighters</Variant_Of_Existing_Type>
+		<Tech_Level>1</Tech_Level>
+		<Build_Cost_Credits>6000</Build_Cost_Credits>	<!-- by hand: cheaper, weaker alternative to the Interdictor Cruiser (8500) -->
+		<Tactical_Build_Cost_Multiplayer>6000</Tactical_Build_Cost_Multiplayer>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Maldrood_Interdictor_Strike">
+		<Variant_Of_Existing_Type>Zsinj_Interdictor_Strike</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</SpaceUnit>
+
+</Interdictor_Strike_Units>

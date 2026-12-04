@@ -163,9 +163,25 @@ def unit_row(u, units, hps, projs):
         shield_armor=(first(u, "Shield_Armor_Type", units) or "Shield_Default").strip(),
         pop=num(first(u, "Population_Value", units)),
         ai_power=num(first(u, "AI_Combat_Power", units)),
-        spawn_start=parse_spawns(all_vals(u, "Starting_Spawned_Units_Tech_0", units)),
-        spawn_reserve=parse_spawns(all_vals(u, "Reserve_Spawned_Units_Tech_0", units)),
+        spawn_start=parse_spawns(spawn_vals(u, "Starting_Spawned_Units_Tech_0", units)),
+        spawn_reserve=parse_spawns(spawn_vals(u, "Reserve_Spawned_Units_Tech_0", units)),
     )
+
+def spawn_vals(obj, key, objs):
+    """Spawned squadrons ADD UP through Variant_Of_Existing_Type in the game (a child does not replace its parent's
+    list), so collect them from every level. Carriers must derive from a fighter-free (*_No_Fighters) parent; warn if not."""
+    out, levels, o, depth = [], [], obj, 0
+    while o is not None and depth < 20:
+        v = o["f"].get(key.lower())
+        if v:
+            out += v; levels.append(o["name"])
+        parent = (o["f"].get("variant_of_existing_type") or [None])[0]
+        o = objs.get(parent.strip().lower()) if parent else None
+        depth += 1
+    if len(levels) > 1:
+        WARN.append(f"{obj['name']}: {key} defined on {' and '.join(levels)} - squadrons add up (double fighters); "
+                    f"derive it from a *_No_Fighters parent")
+    return out
 
 def parse_spawns(vals):
     """['TIE_Fighter_Squadron, 3', ...] -> [('TIE_Fighter_Squadron', 3), ...]"""
