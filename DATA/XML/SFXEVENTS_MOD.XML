@@ -308,5 +308,63 @@
 				DATA/AUDIO/Land/ArmyTrooper/ArmyTrooper_Move_3.wav
 			</Samples>
 	</SFXEvent>
+	
+	<!-- Richard -->
+	
+	<SFXEvent Name="Unit_Complete_Richard">
+			 <Use_Preset>Preset_UR</Use_Preset>
+			 <Samples>
+			 	DATA/AUDIO/Space/Richard/TonFalk_Select_1.wav
+			</Samples>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Select_Richard">
+			 <Use_Preset>Preset_UR</Use_Preset>
+			 <Samples>
+			 	DATA/AUDIO/Space/Richard/Richard_Select_1.wav 
+			 	DATA/AUDIO/Space/Richard/Richard_Select_2.wav 
+			 	DATA/AUDIO/Space/Richard/Richard_Select_3.wav 
+			 	DATA/AUDIO/Space/Richard/Richard_Select_4.wav 
+			 	DATA/AUDIO/Space/Richard/Richard_Select_5.wav 
+			 	DATA/AUDIO/Space/Richard/Richard_Select_6.wav 
+			</Samples>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Move_Richard">
+			 <Use_Preset>Preset_UR</Use_Preset>
+			 <Samples>
+			 	DATA/AUDIO/Space/Richard/Richard_Move_1.wav
+			 	DATA/AUDIO/Space/Richard/Richard_Move_2.wav
+			 	DATA/AUDIO/Space/Richard/Richard_Move_3.wav
+			 	DATA/AUDIO/Space/Richard/Richard_Move_4.wav
+			 	DATA/AUDIO/Space/Richard/Richard_Move_5.wav
+			</Samples>
+	</SFXEvent>
+
+	<SFXEvent Name="Unit_Attack_Richard">
+			 <Use_Preset>Preset_UR</Use_Preset>
+			 <Samples>
+			 	DATA/AUDIO/Space/Richard/Richard_Attack_1.wav
+			 	DATA/AUDIO/Space/Richard/Richard_Attack_2.wav
+			 	DATA/AUDIO/Space/Richard/Richard_Attack_3.wav
+			 	DATA/AUDIO/Space/Richard/Richard_Attack_4.wav
+			 	DATA/AUDIO/Space/Richard/Richard_Attack_5.wav
+			 	DATA/AUDIO/Space/Richard/Richard_Attack_6.wav
+			</Samples>
+	</SFXEvent>
+	
+	<SFXEvent Name="Unit_Guard_Richard">
+			 <Use_Preset>Preset_UR</Use_Preset>
+			 <Samples>
+			 	DATA/AUDIO/Space/Richard/Richard_Guard_1.wav 
+			</Samples>
+	</SFXEvent>
+	
+	<SFXEvent Name="Unit_Barrage_Richard">
+			 <Use_Preset>Preset_UR</Use_Preset>
+			 <Samples>
+			 	DATA/AUDIO/Space/Richard/Richard_Barrage_1.wav 
+			</Samples>
+	</SFXEvent>
 
 </SFXEvents>
