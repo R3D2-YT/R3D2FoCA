@@ -1,0 +1,49 @@
+<?xml version="1.0"?>
+<!-- Neutron Star Bulk Cruiser (Rv_NeutronStarBulkCruiser.ALO), Zsinj + Maldrood (+Independant). Variant of Dreadnought_No_Fighters;
+     Hardpoints/HardPoints_Neutron_Star.xml. -->
+<Neutron_Star_Units>
+
+	<!-- Neutron Star Bulk Cruiser: essentially a Dreadnought without ion cannons, carrying a fighter and a bomber squadron.
+	     Hardpoints: Hardpoints/HardPoints_Neutron_Star.xml. Zsinj and Maldrood (plus the Independant filler faction). -->
+	<!-- Generic parent (2026-12-02): Neutron_Star_Bulk_Cruiser without a fighter complement, never buildable (tech 99, no price).
+	     The buildable Neutron_Star_Bulk_Cruiser below derives from it and adds only tech, price and its own fighters, so new variants
+	     of this design can never stack fighters. -->
+	<SpaceUnit Name="Neutron_Star_Bulk_Cruiser_No_Fighters">
+		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>0</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>0</Build_Cost_Credits>
+		<Text_ID>TEXT_UNIT_NEUTRON_STAR</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_NEUTRON_STAR </Encyclopedia_Text>
+		<Space_Model_Name>Rv_NeutronStarBulkCruiser.ALO</Space_Model_Name>
+		<GUI_Model_Name>Rv_NeutronStarBulkCruiser.ALO</GUI_Model_Name>
+		<Scale_Factor>0.3</Scale_Factor>
+		<Icon_Name>i_button_dreadnought.tga</Icon_Name>	<!-- placeholder until a Neutron Star icon exists -->
+		<Affiliation>Zsinj, Maldrood, Independant</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+		<Death_Clone>Damage_Normal</Death_Clone>
+		<HardPoints>
+			HP_NeutronStar_Turbo_00,
+			HP_NeutronStar_Turbo_01,
+			HP_NeutronStar_Turbo_02,
+			HP_NeutronStar_Turbo_03,
+			HP_NeutronStar_Turbo_04,
+			HP_NeutronStar_Engines,
+			HP_NeutronStar_Fighter_Bay
+		</HardPoints>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Neutron_Star_Bulk_Cruiser">
+		<Variant_Of_Existing_Type>Neutron_Star_Bulk_Cruiser_No_Fighters</Variant_Of_Existing_Type>
+		<Tech_Level>1</Tech_Level>
+		<Build_Cost_Credits>4765</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>4765</Tactical_Build_Cost_Multiplayer>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
+		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+	</SpaceUnit>
+
+</Neutron_Star_Units>

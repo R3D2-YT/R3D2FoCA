@@ -749,7 +749,7 @@
 
 
 		<Allies />
-		<Enemies>Empire, ZeroCommand, Pirates, Pentastar, Hostile, Sarlacc, Underworld, Hutts</Enemies>
+		<Enemies>Empire, ZeroCommand, Pirates, Pentastar, Hostile, Sarlacc, Underworld, Hutts, Zsinj, Maldrood, Eriadu, Independant</Enemies>
 		
 		<Can_Control_Planets>true</Can_Control_Planets>
 
@@ -1511,7 +1511,7 @@
 		<!-- End Droid Advisor Speech/Text -->
 
 		<Allies />
-		<Enemies>Rebel, ZeroCommand, Pirates, Hostile, Pentastar, Target, Sarlacc, Underworld, Hutts</Enemies>
+		<Enemies>Rebel, ZeroCommand, Pirates, Hostile, Pentastar, Target, Sarlacc, Underworld, Hutts, Zsinj, Maldrood, Eriadu, Independant</Enemies>
 		
 		<Can_Control_Planets>true</Can_Control_Planets>
 
@@ -1589,7 +1589,7 @@
 		<Scatters_From_Crushers> true </Scatters_From_Crushers>
 
 		<Allies />
-		<Enemies>Empire, Rebel, Hostile, ZeroCommand, Pentastar, Sarlacc, Underworld, Hutts</Enemies>
+		<Enemies>Empire, Rebel, Hostile, ZeroCommand, Pentastar, Sarlacc, Underworld, Hutts, Zsinj, Maldrood, Eriadu, Independant</Enemies>
 		<Easily_Bribed> Yes </Easily_Bribed>
 
 		<Can_Control_Planets>true</Can_Control_Planets>
@@ -1671,7 +1671,7 @@
 		<Selection_Blob_RGBA>0,255,0,255</Selection_Blob_RGBA>
 
 		<Allies>Neutral</Allies>
-		<Enemies>Empire, Rebel, Pirates, ZeroCommand, Pentastar, Sarlacc, Underworld</Enemies>
+		<Enemies>Empire, Rebel, Pirates, ZeroCommand, Pentastar, Sarlacc, Underworld, Zsinj, Maldrood, Eriadu</Enemies>
 
 	</Faction>
 

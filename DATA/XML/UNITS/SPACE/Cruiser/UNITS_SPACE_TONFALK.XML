@@ -55,7 +55,7 @@
 		<Squadron_Capacity>10</Squadron_Capacity>
 		<Transport_Capacity>8</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>1865</Build_Cost_Credits>
+		<Build_Cost_Credits>1925</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>1865</AI_Combat_Power>
 		<Build_Time_Seconds>27</Build_Time_Seconds>
@@ -165,7 +165,7 @@
 		<Score_Cost_Credits> 1800</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>1865</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>1925</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>27</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -177,14 +177,15 @@
 
 	<SpaceUnit Name="Ton_Falk_Carrier">
 		<Variant_Of_Existing_Type>Ton_Falk_Carrier_No_Fighters</Variant_Of_Existing_Type>
+		<Affiliation>Empire, Independant</Affiliation>
+		<Tactical_Build_Cost_Multiplayer>5595</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>5595</Build_Cost_Credits>
 		<Tech_Level>1</Tech_Level>
 		<!-- Fighter complement -->
-		<!-- Set to spawn all units once and then not continue - no reserves -->
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
 		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
 		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
 		<Spawned_Squadron_Delay_Seconds>3</Spawned_Squadron_Delay_Seconds>
-		<!--Currently no reserves -->
 		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 4</Reserve_Spawned_Units_Tech_0> 
 		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0> 
 		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 4</Reserve_Spawned_Units_Tech_0>
@@ -194,19 +195,24 @@
 		
 	</SpaceUnit>
 
+	<SpaceUnit Name="Maldrood_Ton_Falk_Carrier">
+		<Variant_Of_Existing_Type>Ton_Falk_Carrier</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</SpaceUnit>
+
 	<SpaceUnit Name="181st">
 	
 		<Variant_Of_Existing_Type>Ton_Falk_Carrier_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>6570</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>6570</Build_Cost_Credits>
 		<Text_ID>TEXT_UNIT_181_CARRIER</Text_ID>
 		<Encyclopedia_Text> TEXT_TOOLTIP_181_CARRIER </Encyclopedia_Text>
 		<Tech_Level>1</Tech_Level>
 		<Icon_Name>I_BUTTON_181ST.tga</Icon_Name>
 		<Required_Special_Structures>Naval_Headquarters</Required_Special_Structures>
-		<!-- Set to spawn all units once and then not continue - no reserves -->
 		<Starting_Spawned_Units_Tech_0>181st_Interceptor_Squadron, 4</Starting_Spawned_Units_Tech_0>
 		<Spawned_Squadron_Delay_Seconds>3</Spawned_Squadron_Delay_Seconds>
-		<!--Currently no reserves -->
-		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_181st_Interceptor_SquadronSquadron, 12</Reserve_Spawned_Units_Tech_0> 
+		<Reserve_Spawned_Units_Tech_0>181st_Interceptor_Squadron, 12</Reserve_Spawned_Units_Tech_0> 
 		<Population_Value>3</Population_Value>
 		
 		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>

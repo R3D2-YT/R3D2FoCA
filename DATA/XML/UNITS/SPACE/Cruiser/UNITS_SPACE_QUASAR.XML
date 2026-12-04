@@ -55,7 +55,7 @@
 		<Squadron_Capacity>10</Squadron_Capacity>
 		<Transport_Capacity>8</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>940</Build_Cost_Credits>
+		<Build_Cost_Credits>1110</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>800</AI_Combat_Power>
 		<Build_Time_Seconds>13</Build_Time_Seconds>
@@ -148,7 +148,7 @@
 		<Score_Cost_Credits> 1800</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>940</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>1110</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>13</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -158,8 +158,27 @@
 		<Population_Value>3</Population_Value>
 	</SpaceUnit>
 
+	<SpaceUnit Name="Zsinj_Quasar_Carrier">
+		<Variant_Of_Existing_Type>Quasar_Carrier_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>3035</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>3035</Build_Cost_Credits>
+		<Affiliation>Zsinj</Affiliation>
+		<!-- TIE Raptors are Zsinj's main fighter (replace TIE Fighters) -->
+		<Starting_Spawned_Units_Tech_0>TIE_Raptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Raptor_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<!-- Inherited from Quasar_Carrier before re-parenting to Quasar_Carrier_No_Fighters (no double fighters) -->
+		<Tech_Level>1</Tech_Level>
+		<Spawned_Squadron_Delay_Seconds>3</Spawned_Squadron_Delay_Seconds>
+		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
+	</SpaceUnit>
+
 	<SpaceUnit Name="Quasar_Carrier">
 		<Variant_Of_Existing_Type>Quasar_Carrier_No_Fighters</Variant_Of_Existing_Type>
+		<Affiliation>Empire, Independant</Affiliation>
+		<Tactical_Build_Cost_Multiplayer>2965</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>2965</Build_Cost_Credits>
 		<Tech_Level>1</Tech_Level>
 		<!-- Fighter complement -->
 		<!-- Set to spawn all units once and then not continue - no reserves -->
@@ -178,8 +197,10 @@
 
 	<SpaceUnit Name="Quasar_Carrier_Rebel">
 		<Variant_Of_Existing_Type>Quasar_Carrier_No_Fighters</Variant_Of_Existing_Type>
-		<Tech_Level>0</Tech_Level>
-		<Affiliation>Rebel</Affiliation>
+		<Tactical_Build_Cost_Multiplayer>2750</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>2750</Build_Cost_Credits>
+		<Tech_Level>1</Tech_Level>
+		<Affiliation>Rebel, Independant</Affiliation>
 		<Required_Special_Structures>Tier_II_Shipyard, SoroSuub</Required_Special_Structures>
 
 		<HardPoints>

@@ -41,7 +41,7 @@
 		<Energy_Refresh_Rate>400</Energy_Refresh_Rate>
 
 		<Affiliation>Neutral</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -55,7 +55,7 @@
 		<Squadron_Capacity>10</Squadron_Capacity>
 		<Transport_Capacity>8</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>3375</Build_Cost_Credits>
+		<Build_Cost_Credits>2665</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>3375</AI_Combat_Power>
 		<Build_Time_Seconds>40</Build_Time_Seconds>
@@ -165,7 +165,7 @@
 		<Score_Cost_Credits> 1800</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3375</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>2665</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>18</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -173,6 +173,20 @@
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 		<Population_Value>4</Population_Value>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Acclamator">
+		<Variant_Of_Existing_Type>Acclamator_Assault_Ship_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>4885</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4885</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<!-- Inherited from Acclamator_Assault_Ship before re-parenting to Acclamator_Assault_Ship_No_Fighters (no double fighters) -->
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 	</SpaceUnit>
 	
 	<SpaceUnit Name="Acclamator_Assault_Ship">
@@ -213,8 +227,8 @@
 		<Energy_Capacity>3000</Energy_Capacity>
 		<Energy_Refresh_Rate>400</Energy_Refresh_Rate>
 
-		<Affiliation>Empire</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<Affiliation>Empire, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -228,7 +242,7 @@
 		<Squadron_Capacity>10</Squadron_Capacity>
 		<Transport_Capacity>8</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>3375</Build_Cost_Credits>
+		<Build_Cost_Credits>4780</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>3375</AI_Combat_Power>
 		<Build_Time_Seconds>40</Build_Time_Seconds>
@@ -346,7 +360,7 @@
 		<Score_Cost_Credits> 1800</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3375</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>4780</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>18</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -356,12 +370,20 @@
 		<Population_Value>4</Population_Value>
 	</SpaceUnit>
 
+	<SpaceUnit Name="Maldrood_Acclamator">
+		<Variant_Of_Existing_Type>Acclamator_Assault_Ship</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+	</SpaceUnit>
+
 	<SpaceUnit Name="Acclamator_Assault_Ship_Pentastar">
 		<Variant_Of_Existing_Type>Acclamator_Assault_Ship_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>4885</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4885</Build_Cost_Credits>
 
 		<Affiliation>Pentastar</Affiliation>
 
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 
 		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
 

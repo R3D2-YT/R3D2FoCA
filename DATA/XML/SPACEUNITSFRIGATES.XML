@@ -57,7 +57,7 @@
 		<Squadron_Capacity>10</Squadron_Capacity>
 		<Transport_Capacity>8</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>1200</Build_Cost_Credits>
+		<Build_Cost_Credits>1045</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>1200</AI_Combat_Power>
 		<Build_Time_Seconds>30</Build_Time_Seconds>
@@ -176,7 +176,7 @@
 		<Score_Cost_Credits> 2250</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>1500</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>1045</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>18</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -226,6 +226,7 @@
 	</SpaceUnit>
 
 	<SpaceUnit Name="Victory_Destroyer_No_Fighters">
+		<Population_Value>4</Population_Value>
 		<Text_ID>TEXT_UNIT_VICTORY_DESTROYER</Text_ID>
 		<Encyclopedia_Good_Against> Corellian_Corvette Corellian_Gunboat Crusader_Gunship </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-wing Skipray_Blastboat Calamari_Cruiser </Encyclopedia_Vulnerable_To>
@@ -278,7 +279,7 @@
 		<Squadron_Capacity>15</Squadron_Capacity>
 		<Transport_Capacity>12</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>3800</Build_Cost_Credits>
+		<Build_Cost_Credits>2460</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>3800</AI_Combat_Power>
 		<Build_Time_Seconds>30</Build_Time_Seconds>
@@ -390,7 +391,7 @@
 		<Score_Cost_Credits> 2250</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3400</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>2460</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>25</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -1056,6 +1057,7 @@
 
 	<!-- Used in Empire mission 3 "Pirate Menace" -->
 	<SpaceUnit Name="Pirate_Frigate_Leader">
+	<Population_Value>3</Population_Value>
 	<Text_ID>TEXT_UNIT_PIRATE_LEADER</Text_ID>
 		<Encyclopedia_Good_Against> Corellian_Corvette Corellian_Gunboat Tartan_Patrol_Cruiser </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Alliance_Assault_Frigate Y-wing TIE_Bomber </Encyclopedia_Vulnerable_To>

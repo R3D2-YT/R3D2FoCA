@@ -7614,14 +7614,14 @@
 		<Planet_Credit_Value>70</Planet_Credit_Value>
 		<Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-4.463, -250.627, 10</Galactic_Position>
-		<Special_Structures_Land>3</Special_Structures_Land>
+		<Special_Structures_Land>0</Special_Structures_Land>
 		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>1</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
 		<Planet_Surface_Accessible> No </Planet_Surface_Accessible>
 		<Planet_Capture_Bonus_Reward> 1500 </Planet_Capture_Bonus_Reward>
-		<Land_Tactical_Map> _LAND_PLANET_MUUNILINST_01.TED </Land_Tactical_Map>
+		<Land_Tactical_Map></Land_Tactical_Map>
 		<Space_Tactical_Map>Space_Planet_Space.TED</Space_Tactical_Map>
 		<Destroyed_Space_Tactical_Map />
 		<Planet_Slice_Difficulty_Rating>1</Planet_Slice_Difficulty_Rating>
@@ -11629,14 +11629,14 @@
 		<Planet_Credit_Value>70</Planet_Credit_Value>
 		<Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>445.436, 39.064, 10</Galactic_Position>
-		<Special_Structures_Land>3</Special_Structures_Land>
+		<Special_Structures_Land>0</Special_Structures_Land>
 		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>4</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
 		<Planet_Surface_Accessible> No </Planet_Surface_Accessible>
 		<Planet_Capture_Bonus_Reward> 1500 </Planet_Capture_Bonus_Reward>
-		<Land_Tactical_Map> _LAND_PLANET_BYSS_02.TED </Land_Tactical_Map>
+		<Land_Tactical_Map></Land_Tactical_Map>
 		<Space_Tactical_Map>_MP_SPACE_MON_CALAMARI_01.ted</Space_Tactical_Map>
 		<Destroyed_Space_Tactical_Map />
 		<Planet_Slice_Difficulty_Rating>1</Planet_Slice_Difficulty_Rating>

@@ -1888,4 +1888,29 @@
 		<Credit_Gain_Factor>0.5</Credit_Gain_Factor>
 		<Visible_Line_Name>DEFAULT</Visible_Line_Name>
 	</TradeRoute>
+	<!-- 2026-12-02 -->
+	<TradeRoute Name="Rework_Kuat_Rework_Lantillies">
+		<Point_A>Rework_Kuat</Point_A>
+		<Point_B>Rework_Lantillies</Point_B>
+		<HS_Speed_Factor>5.0</HS_Speed_Factor>
+		<Political_Control_Gain>0</Political_Control_Gain>
+		<Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+		<Visible_Line_Name>DEFAULT</Visible_Line_Name>
+	</TradeRoute>
+	<TradeRoute Name="Rework_Lantillies_Rework_Alderaan">
+		<Point_A>Rework_Lantillies</Point_A>
+		<Point_B>Rework_Alderaan</Point_B>
+		<HS_Speed_Factor>5.0</HS_Speed_Factor>
+		<Political_Control_Gain>0</Political_Control_Gain>
+		<Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+		<Visible_Line_Name>DEFAULT</Visible_Line_Name>
+	</TradeRoute>
+	<TradeRoute Name="Rework_Bothawui_Rework_Corellia">
+		<Point_A>Rework_Bothawui</Point_A>
+		<Point_B>Rework_Corellia</Point_B>
+		<HS_Speed_Factor>5.0</HS_Speed_Factor>
+		<Political_Control_Gain>0</Political_Control_Gain>
+		<Credit_Gain_Factor>0.5</Credit_Gain_Factor>
+		<Visible_Line_Name>DEFAULT</Visible_Line_Name>
+	</TradeRoute>
 </TradeRoutes>

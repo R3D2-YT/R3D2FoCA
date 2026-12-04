@@ -43,8 +43,8 @@
 		<Hyperspace_Speed>1</Hyperspace_Speed>
 		<Maintenance_Cost>0.3</Maintenance_Cost>
 
-		<Affiliation>Underworld</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<Affiliation>Underworld, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -59,7 +59,7 @@
 		<Ship_Class>capital</Ship_Class>
 		<Formation_Priority>5</Formation_Priority>
 		<Squadron_Capacity>40</Squadron_Capacity>
-		<Build_Cost_Credits>4500</Build_Cost_Credits>
+		<Build_Cost_Credits>11035</Build_Cost_Credits>
 		<AI_Combat_Power>4250</AI_Combat_Power>
 		<Build_Time_Seconds>50</Build_Time_Seconds>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
@@ -92,7 +92,7 @@
 			HP_KRAYT_TURBOLASER_RIGHT_1,
 			HP_KRAYT_TURBOLASER_RIGHT_2,
 			HP_KRAYT_TURBOLASER_RIGHT_3,
-			HP_KRAYT_TRACTOR_DUMMY,
+			<!-- HP_KRAYT_TRACTOR_DUMMY: decorative, needs HP_trac_00_bone which the Aggressor models don't have -->
 			HP_KRAYT_ENGINES_1,
 			HP_KRAYT_ENGINES_2,
 			HP_Krayt_Fighter_Bay_00,
@@ -155,7 +155,7 @@
 		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
 		<Targeting_Priority_Set>Capital</Targeting_Priority_Set>
 		<Score_Cost_Credits> 42500 </Score_Cost_Credits>
-		<Population_Value>4</Population_Value>
+		<Population_Value>8</Population_Value>
 		<Victory_Relevant>yes</Victory_Relevant>
 		<Has_Space_Evaluator>True</Has_Space_Evaluator>
 		<CategoryMask> Capital | AntiFrigate </CategoryMask>
@@ -163,7 +163,7 @@
 		<Lua_Script>ObjectScript_Krayt</Lua_Script>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>4800</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>11035</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>25</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -188,6 +188,11 @@
 			</Unit_Ability>
 		</Unit_Abilities_Data>
 
+	</SpaceUnit>
+
+	<SpaceUnit Name="Zsinj_Krayt_Destroyer">
+		<Variant_Of_Existing_Type>Krayt_Class_Destroyer</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
 	</SpaceUnit>
 
 

@@ -26,6 +26,8 @@
 	<File>Hardpoints\Hardpoints_TonFalk.xml</File>
 	<File>Hardpoints\Hardpoints_Quasar.xml</File>
 	<File>Hardpoints\HardPoints_Strike.xml</File>
+	<File>Hardpoints\HardPoints_Eidolon.xml</File>
+	<File>Hardpoints\HardPoints_Interdictor_Strike.xml</File>
 	<File>Hardpoints\HardPoints_Vindicator.xml</File>
 	<File>Hardpoints\HardPoints_Imperial_Support_Cruiser.xml</File>
 	<File>Hardpoints\Hardpoints_Assault_Frigate_MKI.xml</File>
@@ -51,4 +53,23 @@
 
 	<!-- Dreadnoughts -->
 	<File>HardPoints\HardPoints_Executor.xml</File>
+
+	<!-- Battlecruisers -->
+	<File>HardPoints\HardPoints_Praetor.xml</File>
+	<File>HardPoints\HardPoints_Neutron_Star.xml</File>
+	<File>HardPoints\HardPoints_MC80.xml</File>
+	<File>HardPoints\HardPoints_MC80B.xml</File>
+	<File>HardPoints\HardPoints_Starhawk.xml</File>
+	<File>HardPoints\HardPoints_Nebula.xml</File>
+	<File>HardPoints\HardPoints_Endurance.xml</File>
+	<File>HardPoints\HardPoints_Procursator.xml</File>
+	<File>HardPoints\HardPoints_Nebulon_C.xml</File>
+	<File>HardPoints\HardPoints_Missile_Boat.xml</File>
+	<File>HardPoints\HardPoints_Resurgent.xml</File>
+	<File>HardPoints\HardPoints_MC85.xml</File>
+	<File>HardPoints\HardPoints_T70_X_Wing.xml</File>
+	<File>HardPoints\HardPoints_TIE_Raptor.xml</File>
+	<File>HardPoints\HardPoints_MandatorIV.xml</File>
+	<File>HardPoints\HardPoints_Home_One.xml</File>
+	<File>HardPoints\HardPoints_Velox.xml</File>
 </Hard_Point_Files>

@@ -127,7 +127,7 @@
 		<Maintenance_Cost>0.3</Maintenance_Cost>
 
 		<Affiliation>Empire</Affiliation>
-		<Tech_Level>5</Tech_Level>
+		<Tech_Level>99</Tech_Level>	<!-- story-spawned or cut: never built -->
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>

@@ -50,7 +50,7 @@ function Definitions()
 	{
 		"MainForce"					
 		,"TaskForceRequired"
-		,"UC_Empire_Buildable_Anti_Infantry_Turret | UC_Rebel_Buildable_Anti_Infantry_Turret | UC_Pirate_Buildable_Anti_Infantry_Turret = 1"
+		,"UC_Empire_Buildable_Anti_Infantry_Turret | UC_Rebel_Buildable_Anti_Infantry_Turret | UC_Pirate_Buildable_Anti_Infantry_Turret | UC_ZeroCommand_Buildable_Anti_Infantry_Turret | UC_Pentastar_Buildable_Anti_Infantry_Turret | UC_Zsinj_Buildable_Anti_Infantry_Turret | UC_Maldrood_Buildable_Anti_Infantry_Turret | UC_Eriadu_Buildable_Anti_Infantry_Turret = 1"
 	}
 	}
 

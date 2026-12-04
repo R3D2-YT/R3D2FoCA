@@ -18,7 +18,7 @@
 		<Size_Value>10</Size_Value>
 		<Autoresolve_Health>4000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>1</Base_Level>
 		<Prev_Level_Base></Prev_Level_Base>
 		<Next_Level_Base>Rebel_Ground_Base_2</Next_Level_Base>
@@ -49,7 +49,7 @@
 		<Size_Value>20</Size_Value>
 		<Autoresolve_Health>7000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>2</Base_Level>
 		<Prev_Level_Base>Rebel_Ground_Base_1</Prev_Level_Base>
 		<Next_Level_Base>Rebel_Ground_Base_3</Next_Level_Base>
@@ -80,7 +80,7 @@
 		<Size_Value>30</Size_Value>
 		<Autoresolve_Health>13000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>3</Base_Level>
 		<Prev_Level_Base>Rebel_Ground_Base_2</Prev_Level_Base>
 		<Next_Level_Base>Rebel_Ground_Base_4</Next_Level_Base>
@@ -111,7 +111,7 @@
 		<Size_Value>40</Size_Value>
 		<Autoresolve_Health>18000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>4</Base_Level>
 		<Prev_Level_Base>Rebel_Ground_Base_3</Prev_Level_Base>
 		<Next_Level_Base>Rebel_Ground_Base_5</Next_Level_Base>
@@ -142,7 +142,7 @@
 		<Size_Value>90</Size_Value>
 		<Autoresolve_Health>25000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>5</Base_Level>
 		<Prev_Level_Base>Rebel_Ground_Base_4</Prev_Level_Base>
 		<Next_Level_Base></Next_Level_Base>
@@ -173,7 +173,7 @@
 		<Size_Value>10</Size_Value>
 		<Autoresolve_Health>4000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>1</Base_Level>
 		<Prev_Level_Base></Prev_Level_Base>
 		<Next_Level_Base>Empire_Ground_Base_2</Next_Level_Base>
@@ -200,7 +200,7 @@
 		<Size_Value>20</Size_Value>
 		<Autoresolve_Health>7000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>2</Base_Level>
 		<Prev_Level_Base>Empire_Ground_Base_1</Prev_Level_Base>
 		<Next_Level_Base>Empire_Ground_Base_3</Next_Level_Base>
@@ -227,7 +227,7 @@
 		<Size_Value>30</Size_Value>
 		<Autoresolve_Health>13000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>3</Base_Level>
 		<Prev_Level_Base>Empire_Ground_Base_2</Prev_Level_Base>
 		<Next_Level_Base>Empire_Ground_Base_4</Next_Level_Base>
@@ -254,7 +254,7 @@
 		<Size_Value>40</Size_Value>
 		<Autoresolve_Health>18000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>4</Base_Level>
 		<Prev_Level_Base>Empire_Ground_Base_3</Prev_Level_Base>
 		<Next_Level_Base>Empire_Ground_Base_5</Next_Level_Base>
@@ -281,7 +281,7 @@
 		<Size_Value>50</Size_Value>
 		<Autoresolve_Health>25000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>5</Base_Level>
 		<Prev_Level_Base>Empire_Ground_Base_4</Prev_Level_Base>
 		<Next_Level_Base></Next_Level_Base>
@@ -308,7 +308,7 @@
 		<Size_Value>10</Size_Value>
 		<Autoresolve_Health>4000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>1</Base_Level>
 		<Prev_Level_Base></Prev_Level_Base>
 		<Next_Level_Base>Underworld_Ground_Base_2</Next_Level_Base>
@@ -339,7 +339,7 @@
 		<Size_Value>20</Size_Value>
 		<Autoresolve_Health>7000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>2</Base_Level>
 		<Prev_Level_Base>Underworld_Ground_Base_1</Prev_Level_Base>
 		<Next_Level_Base>Underworld_Ground_Base_3</Next_Level_Base>
@@ -370,7 +370,7 @@
 		<Size_Value>30</Size_Value>
 		<Autoresolve_Health>13000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>3</Base_Level>
 		<Prev_Level_Base>Underworld_Ground_Base_2</Prev_Level_Base>
 		<Next_Level_Base>Underworld_Ground_Base_4</Next_Level_Base>
@@ -401,7 +401,7 @@
 		<Size_Value>40</Size_Value>
 		<Autoresolve_Health>18000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>4</Base_Level>
 		<Prev_Level_Base>Underworld_Ground_Base_3</Prev_Level_Base>
 		<Next_Level_Base>Underworld_Ground_Base_5</Next_Level_Base>
@@ -432,7 +432,7 @@
 		<Size_Value>90</Size_Value>
 		<Autoresolve_Health>25000</Autoresolve_Health>
 		<Damage>15</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>5</Base_Level>
 		<Prev_Level_Base>Underworld_Ground_Base_4</Prev_Level_Base>
 		<Next_Level_Base></Next_Level_Base>
@@ -462,7 +462,7 @@
 		<Size_Value>10</Size_Value>
 		<Autoresolve_Health>5000</Autoresolve_Health>
 		<Damage>20</Damage>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Level>1</Base_Level>
 		<Prev_Level_Base></Prev_Level_Base>
 		<Next_Level_Base></Next_Level_Base>
@@ -537,6 +537,41 @@
 		<Variant_Of_Existing_Type>Empire_Ground_Base_5</Variant_Of_Existing_Type>
 		<Affiliation>Pentastar</Affiliation>
 		<Prev_Level_Base>Pentastar_Ground_Base_4</Prev_Level_Base>
+		<Next_Level_Base></Next_Level_Base>
+	</GroundBase>
+
+	<GroundBase Name="Zsinj_Ground_Base_1">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_1</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+		<Prev_Level_Base></Prev_Level_Base>
+		<Next_Level_Base>Zsinj_Ground_Base_2</Next_Level_Base>
+	</GroundBase>
+
+	<GroundBase Name="Zsinj_Ground_Base_2">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_2</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+		<Prev_Level_Base>Zsinj_Ground_Base_1</Prev_Level_Base>
+		<Next_Level_Base>Zsinj_Ground_Base_3</Next_Level_Base>
+	</GroundBase>
+
+	<GroundBase Name="Zsinj_Ground_Base_3">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_3</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+		<Prev_Level_Base>Zsinj_Ground_Base_2</Prev_Level_Base>
+		<Next_Level_Base>Zsinj_Ground_Base_4</Next_Level_Base>
+	</GroundBase>
+
+	<GroundBase Name="Zsinj_Ground_Base_4">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_4</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+		<Prev_Level_Base>Zsinj_Ground_Base_3</Prev_Level_Base>
+		<Next_Level_Base>Zsinj_Ground_Base_5</Next_Level_Base>
+	</GroundBase>
+
+	<GroundBase Name="Zsinj_Ground_Base_5">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_5</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+		<Prev_Level_Base>Zsinj_Ground_Base_4</Prev_Level_Base>
 		<Next_Level_Base></Next_Level_Base>
 	</GroundBase>
 
@@ -617,6 +652,80 @@
 		<Affiliation>Independant</Affiliation>
 		<AI_Combat_Power>12800</AI_Combat_Power>
 		<Prev_Level_Base>Independant_Ground_Base_4</Prev_Level_Base>
+		<Next_Level_Base></Next_Level_Base>
+	</GroundBase>
+
+
+	<!-- Maldrood copies (same as the Zsinj versions above) -->
+	<GroundBase Name="Maldrood_Ground_Base_1">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_1</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+		<Prev_Level_Base></Prev_Level_Base>
+		<Next_Level_Base>Maldrood_Ground_Base_2</Next_Level_Base>
+	</GroundBase>
+
+	<GroundBase Name="Maldrood_Ground_Base_2">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_2</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+		<Prev_Level_Base>Maldrood_Ground_Base_1</Prev_Level_Base>
+		<Next_Level_Base>Maldrood_Ground_Base_3</Next_Level_Base>
+	</GroundBase>
+
+	<GroundBase Name="Maldrood_Ground_Base_3">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_3</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+		<Prev_Level_Base>Maldrood_Ground_Base_2</Prev_Level_Base>
+		<Next_Level_Base>Maldrood_Ground_Base_4</Next_Level_Base>
+	</GroundBase>
+
+	<GroundBase Name="Maldrood_Ground_Base_4">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_4</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+		<Prev_Level_Base>Maldrood_Ground_Base_3</Prev_Level_Base>
+		<Next_Level_Base>Maldrood_Ground_Base_5</Next_Level_Base>
+	</GroundBase>
+
+	<GroundBase Name="Maldrood_Ground_Base_5">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_5</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+		<Prev_Level_Base>Maldrood_Ground_Base_4</Prev_Level_Base>
+		<Next_Level_Base></Next_Level_Base>
+	</GroundBase>
+
+
+	<!-- Eriadu copies (same as the Zsinj versions above) -->
+	<GroundBase Name="Eriadu_Ground_Base_1">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_1</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+		<Prev_Level_Base></Prev_Level_Base>
+		<Next_Level_Base>Eriadu_Ground_Base_2</Next_Level_Base>
+	</GroundBase>
+
+	<GroundBase Name="Eriadu_Ground_Base_2">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_2</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+		<Prev_Level_Base>Eriadu_Ground_Base_1</Prev_Level_Base>
+		<Next_Level_Base>Eriadu_Ground_Base_3</Next_Level_Base>
+	</GroundBase>
+
+	<GroundBase Name="Eriadu_Ground_Base_3">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_3</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+		<Prev_Level_Base>Eriadu_Ground_Base_2</Prev_Level_Base>
+		<Next_Level_Base>Eriadu_Ground_Base_4</Next_Level_Base>
+	</GroundBase>
+
+	<GroundBase Name="Eriadu_Ground_Base_4">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_4</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+		<Prev_Level_Base>Eriadu_Ground_Base_3</Prev_Level_Base>
+		<Next_Level_Base>Eriadu_Ground_Base_5</Next_Level_Base>
+	</GroundBase>
+
+	<GroundBase Name="Eriadu_Ground_Base_5">
+		<Variant_Of_Existing_Type>Empire_Ground_Base_5</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+		<Prev_Level_Base>Eriadu_Ground_Base_4</Prev_Level_Base>
 		<Next_Level_Base></Next_Level_Base>
 	</GroundBase>
 

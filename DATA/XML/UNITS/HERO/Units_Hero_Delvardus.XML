@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<!-- Superior General Delvardus: named hero version of the Eriadu Praetor Mk II Battlecruiser -->
+<Delvardus>
+
+	<SpaceUnit Name="Delvardus_Praetor">
+		<Variant_Of_Existing_Type>Eriadu_Praetor_Battlecruiser</Variant_Of_Existing_Type>
+
+		<Icon_Name>I_BUTTON_DELVARDUS.tga</Icon_Name>
+
+		<Text_ID>TEXT_UNIT_DELVARDUS</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_DELVARDUS </Encyclopedia_Text>
+
+		<Affiliation>Eriadu</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Is_Named_Hero>Yes</Is_Named_Hero>
+
+	</SpaceUnit>
+
+</Delvardus>

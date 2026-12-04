@@ -30,7 +30,6 @@
 		<HardPoints> 
 			HP_Star_Destroyer_00,
 			HP_Star_Destroyer_01,
-			HP_Star_Destroyer_02,
 			HP_Star_Destroyer_03,
 			HP_Star_Destroyer_04,
 			HP_Star_Destroyer_05,
@@ -90,16 +89,16 @@
 	  
 		<AI_Combat_Power>4000</AI_Combat_Power>
 		<Score_Cost_Credits> 50000 </Score_Cost_Credits>
-        <Build_Cost_Credits>5000</Build_Cost_Credits>
+        <Build_Cost_Credits>19500</Build_Cost_Credits>
 		<CategoryMask> Capital | SpaceHero | AntiFrigate </CategoryMask>
-		<Population_Value>4</Population_Value>
+		<Population_Value>6</Population_Value>
 
 		<Neutralization_Cost>2000.0</Neutralization_Cost>
 		<Can_Be_Neutralized_By_Major_Heroes>Yes</Can_Be_Neutralized_By_Major_Heroes>
 		<Can_Be_Neutralized_By_Minor_Heroes>No</Can_Be_Neutralized_By_Minor_Heroes>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>5800</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>19500</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>40</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -415,6 +414,7 @@
 	
 	<!-- Home One is used by Admiral Ackbar (Rebel Major Hero) during space battles - released during story arc -->
 	<UniqueUnit Name="Home_One">
+		<Tech_Level>99</Tech_Level>	<!-- story-spawned or cut: never built -->
 		<Text_ID>TEXT_UNIT_HOME_ONE</Text_ID>
 		<Encyclopedia_Text> TEXT_TOOLTIP_HOME_ONE_01 </Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_FLEET_COMMANDER </Encyclopedia_Unit_Class>
@@ -422,19 +422,19 @@
 		<Encyclopedia_Vulnerable_To> TIE_Bomber Skipray_Blastboat</Encyclopedia_Vulnerable_To>
 		<Is_Named_Hero>Yes</Is_Named_Hero>
 		<Icon_Name>i_button_admiral_akbar.tga</Icon_Name>
-		<Space_Model_Name>Rv_MC80a.ALO</Space_Model_Name>
+		<Space_Model_Name>Rv_MC80HomeOneType.ALO</Space_Model_Name>
 		<Mass>0.995</Mass>
-		<Scale_Factor>1.0</Scale_Factor>
+		<Scale_Factor>0.18</Scale_Factor>
 		<No_Colorization_Color> 255, 255, 255, 255 </No_Colorization_Color>
 
         <Ranking_In_Category>3</Ranking_In_Category>
-		<Select_Box_Scale>860</Select_Box_Scale>
+		<Select_Box_Scale>650</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-50</Select_Box_Z_Adjust>
 		<GUI_Bracket_Width>500</GUI_Bracket_Width>
 		<GUI_Bracket_Height>500</GUI_Bracket_Height>
 		<GUI_Bracket_Size>2</GUI_Bracket_Size>
 
-		<Build_Cost_Credits>5000</Build_Cost_Credits>
+		<Build_Cost_Credits>14000</Build_Cost_Credits>
 
 		<MovementClass> Space </MovementClass>
 		<Space_Layer> Capital </Space_Layer>
@@ -452,15 +452,14 @@
 
 		<Armor_Type> Armor_Calamari_Cruiser </Armor_Type>
 
-		<Death_Clone>Damage_Normal, Home_One_Death_Clone</Death_Clone>
+		<Death_Clone>Damage_Normal</Death_Clone>
 
 		<Damage>80</Damage>
-		<Autoresolve_Health>3000</Autoresolve_Health>
-		<Tactical_Health>8000</Tactical_Health>
-		<Shield_Points>5000</Shield_Points>
-		<Tactical_Health>10000</Tactical_Health>
+		<Autoresolve_Health>10500</Autoresolve_Health>
+		<Shield_Points>2900</Shield_Points>
+		<Tactical_Health>10500</Tactical_Health>
 		
-		<Shield_Refresh_Rate>80</Shield_Refresh_Rate>
+		<Shield_Refresh_Rate>65</Shield_Refresh_Rate>
 		<Energy_Capacity>10000</Energy_Capacity>
 		<Energy_Refresh_Rate>900</Energy_Refresh_Rate>
 
@@ -477,13 +476,41 @@
 		<AI_Combat_Power>4000</AI_Combat_Power>
 		<Size_Value>360</Size_Value>
 		<Behavior> SELECTABLE, DUMMY_STARSHIP </Behavior>
-		<SpaceBehavior>ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, TARGETING, UNIT_AI, ASTEROID_FIELD_DAMAGE, ION_STUN_EFFECT, NEBULA, DAMAGE_TRACKING </SpaceBehavior>
+		<SpaceBehavior>ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, TARGETING, UNIT_AI, ASTEROID_FIELD_DAMAGE, SPAWN_SQUADRON, ION_STUN_EFFECT, NEBULA, DAMAGE_TRACKING </SpaceBehavior>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Space_FOW_Reveal_Range>1500.0</Space_FOW_Reveal_Range>
 		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
 		<Targeting_Max_Attack_Distance>2000.0</Targeting_Max_Attack_Distance>
 		<HardPoints>
-				HP_HomeOne_Shield_Generator, HP_HomeOne_Engines, HP_HomeOne_TBL_BL, HP_HomeOne_TBL_BR, HP_HomeOne_TBL_FL, HP_HomeOne_TBL_FR, HP_HomeOne_IC_BL, HP_HomeOne_IC_BR, HP_HomeOne_IC_FL, HP_HomeOne_IC_FR
+			HP_Home_One_TL_01,
+			HP_Home_One_TL_02,
+			HP_Home_One_TL_03,
+			HP_Home_One_TL_04,
+			HP_Home_One_TL_05,
+			HP_Home_One_TL_06,
+			HP_Home_One_TL_07,
+			HP_Home_One_TL_08,
+			HP_Home_One_TL_09,
+			HP_Home_One_TL_10,
+			HP_Home_One_Heavy_TL_01,
+			HP_Home_One_Heavy_TL_02,
+			HP_Home_One_Heavy_TL_03,
+			HP_Home_One_Heavy_TL_04,
+			HP_Home_One_Heavy_TL_05,
+			HP_Home_One_Heavy_TL_06,
+			HP_Home_One_Ion_01,
+			HP_Home_One_Ion_02,
+			HP_Home_One_Ion_03,
+			HP_Home_One_Ion_04,
+			HP_Home_One_Ion_05,
+			HP_Home_One_Ion_06,
+			HP_Home_One_Shield_01,
+			HP_Home_One_Shield_02,
+			HP_Home_One_Engines_01,
+			HP_Home_One_Engines_02,
+			HP_Home_One_Fighter_Bay_01,
+			HP_Home_One_Fighter_Bay_02,
+			HP_Home_One_Fighter_Bay_03
 		</HardPoints>
 		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
 		<Asteroid_Damage_Hit_Particles>Large_Damage_Space</Asteroid_Damage_Hit_Particles>
@@ -509,14 +536,14 @@
 
 		<Death_SFXEvent_Start_Die>SFX_Death_Bombard</Death_SFXEvent_Start_Die>
 
-		<Population_Value>4</Population_Value>
+		<Population_Value>8</Population_Value>
 
 		<Neutralization_Cost>3000.0</Neutralization_Cost>
 		<Can_Be_Neutralized_By_Major_Heroes>Yes</Can_Be_Neutralized_By_Major_Heroes>
 		<Can_Be_Neutralized_By_Minor_Heroes>No</Can_Be_Neutralized_By_Minor_Heroes>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>5300</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>14000</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>38</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -607,6 +634,12 @@
 		<Targeting_Priority_Set>Capital</Targeting_Priority_Set>
 		<Has_Space_Evaluator>True</Has_Space_Evaluator>
 		<Lua_Script>ObjectScript_PowerToShields</Lua_Script>
+		<!-- Fighter complement (Home One rework 2026-12-02) -->
+		<Starting_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>A_Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>A_Wing_Squadron, 2</Reserve_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 	</UniqueUnit>
 	
 	<UniqueUnit Name="Home_One_Death_Clone">
@@ -934,6 +967,7 @@
 
 	<!-- The Millennium Falcon is used by Han Solo & Chewbacca (Rebel Major Hero) during space battles -->
 	<UniqueUnit Name="Millennium_Falcon">
+		<Tech_Level>99</Tech_Level>	<!-- story-spawned or cut: never built -->
 		<Text_ID>TEXT_UNIT_MILLENNIUM_FALCON</Text_ID>
 		<Encyclopedia_Good_Against> TIE_Fighter TIE_Scout Skipray_Blastboat</Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Tartan_Patrol_Cruiser Crusader_Gunship</Encyclopedia_Vulnerable_To>
@@ -1423,7 +1457,7 @@
 		<Scale_Factor>0.5</Scale_Factor>
 		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
 
-		<Build_Cost_Credits>3000</Build_Cost_Credits>
+		<Build_Cost_Credits>2185</Build_Cost_Credits>
 
         <Ranking_In_Category>3</Ranking_In_Category>
 		<Max_Speed>4.90</Max_Speed>
@@ -1445,9 +1479,9 @@
 		<Max_Lift>0.0</Max_Lift>
 
 		<Affiliation>Rebel</Affiliation>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>99</Tech_Level>
 		<Autoresolve_Health>1800</Autoresolve_Health>
 		<Damage>20</Damage>
 		<Shield_Points>1000</Shield_Points>
@@ -1566,7 +1600,7 @@
 		</Unit_Abilities_Data>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3000</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>4500</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>30</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -1593,6 +1627,7 @@
 
 	<UniqueUnit Name="Sundered_Heart_Cinematic_Clone">
 		<Variant_Of_Existing_Type>Sundered_Heart</Variant_Of_Existing_Type>
+		<Tech_Level>99</Tech_Level>
 	</UniqueUnit>
 
 
@@ -2349,6 +2384,7 @@
 
 
 	<UniqueUnit Name="Moldy_Crow">
+		<Population_Value>2</Population_Value>
 		<Text_ID>TEXT_UNIT_MOLDY_CROW</Text_ID>
 		<Land_Model_Name>NV_MOLDYCROW_LANDING.ALO</Land_Model_Name>
 		<Space_Model_Name>NV_MOLDYCROW.ALO</Space_Model_Name>

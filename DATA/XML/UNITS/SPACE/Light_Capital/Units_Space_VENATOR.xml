@@ -4,6 +4,7 @@
 <Template>
 
     <SpaceUnit Name="Venator_Destroyer_No_Fighters">
+		<Population_Value>4</Population_Value>
 		<Text_ID>TEXT_UNIT_JEDI_CRUISER</Text_ID>
 		<Encyclopedia_Good_Against> Corellian_Corvette Corellian_Gunboat Crusader_Gunship </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-wing Skipray_Blastboat Calamari_Cruiser </Encyclopedia_Vulnerable_To>
@@ -55,7 +56,7 @@
 		<Squadron_Capacity>15</Squadron_Capacity>
 		<Transport_Capacity>12</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>5300</Build_Cost_Credits>
+		<Build_Cost_Credits>5185</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>3800</AI_Combat_Power>
 		<Build_Time_Seconds>30</Build_Time_Seconds>
@@ -165,7 +166,7 @@
 		<Score_Cost_Credits> 2250</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3400</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>5185</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>25</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -174,10 +175,30 @@
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 	</SpaceUnit>
 
+	<SpaceUnit Name="Eriadu_Venator">
+		<Variant_Of_Existing_Type>Venator_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>9290</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>9290</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 3</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 9</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 5</Reserve_Spawned_Units_Tech_0>
+		<!-- Inherited from Venator_Destroyer before re-parenting to Venator_Destroyer_No_Fighters (no double fighters) -->
+		<Icon_Name>i_button_jedi_cruiser_E.tga</Icon_Name>
+		<Space_Model_Name>Venator_Empire.alo</Space_Model_Name>
+		<Tech_Level>1</Tech_Level>
+		<SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
+	</SpaceUnit>
+
 	<SpaceUnit Name="Venator_Destroyer">
 		<Variant_Of_Existing_Type>Venator_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>9015</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>9015</Build_Cost_Credits>
 		<Icon_Name>i_button_jedi_cruiser_E.tga</Icon_Name>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Space_Model_Name>Venator_Empire.alo</Space_Model_Name>
 		
 		<Tech_Level>1</Tech_Level>
@@ -189,7 +210,7 @@
 		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 9</Reserve_Spawned_Units_Tech_0> 
 		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 5</Reserve_Spawned_Units_Tech_0> 
 		<SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
-		<Population_Value>6</Population_Value>
+		<Population_Value>4</Population_Value>
 		<Tactical_Build_Prerequisites>  </Tactical_Build_Prerequisites>
 		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
 		
@@ -197,6 +218,8 @@
 
 	<SpaceUnit Name="Venator_Destroyer_Pentastar">
 		<Variant_Of_Existing_Type>Venator_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>9290</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>9290</Build_Cost_Credits>
 		<Icon_Name>i_button_jedi_cruiser_E.tga</Icon_Name>
 		<Affiliation>Pentastar</Affiliation>
 		<Space_Model_Name>Venator_Empire.alo</Space_Model_Name>
@@ -210,7 +233,7 @@
 		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 9</Reserve_Spawned_Units_Tech_0> 
 		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 5</Reserve_Spawned_Units_Tech_0> 
 		<SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
-		<Population_Value>6</Population_Value>
+		<Population_Value>4</Population_Value>
 		<Tactical_Build_Prerequisites>  </Tactical_Build_Prerequisites>
 		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
 		
@@ -218,6 +241,8 @@
 
 	<SpaceUnit Name="Jedi_Cruiser">
 		<Variant_Of_Existing_Type>Venator_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>9015</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>9015</Build_Cost_Credits>
 		<Affiliation>Pirates</Affiliation>
 		<Space_Model_Name>Venator_Command.alo</Space_Model_Name>
 		<Icon_Name>i_button_jedi_cruiser.tga</Icon_Name>
@@ -231,7 +256,7 @@
 		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 9</Reserve_Spawned_Units_Tech_0> 
 		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 5</Reserve_Spawned_Units_Tech_0> 
 		<SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
-		<Population_Value>3</Population_Value>
+		<Population_Value>4</Population_Value>
 		<Tactical_Build_Prerequisites>  </Tactical_Build_Prerequisites>
 		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
 		
@@ -271,6 +296,7 @@
 
 	<UniqueUnit Name="Jedi_Cruiser_U">
 		<Variant_Of_Existing_Type>Venator_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Build_Cost_Credits>9015</Build_Cost_Credits>
 		<Affiliation>Underworld</Affiliation>
 		<Tech_Level>99</Tech_Level>
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 3</Starting_Spawned_Units_Tech_0>
@@ -282,11 +308,11 @@
 		<SFXEvent_Tactical_Build_Complete> UHD_Reinforcements_Available </SFXEvent_Tactical_Build_Complete>		
 		<SFXEvent_Tactical_Build_Cancelled> UHD_Reinforcements_Cancelled  </SFXEvent_Tactical_Build_Cancelled>
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>2100</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>9015</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>20</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
-		<Population_Value>3</Population_Value>
+		<Population_Value>4</Population_Value>
 		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->

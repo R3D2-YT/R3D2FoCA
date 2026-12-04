@@ -34,18 +34,18 @@
 		<Armor_Type> Armor_Assault_Frigate </Armor_Type>
         <Shield_Armor_Type>Shield_Frigate</Shield_Armor_Type>
 		<Damage>40</Damage>
-		<Autoresolve_Health>3500</Autoresolve_Health>
-		<Shield_Points>1500</Shield_Points>
-		<Tactical_Health>3000</Tactical_Health> <!-- was 2800 -->
+		<Autoresolve_Health>5000</Autoresolve_Health>
+		<Shield_Points>1800</Shield_Points>
+		<Tactical_Health>4500</Tactical_Health> <!-- was 3000 (2026-12-02 rework) -->
 		<Shield_Refresh_Rate>63</Shield_Refresh_Rate> <!-- was 50 -->
 		<Energy_Capacity>3000</Energy_Capacity>
 		<Energy_Refresh_Rate>500</Energy_Refresh_Rate>
 
-		<Affiliation>Rebel</Affiliation>
+		<Affiliation>Rebel, Independant</Affiliation>
 		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Slice_Cost_Credits>1400</Slice_Cost_Credits>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -59,7 +59,7 @@
 		<Squadron_Capacity>12</Squadron_Capacity>
 		<Transport_Capacity>12</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>2000</Build_Cost_Credits>
+		<Build_Cost_Credits>6705</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>2000</AI_Combat_Power>
 		<Build_Time_Seconds>45</Build_Time_Seconds>
@@ -80,7 +80,11 @@
 		<Asteroid_Damage_Hit_Particles>Large_Damage_Space</Asteroid_Damage_Hit_Particles>
 
 		<HardPoints>
-			HP_Dauntless_00, HP_Dauntless_01, HP_Dauntless_02, HP_Dauntless_03, HP_Dauntless_04, HP_Dauntless_05, HP_Dauntless_Fighter_Bay, HP_Dauntless_Engines_01
+			HP_Dauntless_Turbo_00, HP_Dauntless_Turbo_01, HP_Dauntless_Turbo_02, HP_Dauntless_Turbo_03, HP_Dauntless_Turbo_04, HP_Dauntless_Turbo_05, HP_Dauntless_Turbo_06, HP_Dauntless_Turbo_07,
+			HP_Dauntless_Ion_00, HP_Dauntless_Ion_01,
+			HP_Dauntless_Laser_00, HP_Dauntless_Laser_01, HP_Dauntless_Laser_02, HP_Dauntless_Laser_03, HP_Dauntless_Laser_04, HP_Dauntless_Laser_05, HP_Dauntless_Laser_06,
+			HP_Dauntless_Torpedo_00, HP_Dauntless_Torpedo_01,
+			HP_Dauntless_Shield_Generator, HP_Dauntless_Engines_01, HP_Dauntless_Fighter_Bay
 		</HardPoints>
 		
 		<Starting_Spawned_Units_Tech_0>Y-Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>
@@ -176,14 +180,14 @@
 		<Score_Cost_Credits> 2500</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3000</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>6705</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>23</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
 		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
-		<Population_Value>3</Population_Value>
+		<Population_Value>5</Population_Value>
 		<Lua_Script>ObjectScript_PowerToShields</Lua_Script>
 	</SpaceUnit>
 

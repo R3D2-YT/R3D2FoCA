@@ -1,0 +1,86 @@
+<?xml version="1.0"?>
+<Procursator_Units>
+
+	<!-- Procursator Star Destroyer (Procursator_NewTex.ALO), 2026-12-02. Empire Tier II Victory competitor: a bit beefier and
+	     more firepower than the Victory I, but no hangar. Variant of the generic Victory_Destroyer_I_No_Fighters (Victory voice
+	     lines, abilities, armour). Hardpoints/HardPoints_Procursator.xml. Eriadu_Procursator is in Units_Eriadu.xml.
+	     Icon is the Victory's until a Procursator icon exists. -->
+	<!-- Generic parent (2026-12-02): Procursator_Star_Destroyer without a fighter complement, never buildable (tech 99, no price).
+	     The buildable Procursator_Star_Destroyer below derives from it and adds only tech, price and its own fighters, so new variants
+	     of this design can never stack fighters. -->
+	<SpaceUnit Name="Procursator_Star_Destroyer_No_Fighters">
+		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PROCURSATOR</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_PROCURSATOR </Encyclopedia_Text>
+		<Space_Model_Name>Procursator_NewTex.ALO</Space_Model_Name>
+		<GUI_Model_Name>Procursator_NewTex.ALO</GUI_Model_Name>
+		<Scale_Factor>0.25</Scale_Factor>
+		<Select_Box_Scale>420</Select_Box_Scale>
+		<Death_Clone>Damage_Normal</Death_Clone>
+		<Affiliation>Empire</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
+		<Population_Value>4</Population_Value>
+		<Max_Speed>1.2</Max_Speed>
+		<Tactical_Health>7000</Tactical_Health>
+		<Autoresolve_Health>4000</Autoresolve_Health>
+		<Shield_Points>3600</Shield_Points>
+		<Shield_Refresh_Rate>55</Shield_Refresh_Rate>
+		<AI_Combat_Power>4500</AI_Combat_Power>
+		<Tactical_Bribe_Cost>3000</Tactical_Bribe_Cost>
+		<Build_Cost_Credits>0</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>0</Tactical_Build_Cost_Multiplayer>
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>POWER_TO_WEAPONS</Type>
+				<Expiration_Seconds>20</Expiration_Seconds>
+				<Mod_Multiplier>WEAPON_DELAY_MULTIPLIER,	0.5f</Mod_Multiplier>
+				<Mod_Multiplier>SHIELD_REGEN_MULTIPLIER,	-3f</Mod_Multiplier>
+				<Mod_Multiplier>ENERGY_REGEN_MULTIPLIER,	1.0f</Mod_Multiplier>
+				<Mod_Multiplier>SPEED_MULTIPLIER,		0.5f</Mod_Multiplier>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				<SFXEvent_GUI_Unit_Ability_Activated>Unit_Barrage_Victory_Destroyer</SFXEvent_GUI_Unit_Ability_Activated>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+		<HardPoints>
+			HP_Procursator_QTL_01,
+			HP_Procursator_QTL_02,
+			HP_Procursator_QTL_03,
+			HP_Procursator_QTL_04,
+			HP_Procursator_QTL_05,
+			HP_Procursator_QTL_06,
+			HP_Procursator_QTL_07,
+			HP_Procursator_QTL_08,
+			HP_Procursator_QTL_09,
+			HP_Procursator_QTL_10,
+			HP_Procursator_QTL_11,
+			HP_Procursator_QTL_12,
+			HP_Procursator_Heavy_TL_01,
+			HP_Procursator_Heavy_TL_02,
+			HP_Procursator_Heavy_TL_03,
+			HP_Procursator_Ion_01,
+			HP_Procursator_Ion_02,
+			HP_Procursator_Missile_01,
+			HP_Procursator_Missile_02,
+			HP_Procursator_Shield
+		</HardPoints>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Procursator_Star_Destroyer">
+		<Variant_Of_Existing_Type>Procursator_Star_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Tech_Level>1</Tech_Level>
+		<Build_Cost_Credits>6930</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>6930</Tactical_Build_Cost_Multiplayer>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Pentastar_Procursator">
+		<Variant_Of_Existing_Type>Procursator_Star_Destroyer</Variant_Of_Existing_Type>
+		<Affiliation>Pentastar</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Procursator">
+		<Variant_Of_Existing_Type>Procursator_Star_Destroyer</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</SpaceUnit>
+
+</Procursator_Units>

@@ -27,11 +27,11 @@
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Special_Structures></Required_Special_Structures>
 		<Required_Planets></Required_Planets>
-		<Build_Cost_Credits>6865</Build_Cost_Credits>
+		<Build_Cost_Credits>15585</Build_Cost_Credits>
 		<Build_Time_Seconds>60</Build_Time_Seconds>
 		<Tactical_Bribe_Cost>4000</Tactical_Bribe_Cost>
 		<Score_Cost_Credits> 45000</Score_Cost_Credits>
-		<Tactical_Build_Cost_Multiplayer>6865</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>15585</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>35</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -43,7 +43,6 @@
 		<HardPoints> 
 			HP_Star_Destroyer_00,
 			HP_Star_Destroyer_01,
-			HP_Star_Destroyer_02,
 			HP_Star_Destroyer_03,
 			HP_Star_Destroyer_04,
 			HP_Star_Destroyer_05,
@@ -75,7 +74,7 @@
 			HP_Star_Destroyer_Engines_02-->
 		</HardPoints>
 
-		<Population_Value>7</Population_Value>
+		<Population_Value>6</Population_Value>
 
 		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 
@@ -206,10 +205,47 @@
 		<Radar_Icon_Scale_Space>1.0</Radar_Icon_Scale_Space>
 
 	</SpaceUnit>
+
+	<SpaceUnit Name="Zsinj_Star_Destroyer">
+		<Variant_Of_Existing_Type>Star_Destroyer_E_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>19345</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>19345</Build_Cost_Credits>
+		<Affiliation>Zsinj</Affiliation>
+		<!-- TIE Raptors are Zsinj's main fighter (replace TIE Fighters) -->
+		<Starting_Spawned_Units_Tech_0>TIE_Raptor_Squadron, 3</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Raptor_Squadron, 8</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<!-- Inherited from Star_Destroyer_E before re-parenting to Star_Destroyer_E_No_Fighters (no double fighters) -->
+		<Lua_Script>isd</Lua_Script>
+		<Lua_Script>StarDestroyer</Lua_Script>
+		<Tech_Level>1</Tech_Level>
+		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Star_Destroyer">
+		<Variant_Of_Existing_Type>Star_Destroyer_E_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>19415</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>19415</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 3</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 8</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		<!-- Inherited from Star_Destroyer_E before re-parenting to Star_Destroyer_E_No_Fighters (no double fighters) -->
+		<Lua_Script>isd</Lua_Script>
+		<Lua_Script>StarDestroyer</Lua_Script>
+		<Tech_Level>1</Tech_Level>
+		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
+	</SpaceUnit>
+
+
 	
 	<SpaceUnit Name="Star_Destroyer_E">
 
 		<Variant_Of_Existing_Type>Star_Destroyer_E_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>19155</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>19155</Build_Cost_Credits>
 
 		<!-- Info -->
 
@@ -229,7 +265,7 @@
 
 		<!-- Build Requirements -->
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
@@ -237,7 +273,7 @@
 		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
 		<Lua_Script>StarDestroyer</Lua_Script>
 
-		<Population_Value>7</Population_Value>
+		<Population_Value>6</Population_Value>
 
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 3</Starting_Spawned_Units_Tech_0>
 		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
@@ -249,9 +285,16 @@
 
 	</SpaceUnit>
 
+	<SpaceUnit Name="Maldrood_Star_Destroyer">
+		<Variant_Of_Existing_Type>Star_Destroyer_E</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</SpaceUnit>
+
 	<SpaceUnit Name="Star_Destroyer_ZeroCommand">
 
 		<Variant_Of_Existing_Type>Star_Destroyer_E_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>19155</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>19155</Build_Cost_Credits>
 
 		<!-- Info -->
 
@@ -279,7 +322,7 @@
 		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
 		<Lua_Script>StarDestroyer</Lua_Script>
 
-		<Population_Value>7</Population_Value>
+		<Population_Value>6</Population_Value>
 
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 3</Starting_Spawned_Units_Tech_0>
 		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>

@@ -36,8 +36,8 @@
 		<Hyperspace_Speed>1.5</Hyperspace_Speed>
 		<Maintenance_Cost>0.05</Maintenance_Cost>
 
-		<Affiliation>Empire, Pentastar</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<Affiliation>Empire, Pentastar, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Shield_Points>400</Shield_Points>
@@ -55,7 +55,7 @@
 		<Squadron_Capacity>5</Squadron_Capacity>
 		<Transport_Capacity>4</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>800</Build_Cost_Credits>
+		<Build_Cost_Credits>1190</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>800</AI_Combat_Power>
 		<Build_Time_Seconds>13</Build_Time_Seconds>
@@ -155,7 +155,7 @@
 		<Score_Cost_Credits> 1250</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>1700</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>2450</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>12</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -163,6 +163,16 @@
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 		<Population_Value>2</Population_Value>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Zsinj_Raider">
+		<Variant_Of_Existing_Type>Raider_I</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Raider">
+		<Variant_Of_Existing_Type>Raider_I</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Raider_II">
@@ -200,8 +210,8 @@
 		<Hyperspace_Speed>1.5</Hyperspace_Speed>
 		<Maintenance_Cost>0.05</Maintenance_Cost>
 
-		<Affiliation>Pentastar</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<Affiliation>Pentastar, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Shield_Points>400</Shield_Points>
@@ -219,7 +229,7 @@
 		<Squadron_Capacity>5</Squadron_Capacity>
 		<Transport_Capacity>4</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>825</Build_Cost_Credits>
+		<Build_Cost_Credits>1330</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>800</AI_Combat_Power>
 		<Build_Time_Seconds>13</Build_Time_Seconds>
@@ -319,7 +329,7 @@
 		<Score_Cost_Credits> 1250</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>1700</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>2740</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>12</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -327,6 +337,11 @@
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 		<Population_Value>2</Population_Value>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Raider_II_Zero_Command">
+		<Variant_Of_Existing_Type>Raider_II</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand</Affiliation>
 	</SpaceUnit>
 
 

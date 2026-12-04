@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!-- Mon Remonda: Han Solo's MC80B. Named hero version of MC80B_Cruiser with Han Solo's icon and space voice lines
+     (the Millennium Falcon's). Spawned by story/starting forces like the other heroes, so it can't be built. -->
+<Mon_Remonda>
+
+	<SpaceUnit Name="Mon_Remonda">
+		<Variant_Of_Existing_Type>MC80B_Cruiser</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_HERO_MON_REMONDA</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_MON_REMONDA </Encyclopedia_Text>
+		<Icon_Name>i_button_han_solo.tga</Icon_Name>
+		<Affiliation>Rebel</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Is_Named_Hero>Yes</Is_Named_Hero>
+		<SFXEvent_Select>Unit_Select_Han_Solo</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Han_Solo</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Han_Solo</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_Han_Solo</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_Han_Solo</SFXEvent_Guard>
+	</SpaceUnit>
+
+</Mon_Remonda>

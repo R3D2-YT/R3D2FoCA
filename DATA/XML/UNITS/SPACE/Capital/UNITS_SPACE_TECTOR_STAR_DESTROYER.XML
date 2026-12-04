@@ -20,18 +20,18 @@
 
 		<!-- Build Requirements -->
 
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Special_Structures> Tier_III_Shipyard </Required_Special_Structures>
 		<Required_Planets></Required_Planets>
-		<Build_Cost_Credits>6600</Build_Cost_Credits>
+		<Build_Cost_Credits>12030</Build_Cost_Credits>
 		<Build_Time_Seconds>60</Build_Time_Seconds>
 		<Tactical_Bribe_Cost>4000</Tactical_Bribe_Cost>
 		<Score_Cost_Credits> 45000</Score_Cost_Credits>
-		<Tactical_Build_Cost_Multiplayer>7000</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>12030</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>35</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -68,7 +68,7 @@
 			HP_Star_Destroyer_Shield_Generator_00,
 		</HardPoints>
 
-		<Population_Value>7</Population_Value>
+		<Population_Value>6</Population_Value>
 
 		<Armor_Type> Armor_Star_Destroyer </Armor_Type>
 		<Shield_Armor_Type>Shield_Capital</Shield_Armor_Type>
@@ -196,6 +196,11 @@
 		<Radar_Icon_Scale_Land>1.0</Radar_Icon_Scale_Land>
 		<Radar_Icon_Scale_Space>1.0</Radar_Icon_Scale_Space>
 
+	</SpaceUnit>
+
+	<SpaceUnit Name="Maldrood_Tector">
+		<Variant_Of_Existing_Type>Tector_Star_Destroyer_E</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Tector_ZeroCommand">

@@ -590,6 +590,7 @@
 	</SpaceUnit>
 
 	<Squadron Name="Hutt_VWing_Squadron">
+		<Tech_Level>99</Tech_Level>
 		<Text_ID>TEXT_VWING_SQUADRON</Text_ID>
 		<Encyclopedia_Good_Against> TIE_Bomber Z-95_Headhunter_Rebel </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> TIE_Fighter A-Wing Tartan_Patrol_Cruiser </Encyclopedia_Vulnerable_To>
@@ -622,7 +623,7 @@
 		<Idle_Chase_Range>200.0</Idle_Chase_Range>
 		<Attack_Move_Response_Range>300.0</Attack_Move_Response_Range>
 		<Autonomous_Move_Extension_Vs_Attacker>500.0</Autonomous_Move_Extension_Vs_Attacker>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Property_Flags> SmallShip </Property_Flags>
 		<Score_Cost_Credits> 300 </Score_Cost_Credits>
@@ -696,6 +697,8 @@
 
 	<SpaceUnit Name="Hutt_Refurbished_Venator">
 		<Variant_Of_Existing_Type>Venator_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>8325</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>8325</Build_Cost_Credits>
 		<Tech_Level>99</Tech_Level>
 		<Starting_Spawned_Units_Tech_0>Hutt_VWing_Squadron, 4</Starting_Spawned_Units_Tech_0>
 		<Reserve_Spawned_Units_Tech_0>Hutt_VWing_Squadron, 12</Reserve_Spawned_Units_Tech_0>
@@ -1823,7 +1826,7 @@
 		<Behavior>SELECTABLE, DUMMY_GROUND_STRUCTURE</Behavior>
 		<LandBehavior>LAND_OBSTACLE, SPACE_OBSTACLE,REVEAL,SELECTABLE, HIDE_WHEN_FOGGED,DAMAGE_TRACKING,DUMMY_LAND_BASE_LEVEL_COMPONENT,UNIT_AI,TERRAIN_TEXTURE_MODIFICATION,SPAWN_SQUADRON,EARTHQUAKE_TARGET,ION_STUN_EFFECT, STUNNABLE</LandBehavior>
 		<Affiliation>Hutts</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Base_Position>In_Base</Base_Position>
 		<Tactical_Health>1200</Tactical_Health>
 		<Armor_Type> Armor_Structure </Armor_Type>

@@ -1,0 +1,47 @@
+<?xml version="1.0"?>
+<EWing_Units>
+
+	<!-- E-wing (EWingAhsoka_Base.ALO), 2026-12-02. Variants of the X-wing fighter and squadron: same voice lines, sounds,
+	     build requirements (Tier I shipyard) and formation. Faster and a little tougher than the X-wing, and has no S-foils,
+	     so it only keeps the Hunt ability. Icon is the X-wing's until an E-wing icon exists. -->
+	<SpaceUnit Name="E-Wing">
+		<Variant_Of_Existing_Type>X-Wing</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_E_WING</Text_ID>
+		<Encyclopedia_Text>TEXT_TOOLTIP_E_WING</Encyclopedia_Text>
+		<Space_Model_Name>EWingAhsoka_Base.ALO</Space_Model_Name>
+		<Scale_Factor>0.78</Scale_Factor>
+		<Max_Speed>4.4</Max_Speed>
+		<Min_Speed>2.8</Min_Speed>
+		<Max_Rate_Of_Turn>3.2</Max_Rate_Of_Turn>
+		<Shield_Points>25</Shield_Points>
+		<Tactical_Health>70</Tactical_Health>
+		<Projectile_Fire_Pulse_Count>4</Projectile_Fire_Pulse_Count>
+		<Projectile_Fire_Recharge_Seconds>1.35</Projectile_Fire_Recharge_Seconds>
+		<AI_Combat_Power>70</AI_Combat_Power>
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</SpaceUnit>
+
+	<Squadron Name="Rebel_E-Wing_Squadron">
+		<Variant_Of_Existing_Type>Rebel_X-Wing_Squadron</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_E_WING_SQUADRON</Text_ID>
+		<Encyclopedia_Text>TEXT_TOOLTIP_E_WING</Encyclopedia_Text>
+		<Affiliation>Rebel, Independant</Affiliation>
+		<GUI_Model_Name>EWingAhsoka_Base.ALO</GUI_Model_Name>
+		<Squadron_Units>E-Wing, E-Wing</Squadron_Units>
+		<Squadron_Units>E-Wing, E-Wing</Squadron_Units>
+		<Squadron_Units>E-Wing</Squadron_Units>
+		<Autoresolve_Health>350</Autoresolve_Health>
+		<Build_Cost_Credits>650</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>955</Tactical_Build_Cost_Multiplayer>
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<Unit_Ability>
+				<Type>HUNT</Type>
+			</Unit_Ability>
+		</Unit_Abilities_Data>
+	</Squadron>
+
+</EWing_Units>

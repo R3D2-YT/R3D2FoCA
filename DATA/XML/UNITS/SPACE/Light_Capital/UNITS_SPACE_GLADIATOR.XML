@@ -55,7 +55,7 @@
 		<Squadron_Capacity>15</Squadron_Capacity>
 		<Transport_Capacity>12</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>4390</Build_Cost_Credits>
+		<Build_Cost_Credits>2730</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>2000</AI_Combat_Power>
 		<Build_Time_Seconds>50</Build_Time_Seconds>
@@ -74,7 +74,7 @@
 		<Death_Clone>Damage_Normal, Victory_Destroyer_Death_Clone</Death_Clone>
 
 		<HardPoints>
-			HP_Gladiator_Weapon_05, HP_Gladiator_Weapon_04, HP_Gladiator_Weapon_03, HP_Gladiator_Weapon_02, HP_Gladiator_Weapon_01, HP_Gladiator_Weapon_00, HP_Gladiator_Fighter_Bay, HP_Gladiator_Engines_01
+			HP_Gladiator_Weapon_05, HP_Gladiator_Weapon_04, HP_Gladiator_Weapon_03, HP_Gladiator_Weapon_02, HP_Gladiator_Weapon_01, HP_Gladiator_Weapon_00, HP_Gladiator_Fighter_Bay
 		</HardPoints>
 
 		<CategoryMask> Frigate | AntiCorvette</CategoryMask>
@@ -169,18 +169,31 @@
 		<Score_Cost_Credits> 2250</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>4390</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>2730</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>50</Tactical_Build_Time_Seconds>
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
 		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
-		<Population_Value>5</Population_Value>
+		<Population_Value>4</Population_Value>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Eriadu_Gladiator">
+		<Variant_Of_Existing_Type>Genaric_Gladiator</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>4675</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4675</Build_Cost_Credits>
+		<Affiliation>Eriadu</Affiliation>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 3</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 3</Reserve_Spawned_Units_Tech_0>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Gladiator">
 		<Variant_Of_Existing_Type>Genaric_Gladiator</Variant_Of_Existing_Type>
-		<Affiliation>Empire</Affiliation>
+		<Tactical_Build_Cost_Multiplayer>4585</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4585</Build_Cost_Credits>
+		<Affiliation>Empire, Independant</Affiliation>
 
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 1</Starting_Spawned_Units_Tech_0>
 		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
@@ -190,8 +203,15 @@
 
 	</SpaceUnit>
 
-	<SpaceUnit Name="Gladiator_Pentastar">
+	<SpaceUnit Name="Maldrood_Gladiator">
 		<Variant_Of_Existing_Type>Gladiator</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</SpaceUnit>
+
+	<SpaceUnit Name="Gladiator_Pentastar">
+		<Variant_Of_Existing_Type>Genaric_Gladiator</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>4675</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4675</Build_Cost_Credits>
 		<Affiliation>Pentastar</Affiliation>
 
 		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
@@ -203,7 +223,9 @@
 	</SpaceUnit>
 
 	<SpaceUnit Name="Gladiator_Zero_Command">
-		<Variant_Of_Existing_Type>Gladiator</Variant_Of_Existing_Type>
+		<Variant_Of_Existing_Type>Genaric_Gladiator</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>4675</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>4675</Build_Cost_Credits>
 		<Affiliation>ZeroCommand</Affiliation>
 
 		<Starting_Spawned_Units_Tech_0>TIE_Brute_Squadron, 1</Starting_Spawned_Units_Tech_0>

@@ -142,4 +142,11 @@
 		<Function>Need_To_Defend_Space_Station</Function>
 	</Defend_Space_Station>
 
+
+	<!-- R3D2FoCA: skirmish shipyards -->
+	<Tactical_Multiplayer_Build_Shipyards_Space>
+		<Goal>Tactical_Multiplayer_Build_Shipyards_Space</Goal>
+		<Function>Tactical_Multiplayer_Should_Build_Shipyard_Space</Function>
+	</Tactical_Multiplayer_Build_Shipyards_Space>
+
 </FunctionSet>

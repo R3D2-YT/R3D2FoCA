@@ -137,7 +137,7 @@
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>100</Damage>
 		<Autoresolve_Health>450</Autoresolve_Health>
-		<Affiliation>ZeroCommand</Affiliation>
+		<Affiliation>ZeroCommand, Eriadu, Independant</Affiliation>
 		<Build_Cost_Credits>1000</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<Build_Time_Seconds>60</Build_Time_Seconds>

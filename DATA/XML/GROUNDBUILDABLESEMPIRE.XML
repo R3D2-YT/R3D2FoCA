@@ -287,6 +287,194 @@
 	</GroundBuildable>
 
 
+
+	<!-- Faction copies of the Empire under-construction turrets -->
+	<GroundBuildable Name="UC_ZeroCommand_Buildable_Anti_Vehicle_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Vehicle_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> ZeroCommand_Anti_Vehicle_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> ZeroCommand </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_ZeroCommand_Buildable_Anti_Infantry_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Infantry_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> ZeroCommand_Anti_Infantry_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> ZeroCommand </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_ZeroCommand_Buildable_Anti_Aircraft_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Aircraft_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> ZeroCommand_Anti_Aircraft_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> ZeroCommand </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Pentastar_Buildable_Anti_Vehicle_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Vehicle_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Pentastar_Anti_Vehicle_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> Pentastar </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Pentastar_Buildable_Anti_Infantry_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Infantry_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Pentastar_Anti_Infantry_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> Pentastar </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Pentastar_Buildable_Anti_Aircraft_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Aircraft_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Pentastar_Anti_Aircraft_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> Pentastar </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Zsinj_Buildable_Anti_Vehicle_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Vehicle_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Zsinj_Anti_Vehicle_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> Zsinj </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Zsinj_Buildable_Anti_Infantry_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Infantry_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Zsinj_Anti_Infantry_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> Zsinj </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Zsinj_Buildable_Anti_Aircraft_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Aircraft_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Zsinj_Anti_Aircraft_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> Zsinj </Affiliation>
+	</GroundBuildable>
+
+
+	<!-- Faction copies of the Empire under-construction bacta tank, repair facility and sensor node -->
+	<GroundBuildable Name="UC_ZeroCommand_Buildable_Bacta_Tank">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Bacta_Tank </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> ZeroCommand_Buildable_Bacta_Tank </Tactical_Buildable_Constructed>
+		<Affiliation> ZeroCommand </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_ZeroCommand_Buildable_Repair_Facility">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Repair_Facility </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> ZeroCommand_Buildable_Repair_Facility </Tactical_Buildable_Constructed>
+		<Affiliation> ZeroCommand </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_ZeroCommand_Buildable_Sensor_Node">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Sensor_Node </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Sensor_Array_ZeroCommand </Tactical_Buildable_Constructed>
+		<Affiliation> ZeroCommand </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Pentastar_Buildable_Bacta_Tank">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Bacta_Tank </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Pentastar_Buildable_Bacta_Tank </Tactical_Buildable_Constructed>
+		<Affiliation> Pentastar </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Pentastar_Buildable_Repair_Facility">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Repair_Facility </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Pentastar_Buildable_Repair_Facility </Tactical_Buildable_Constructed>
+		<Affiliation> Pentastar </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Pentastar_Buildable_Sensor_Node">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Sensor_Node </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Sensor_Array_Pentastar </Tactical_Buildable_Constructed>
+		<Affiliation> Pentastar </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Zsinj_Buildable_Bacta_Tank">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Bacta_Tank </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Zsinj_Buildable_Bacta_Tank </Tactical_Buildable_Constructed>
+		<Affiliation> Zsinj </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Zsinj_Buildable_Repair_Facility">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Repair_Facility </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Zsinj_Buildable_Repair_Facility </Tactical_Buildable_Constructed>
+		<Affiliation> Zsinj </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Zsinj_Buildable_Sensor_Node">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Sensor_Node </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Sensor_Array_Zsinj </Tactical_Buildable_Constructed>
+		<Affiliation> Zsinj </Affiliation>
+	</GroundBuildable>
+
+
+	<!-- Maldrood copies (same as the Zsinj versions above) -->
+	<GroundBuildable Name="UC_Maldrood_Buildable_Anti_Vehicle_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Vehicle_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Maldrood_Anti_Vehicle_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> Maldrood </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Maldrood_Buildable_Anti_Infantry_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Infantry_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Maldrood_Anti_Infantry_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> Maldrood </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Maldrood_Buildable_Anti_Aircraft_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Aircraft_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Maldrood_Anti_Aircraft_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> Maldrood </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Maldrood_Buildable_Bacta_Tank">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Bacta_Tank </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Maldrood_Buildable_Bacta_Tank </Tactical_Buildable_Constructed>
+		<Affiliation> Maldrood </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Maldrood_Buildable_Repair_Facility">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Repair_Facility </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Maldrood_Buildable_Repair_Facility </Tactical_Buildable_Constructed>
+		<Affiliation> Maldrood </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Maldrood_Buildable_Sensor_Node">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Sensor_Node </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Sensor_Array_Maldrood </Tactical_Buildable_Constructed>
+		<Affiliation> Maldrood </Affiliation>
+	</GroundBuildable>
+
+
+	<!-- Eriadu copies (same as the Zsinj versions above) -->
+	<GroundBuildable Name="UC_Eriadu_Buildable_Anti_Vehicle_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Vehicle_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Eriadu_Anti_Vehicle_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> Eriadu </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Eriadu_Buildable_Anti_Infantry_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Infantry_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Eriadu_Anti_Infantry_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> Eriadu </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Eriadu_Buildable_Anti_Aircraft_Turret">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Anti_Aircraft_Turret </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Eriadu_Anti_Aircraft_Turret </Tactical_Buildable_Constructed>
+		<Affiliation> Eriadu </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Eriadu_Buildable_Bacta_Tank">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Bacta_Tank </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Eriadu_Buildable_Bacta_Tank </Tactical_Buildable_Constructed>
+		<Affiliation> Eriadu </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Eriadu_Buildable_Repair_Facility">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Repair_Facility </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Eriadu_Buildable_Repair_Facility </Tactical_Buildable_Constructed>
+		<Affiliation> Eriadu </Affiliation>
+	</GroundBuildable>
+
+	<GroundBuildable Name="UC_Eriadu_Buildable_Sensor_Node">
+		<Variant_Of_Existing_Type> UC_Empire_Buildable_Sensor_Node </Variant_Of_Existing_Type>
+		<Tactical_Buildable_Constructed> Sensor_Array_Eriadu </Tactical_Buildable_Constructed>
+		<Affiliation> Eriadu </Affiliation>
+	</GroundBuildable>
+
 </GroundBuildables>
 
 

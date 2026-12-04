@@ -171,9 +171,9 @@
 		<Is_Bomber>no</Is_Bomber>
 		<Autoresolve_Health>400</Autoresolve_Health>
 		<Damage>50</Damage>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Political_Control>0</Political_Control>
-		<Build_Cost_Credits>1650</Build_Cost_Credits>
+		<Build_Cost_Credits>1095</Build_Cost_Credits>
 		<Build_Time_Seconds>20</Build_Time_Seconds>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
 		<Tech_Level>1</Tech_Level>
@@ -215,7 +215,7 @@
 		<Tactical_Bribe_Cost>600</Tactical_Bribe_Cost>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>850</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>1605</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>20</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -241,10 +241,15 @@
 
 	</Squadron>
 
-	<SpaceUnit Name="TIE_Defender_Squadron_Pentastar">
+	<Squadron Name="Eriadu_TIE_Defender_Squadron">
+		<Variant_Of_Existing_Type>TIE_Defender_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</Squadron>
+
+	<Squadron Name="TIE_Defender_Squadron_Pentastar">
 		<Variant_Of_Existing_Type>TIE_Defender_Squadron</Variant_Of_Existing_Type>
 		<Affiliation>Pentastar</Affiliation>
-	</SpaceUnit>
+	</Squadron>
 
 
 

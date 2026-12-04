@@ -27,11 +27,11 @@
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Special_Structures></Required_Special_Structures>
 		<Required_Planets></Required_Planets>
-		<Build_Cost_Credits>6865</Build_Cost_Credits>
+		<Build_Cost_Credits>15015</Build_Cost_Credits>
 		<Build_Time_Seconds>60</Build_Time_Seconds>
 		<Tactical_Bribe_Cost>4000</Tactical_Bribe_Cost>
 		<Score_Cost_Credits> 45000</Score_Cost_Credits>
-		<Tactical_Build_Cost_Multiplayer>6865</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>15015</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>35</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -76,7 +76,7 @@
 			HP_TYRANT_HANGAR
 		</HardPoints>
 
-		<Population_Value>7</Population_Value>
+		<Population_Value>8</Population_Value>
 
 		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 
@@ -211,10 +211,12 @@
 	<SpaceUnit Name="Tyrant_Pentastar">
 
 		<Variant_Of_Existing_Type>Tyrant</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>18225</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>18225</Build_Cost_Credits>
 
 		<!-- Build Requirements -->
 
-		<Affiliation>Pentastar</Affiliation>
+		<Affiliation>Pentastar, Independant</Affiliation>
 		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>

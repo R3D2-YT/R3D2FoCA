@@ -50,13 +50,13 @@
 		<Hyperspace_Speed>1.8</Hyperspace_Speed>
 		<Maintenance_Cost>0.2</Maintenance_Cost>
 
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Special_Structures>Asteroid_Shipyard</Required_Special_Structures>
 		<Required_Planets />
-		<Build_Cost_Credits>2400</Build_Cost_Credits>
+		<Build_Cost_Credits>3180</Build_Cost_Credits>
 		<Build_Time_Seconds>23</Build_Time_Seconds>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
 
@@ -64,7 +64,7 @@
 		<Expensive_Bribe_Cost>220</Expensive_Bribe_Cost>
 		<Tactical_Bribe_Cost>1600</Tactical_Bribe_Cost>
 
-		<Affiliation>Underworld</Affiliation>
+		<Affiliation>Underworld, Independant</Affiliation>
 		<Ship_Class>frigate</Ship_Class>
 		<Formation_Priority>3</Formation_Priority>
 		<Is_Escort>yes</Is_Escort>
@@ -151,7 +151,7 @@
 		<Death_Clone>Damage_Normal, Interceptor4_Frigate_Death_Clone</Death_Clone>
 		
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>2400</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>3180</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>12</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -173,6 +173,12 @@
 			
 		</Unit_Abilities_Data>
 
+	</SpaceUnit>
+
+	<SpaceUnit Name="Zsinj_Interceptor4_Frigate">
+		<Variant_Of_Existing_Type>Interceptor4_Frigate</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Interceptor4_Frigate_Death_Clone">

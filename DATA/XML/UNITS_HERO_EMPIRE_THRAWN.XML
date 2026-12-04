@@ -200,7 +200,7 @@
 		<Score_Cost_Credits> 50000 </Score_Cost_Credits>
         <Build_Cost_Credits>0</Build_Cost_Credits>
 		<CategoryMask> Capital | SpaceHero | AntiFrigate </CategoryMask>
-		<Population_Value>4</Population_Value>
+		<Population_Value>6</Population_Value>
 		<Death_Clone>Damage_Normal, Admonitor_Star_Destroyer_Death_Clone</Death_Clone>
 
 		<SpaceBehavior> ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, TARGETING, UNIT_AI, ASTEROID_FIELD_DAMAGE, ION_STUN_EFFECT, NEBULA, SPAWN_SQUADRON </SpaceBehavior>
@@ -217,7 +217,6 @@
 		<HardPoints> 
 			HP_Star_Destroyer_00,
 			HP_Star_Destroyer_01,
-			HP_Star_Destroyer_02,
 			HP_Star_Destroyer_03,
 			HP_Star_Destroyer_04,
 			HP_Star_Destroyer_05,
@@ -383,7 +382,7 @@
 		<Score_Cost_Credits> 50000 </Score_Cost_Credits>
         <Build_Cost_Credits>0</Build_Cost_Credits>
 		<CategoryMask> Capital | SpaceHero | AntiFrigate </CategoryMask>
-		<Population_Value>4</Population_Value>
+		<Population_Value>6</Population_Value>
 		<Death_Clone>Damage_Normal, Admonitor_Star_Destroyer_Death_Clone</Death_Clone>
 
 		<SpaceBehavior> ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, TARGETING, UNIT_AI, ASTEROID_FIELD_DAMAGE, ION_STUN_EFFECT, NEBULA, SPAWN_SQUADRON </SpaceBehavior>
@@ -391,7 +390,6 @@
 		<HardPoints> 
 			HP_Star_Destroyer_00,
 			HP_Star_Destroyer_01,
-			HP_Star_Destroyer_02,
 			HP_Star_Destroyer_03,
 			HP_Star_Destroyer_04,
 			HP_Star_Destroyer_05,
@@ -540,23 +538,27 @@
 	<UniqueUnit Name="Admonitor_Star_Destroyer_No_Engine_Hardpoint">
 		<Variant_Of_Existing_Type>Admonitor_Star_Destroyer</Variant_Of_Existing_Type>
 
-		<HardPoints> 
-			HP_Thrawn_SD_Weapon_FL,
-			HP_Thrawn_SD_Weapon_FR,
-			HP_Thrawn_SD_Weapon_BL,
-			HP_Thrawn_SD_Weapon_BR,
-			HP_Thrawn_SD_Weapon_ML,
-			HP_Thrawn_SD_Weapon_MR, 
-			HP_Thrawn_SD_Shield_Generator,
-			HP_Thrawn_SD_Engines_No_Target,
-			HP_Thrawn_SD_Fighter_Bay,
-			HP_Thrawn_SD_Tractor_Beam
-		</HardPoints>
+		<!-- HP_Thrawn_SD_* list removed: it was made for a different model (HP_F-L_BONE, SPAWN_00...). The parent
+		     Admonitor's ISD hardpoints fit Imperator_1_Chimaera.alo and have no engine hardpoint, so it inherits those.
+				<HardPoints> 
+					HP_Thrawn_SD_Weapon_FL,
+					HP_Thrawn_SD_Weapon_FR,
+					HP_Thrawn_SD_Weapon_BL,
+					HP_Thrawn_SD_Weapon_BR,
+					HP_Thrawn_SD_Weapon_ML,
+					HP_Thrawn_SD_Weapon_MR, 
+					HP_Thrawn_SD_Shield_Generator,
+					HP_Thrawn_SD_Engines_No_Target,
+					HP_Thrawn_SD_Fighter_Bay,
+					HP_Thrawn_SD_Tractor_Beam
+				</HardPoints>
+		-->
 				
 	</UniqueUnit>
 
 	<UniqueUnit Name="Thunder_Wasp_Hero">
 		<Variant_Of_Existing_Type>E_Arquitens</Variant_Of_Existing_Type>
+		<Affiliation>Empire</Affiliation>	<!-- hero: not part of the Independant roster -->
 		<Text_ID>TEXT_UNIT_THUNDER_WASP</Text_ID>
 		<Encyclopedia_Text> TEXT_TOOLTIP_THUNDER_WASP </Encyclopedia_Text>
 		<Tech_Level>1</Tech_Level>
@@ -565,7 +567,7 @@
 		<Is_Named_Hero>Yes</Is_Named_Hero>
 		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
 		<Build_Limit_Lifetime_For_All_Allies>1</Build_Limit_Lifetime_For_All_Allies>
-		<Build_Cost_Credits>4500</Build_Cost_Credits>
+		<Build_Cost_Credits>1665</Build_Cost_Credits>
 
 		<Abilities SubObjectList="Yes">
 			<Combat_Bonus_Ability Name="Admonitor_Combat_Bonus">
@@ -648,7 +650,7 @@
 		<Text_ID>TEXT_UNIT_THUNDER_WASP_2</Text_ID>
 		<Encyclopedia_Text> TEXT_TOOLTIP_THUNDER_WASP_2 </Encyclopedia_Text>
 		<Tech_Level>99</Tech_Level>
-		<Build_Cost_Credits>4500</Build_Cost_Credits>
+		<Build_Cost_Credits>1665</Build_Cost_Credits>
 				
 	</UniqueUnit>
 

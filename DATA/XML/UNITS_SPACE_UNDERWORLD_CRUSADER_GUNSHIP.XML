@@ -58,8 +58,8 @@
 		<Number_per_Squadron>1</Number_per_Squadron>
 		<Size_Value>120</Size_Value>
 
-		<Affiliation>Underworld</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<Affiliation>Underworld, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Build_Cost_Credits>1400</Build_Cost_Credits>
@@ -213,6 +213,11 @@
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 
+	</SpaceUnit>
+
+	<SpaceUnit Name="Zsinj_Crusader_Gunship">
+		<Variant_Of_Existing_Type>Crusader_Gunship</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
 	</SpaceUnit>
 	
 	<SpaceUnit Name="Crusader_Gunship_Death_Clone">

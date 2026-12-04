@@ -20,7 +20,7 @@
 		<Maintenance_Cost>0.3</Maintenance_Cost>
 		<Collision_Box_Modifier>250.0</Collision_Box_Modifier>
 		<Affiliation>Empire</Affiliation>
-		<Tech_Level>5</Tech_Level>
+		<Tech_Level>99</Tech_Level>	<!-- story-spawned or cut: never built -->
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>5</Required_Star_Base_Level>
@@ -130,7 +130,7 @@
 
 		<Build_Cost_Credits>200000</Build_Cost_Credits>
 		
-		<Tech_Level>5</Tech_Level>
+		<Tech_Level>99</Tech_Level>	<!-- story-spawned or cut: never built -->
 		<Space_Model_Name>w_planet_deathstar02_II.alo</Space_Model_Name>
 		<Scale_Factor>3.0</Scale_Factor>
 

@@ -8,13 +8,13 @@
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>40</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
-		<Affiliation>Empire, Pentastar</Affiliation>
+		<Affiliation>Empire, Pentastar, Maldrood, Eriadu, Independant</Affiliation>
 		<Build_Cost_Credits>500</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<Build_Time_Seconds>50</Build_Time_Seconds>
 		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>
 		<Build_Tab_Land_Units>Yes</Build_Tab_Land_Units>
-		<Tech_Level>2</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
@@ -73,17 +73,17 @@
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>30</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Pentastar, Zsinj, Maldrood, Eriadu, Independant</Affiliation>
 		<Build_Cost_Credits>500</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<Build_Time_Seconds>70</Build_Time_Seconds>
 		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>
 		<Build_Tab_Land_Units>Yes</Build_Tab_Land_Units>
-		<Tech_Level>4</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
-		<Required_Special_Structures>E_Ground_Advanced_Vehicle_Factory</Required_Special_Structures>
+		<Required_Special_Structures>E_Ground_Advanced_Vehicle_Factory | Warlord_Advanced_Vehicle_Factory</Required_Special_Structures>
 		<Required_Planets />
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
 		<Formation_Priority>5</Formation_Priority>
@@ -137,7 +137,7 @@
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>100</Damage>
 		<Autoresolve_Health>450</Autoresolve_Health>
-		<Affiliation>Empire, ZeroCommand</Affiliation>
+		<Affiliation>Empire, ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu, Independant</Affiliation>
 		<Build_Cost_Credits>1000</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<Build_Time_Seconds>90</Build_Time_Seconds>
@@ -204,7 +204,7 @@
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>24</Damage>
 		<Autoresolve_Health>200</Autoresolve_Health>
-		<Affiliation>Empire, ZeroCommand</Affiliation>
+		<Affiliation>Empire, ZeroCommand, Pentastar, Zsinj, Eriadu, Independant</Affiliation>
 		<Build_Cost_Credits>150</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<Build_Time_Seconds>40</Build_Time_Seconds>
@@ -276,13 +276,13 @@
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>60</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
-		<Affiliation>Empire, ZeroCommand</Affiliation>
+		<Affiliation>Empire, ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu, Independant</Affiliation>
 		<Build_Cost_Credits>1000</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<Build_Time_Seconds>80</Build_Time_Seconds>
 		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>
 		<Build_Tab_Land_Units>Yes</Build_Tab_Land_Units>
-		<Tech_Level>2</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
@@ -337,7 +337,7 @@
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>20</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
-		<Affiliation>Empire, ZeroCommand</Affiliation>
+		<Affiliation>Empire, ZeroCommand, Pentastar, Maldrood, Independant</Affiliation>
 		<Build_Cost_Credits>180</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<Build_Time_Seconds>30</Build_Time_Seconds>
@@ -414,7 +414,7 @@
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>18</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health> <!-- changed to reflect the real health of the units-->
-		<Affiliation>Empire, ZeroCommand</Affiliation>
+		<Affiliation>Empire, ZeroCommand, Independant</Affiliation>
 		<Build_Cost_Credits>120</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<Build_Time_Seconds>15</Build_Time_Seconds>
@@ -508,7 +508,7 @@
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>10</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
-		<Affiliation>Empire, ZeroCommand</Affiliation>
+		<Affiliation>Empire, ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu, Independant</Affiliation>
 		<Build_Cost_Credits>150</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<Build_Time_Seconds>25</Build_Time_Seconds>
@@ -570,13 +570,14 @@
 <!-- Used for exploding Empire buildings -->
 
 	<GroundCompany Name="Empire_Survivors_Small">
+		<Tech_Level>99</Tech_Level>
 		<Text_ID>TEXT_UNIT_STORMTROOPER</Text_ID>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>3</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
 		<Affiliation>Empire</Affiliation>
 		<Build_Tab_Land_Units>No</Build_Tab_Land_Units>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
 		<Formation_Priority>1</Formation_Priority>
@@ -603,13 +604,14 @@
 
 
 	<GroundCompany Name="Empire_Survivors_Medium">
+		<Tech_Level>99</Tech_Level>
 		<Text_ID>TEXT_UNIT_STORMTROOPER</Text_ID>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>6</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
 		<Affiliation>Empire</Affiliation>
 		<Build_Tab_Land_Units>No</Build_Tab_Land_Units>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
 		<Formation_Priority>1</Formation_Priority>
@@ -638,13 +640,14 @@
 
 
 	<GroundCompany Name="Empire_Survivors_Large">
+		<Tech_Level>99</Tech_Level>
 		<Text_ID>TEXT_UNIT_STORMTROOPER</Text_ID>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Damage>9</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
 		<Affiliation>Empire</Affiliation>
 		<Build_Tab_Land_Units>No</Build_Tab_Land_Units>
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>
 		<Formation_Priority>1</Formation_Priority>
@@ -673,6 +676,7 @@
 	<!--multiplayer cantina-->
 	<GroundCompany Name="EN_Imperial_Pod_Walker_Company">
 		<Variant_Of_Existing_Type>Rebel_Pod_Walker_Company</Variant_Of_Existing_Type>
+		<Tech_Level>99</Tech_Level>
 		<Encyclopedia_Good_Against> Rebel_Trooper </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> T4B_Tank T2B_Tank UC_Rebel_Buildable_Anti_Vehicle_Turret </Encyclopedia_Vulnerable_To>
 		<Company_Units>Pod_Walker_Empire, Pod_Walker_Empire</Company_Units>
@@ -686,7 +690,7 @@
 		<SFXEvent_Build_Complete>Unit_Complete_Pod_Walker</SFXEvent_Build_Complete>
 		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Pod_Walker</SFXEvent_Fleet_Move>
 
-		<Build_Initially_Locked>Yes</Build_Initially_Locked>
+		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Population_Value>1</Population_Value>
 	</GroundCompany>
