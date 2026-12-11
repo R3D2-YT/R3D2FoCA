@@ -172,7 +172,7 @@
 		</Unit_Abilities_Data>
 		
 
-		<Encyclopedia_Text> TEXT_TOOLTIP_ASSAULT_FRIGATE</Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ASSAULT_FRIGATE TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_A_WING_SQUADRON_2_0</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_FRIGATE </Encyclopedia_Unit_Class>
 		<Score_Cost_Credits> 2500</Score_Cost_Credits>
 

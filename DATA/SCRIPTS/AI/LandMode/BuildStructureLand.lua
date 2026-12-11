@@ -49,7 +49,7 @@ function Definitions()
 	TaskForce = {
 	{
 		"MainForce"
-		,"UC_Power_Generator_R | UC_Power_Generator_E | UC_E_Ground_Base_Shield | UC_R_Ground_Base_Shield | UC_E_Small_Ground_Base_Shield | UC_R_Small_Ground_Base_Shield | UC_Empire_Mineral_Processor | UC_Rebel_Mineral_Processor | UC_Empire_Ground_Mining_Facility | UC_Rebel_Ground_Mining_Facility | UC_E_Ground_Turbolaser_Tower | UC_R_Ground_Turbolaser_Tower | UC_E_Ground_Light_Vehicle_Factory | UC_R_Ground_Light_Vehicle_Factory | UC_E_Ground_Heavy_Vehicle_Factory | UC_R_Ground_Heavy_Vehicle_Factory | UC_E_Ground_Research_Facility | UC_R_Ground_Research_Facility | UC_Communications_Array_E | UC_Communications_Array_R = 1"
+		,"UC_Power_Generator_R | UC_Power_Generator_E | UC_E_Ground_Base_Shield | UC_R_Ground_Base_Shield | UC_E_Small_Ground_Base_Shield | UC_R_Small_Ground_Base_Shield | UC_Empire_Mineral_Processor | UC_Rebel_Mineral_Processor | UC_Empire_Ground_Mining_Facility | UC_Rebel_Ground_Mining_Facility | UC_E_Ground_Turbolaser_Tower | UC_R_Ground_Turbolaser_Tower | UC_E_Ground_Light_Vehicle_Factory | UC_R_Ground_Light_Vehicle_Factory | UC_E_Ground_Heavy_Vehicle_Factory | UC_R_Ground_Heavy_Vehicle_Factory | UC_E_Ground_Research_Facility | UC_R_Ground_Research_Facility | UC_Communications_Array_E | UC_Communications_Array_R | UC_Power_Generator_Warlord | UC_Warlord_Ground_Base_Shield | UC_Warlord_Ground_Base_Shield_Small | UC_Warlord_Mineral_Processor | UC_Warlord_Ground_Mining_Facility | UC_Warlord_Ground_Turbolaser_Tower | UC_Warlord_Light_Vehicle_Factory | UC_Warlord_Heavy_Vehicle_Factory | UC_Warlord_Research_Facility | UC_Communications_Array_Warlord = 1"
 	}
 	}
 --	RequiredCategories = {"Structure"}

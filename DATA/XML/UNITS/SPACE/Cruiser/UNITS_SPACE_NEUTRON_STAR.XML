@@ -36,6 +36,7 @@
 
 	<SpaceUnit Name="Neutron_Star_Bulk_Cruiser">
 		<Variant_Of_Existing_Type>Neutron_Star_Bulk_Cruiser_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_NEUTRON_STAR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_1_3 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_3</Encyclopedia_Text>
 		<Tech_Level>1</Tech_Level>
 		<Build_Cost_Credits>4765</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>4765</Tactical_Build_Cost_Multiplayer>

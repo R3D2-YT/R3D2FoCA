@@ -217,7 +217,7 @@
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
 		<Tactical_Build_Cost_Multiplayer>1605</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>20</Tactical_Build_Time_Seconds>
-		<Tactical_Build_Prerequisites />
+		<Tactical_Build_Prerequisites>Research_Clearance_L4</Tactical_Build_Prerequisites><!-- R3D2FoCA 2026-12-04: skirmish research station; same starbase level as before -->
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
 		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
@@ -243,11 +243,13 @@
 
 	<Squadron Name="Eriadu_TIE_Defender_Squadron">
 		<Variant_Of_Existing_Type>TIE_Defender_Squadron</Variant_Of_Existing_Type>
+		<Tactical_Build_Prerequisites /><!-- keeps the Empire skirmish prerequisite off this variant -->
 		<Affiliation>Eriadu</Affiliation>
 	</Squadron>
 
 	<Squadron Name="TIE_Defender_Squadron_Pentastar">
 		<Variant_Of_Existing_Type>TIE_Defender_Squadron</Variant_Of_Existing_Type>
+		<Tactical_Build_Prerequisites /><!-- keeps the Empire skirmish prerequisite off this variant -->
 		<Affiliation>Pentastar</Affiliation>
 	</Squadron>
 

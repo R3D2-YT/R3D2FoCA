@@ -49,7 +49,7 @@ function Definitions()
 	TaskForce = {
 	{
 		"ReserveForce",
-		"Rebel_Infantry_Squad | Imperial_Stormtrooper_Squad = 1"
+		"Rebel_Infantry_Squad_2 | Imperial_Stormtrooper_Squad | Imperial_Army_Trooper_Squad = 1"
 	}
 	}
 	AllowFreeStoreUnits = false

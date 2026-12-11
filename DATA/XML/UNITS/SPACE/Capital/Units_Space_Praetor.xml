@@ -96,6 +96,7 @@
 
 	<SpaceUnit Name="Eriadu_Praetor_Battlecruiser">
 		<Variant_Of_Existing_Type>Eriadu_Praetor_Battlecruiser_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_PRAETOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_4_10 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_2_5</Encyclopedia_Text>
 		<Tech_Level>1</Tech_Level>
 		<Build_Cost_Credits>29910</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>29910</Tactical_Build_Cost_Multiplayer>

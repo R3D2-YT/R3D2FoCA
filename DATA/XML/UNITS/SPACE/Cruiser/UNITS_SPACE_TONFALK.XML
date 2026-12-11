@@ -177,6 +177,7 @@
 
 	<SpaceUnit Name="Ton_Falk_Carrier">
 		<Variant_Of_Existing_Type>Ton_Falk_Carrier_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_TON_FALK TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4 TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_4</Encyclopedia_Text>
 		<Affiliation>Empire, Independant</Affiliation>
 		<Tactical_Build_Cost_Multiplayer>5595</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>5595</Build_Cost_Credits>
@@ -197,6 +198,7 @@
 
 	<SpaceUnit Name="Maldrood_Ton_Falk_Carrier">
 		<Variant_Of_Existing_Type>Ton_Falk_Carrier</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_TON_FALK TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4 TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_4</Encyclopedia_Text>
 		<Affiliation>Maldrood</Affiliation>
 	</SpaceUnit>
 
@@ -206,7 +208,7 @@
 		<Tactical_Build_Cost_Multiplayer>6570</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>6570</Build_Cost_Credits>
 		<Text_ID>TEXT_UNIT_181_CARRIER</Text_ID>
-		<Encyclopedia_Text> TEXT_TOOLTIP_181_CARRIER </Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_181_CARRIER TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_181ST_INTERCEPTOR_SQUADRON_4_12</Encyclopedia_Text>
 		<Tech_Level>1</Tech_Level>
 		<Icon_Name>I_BUTTON_181ST.tga</Icon_Name>
 		<Required_Special_Structures>Naval_Headquarters</Required_Special_Structures>

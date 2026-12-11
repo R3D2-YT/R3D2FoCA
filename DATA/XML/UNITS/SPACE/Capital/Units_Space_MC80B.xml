@@ -54,6 +54,7 @@
 
 	<SpaceUnit Name="MC80B_Cruiser">
 		<Variant_Of_Existing_Type>MC80B_Cruiser_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_MC80B TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_REBEL_X_WING_SQUADRON_1_3</Encyclopedia_Text>
 		<Tech_Level>2</Tech_Level>
 		<Build_Cost_Credits>13200</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>13200</Tactical_Build_Cost_Multiplayer>

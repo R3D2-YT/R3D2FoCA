@@ -777,11 +777,10 @@
 
 		<!-- Tactical Production Options -->
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, SPAWN_SQUADRON, ION_STUN_EFFECT</SpaceBehavior>
-		<Tactical_Buildable_Objects_Multiplayer> 
+		<Tactical_Buildable_Objects_Multiplayer>
 			Eriadu,
 				Eriadu_TIE_Interceptor_Squadron,
-				Eriadu_ES_Enhanced_Reactors_L1_Upgrade,
-				Eriadu_ES_Reinforced_Armor_L1_Upgrade,
+				Skirmish_Research_Station,
 				Eriadu_ES_Level_Two_Starbase_Upgrade
 		</Tactical_Buildable_Objects_Multiplayer>
 		<Visible_To_Enemies_When_Empty>True</Visible_To_Enemies_When_Empty>
@@ -846,13 +845,15 @@
 
 		<!-- Tactical Production Options -->
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, SPAWN_SQUADRON, ION_STUN_EFFECT</SpaceBehavior>
-		<Tactical_Buildable_Objects_Multiplayer> 
+		<Tactical_Buildable_Objects_Multiplayer>
 			Eriadu,
 				Eriadu_TIE_Interceptor_Squadron,
-				Tier_I_Shipyard_Skirmish,
-				Eriadu_ES_Enhanced_Reactors_L1_Upgrade,
-				Eriadu_ES_Reinforced_Armor_L1_Upgrade,
-				Eriadu_ES_Improved_Weapons_L1_Upgrade,
+				Eriadu_Raider,
+				Eriadu_Missile_Boat_Squadron,
+				Eriadu_TIE_Defender_Squadron,
+				Eriadu_TIE_Scout_Squadron,
+				Skirmish_Research_Station,
+				Research_Clearance_L2,
 				Eriadu_ES_Level_Three_Starbase_Upgrade
 		</Tactical_Buildable_Objects_Multiplayer>
 		<Visible_To_Enemies_When_Empty>True</Visible_To_Enemies_When_Empty>
@@ -916,18 +917,25 @@
 
 		<!-- Tactical Production Options -->
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, SPAWN_SQUADRON, ION_STUN_EFFECT</SpaceBehavior>
-		<Tactical_Buildable_Objects_Multiplayer> 
+		<Tactical_Buildable_Objects_Multiplayer>
 			Eriadu,
 				Eriadu_TIE_Interceptor_Squadron,
-				Tier_I_Shipyard_Skirmish,
-				Tier_II_Shipyard_Skirmish,
-				Eriadu_ES_Enhanced_Reactors_L1_Upgrade,
-				Eriadu_ES_Enhanced_Reactors_L2_Upgrade,
-				Eriadu_ES_Reinforced_Armor_L1_Upgrade,
-				Eriadu_ES_Reinforced_Armor_L2_Upgrade,
-				Eriadu_ES_Improved_Weapons_L1_Upgrade,
-				Eriadu_ES_Improved_Weapons_L2_Upgrade,
-				Eriadu_ES_Improved_Defenses_L1_Upgrade,
+				Eriadu_Raider,
+				Eriadu_Missile_Boat_Squadron,
+				Eriadu_TIE_Defender_Squadron,
+				Eriadu_TIE_Scout_Squadron,
+				Eriadu_Acclamator,
+				Eriadu_Dreadnought,
+				Eriadu_Velox_Frigate,
+				Eriadu_Gladiator,
+				Eriadu_Interdictor,
+				Eriadu_Procursator,
+				Eriadu_Eidolon,
+				Eriadu_Venator,
+				Eriadu_Victory_Destroyer_I,
+				Skirmish_Research_Station,
+				Research_Clearance_L2,
+				Research_Clearance_L3,
 				Eriadu_ES_Hypervelocity_Gun_Use_Upgrade,
 				Eriadu_ES_Level_Four_Starbase_Upgrade
 		</Tactical_Buildable_Objects_Multiplayer>
@@ -992,20 +1000,28 @@
 
 		<!-- Tactical Production Options -->
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, SPAWN_SQUADRON, ION_STUN_EFFECT</SpaceBehavior>
-		<Tactical_Buildable_Objects_Multiplayer> 
+		<Tactical_Buildable_Objects_Multiplayer>
 			Eriadu,
 				Eriadu_TIE_Interceptor_Squadron,
-				Tier_I_Shipyard_Skirmish,
-				Tier_II_Shipyard_Skirmish,
-				Tier_III_Shipyard_Skirmish,
-				Eriadu_ES_Enhanced_Reactors_L1_Upgrade,
-				Eriadu_ES_Enhanced_Reactors_L2_Upgrade,
-				Eriadu_ES_Reinforced_Armor_L1_Upgrade,
-				Eriadu_ES_Reinforced_Armor_L2_Upgrade,
-				Eriadu_ES_Improved_Weapons_L1_Upgrade,
-				Eriadu_ES_Improved_Weapons_L2_Upgrade,
-				Eriadu_ES_Improved_Defenses_L1_Upgrade,
-				Eriadu_ES_Improved_Defenses_L2_Upgrade,
+				Eriadu_Raider,
+				Eriadu_Missile_Boat_Squadron,
+				Eriadu_TIE_Defender_Squadron,
+				Eriadu_TIE_Scout_Squadron,
+				Eriadu_Acclamator,
+				Eriadu_Dreadnought,
+				Eriadu_Velox_Frigate,
+				Eriadu_Gladiator,
+				Eriadu_Interdictor,
+				Eriadu_Procursator,
+				Eriadu_Eidolon,
+				Eriadu_Venator,
+				Eriadu_Victory_Destroyer_I,
+				Eriadu_Star_Destroyer,
+				Eriadu_Star_Destroyer_II,
+				Skirmish_Research_Station,
+				Research_Clearance_L2,
+				Research_Clearance_L3,
+				Research_Clearance_L4,
 				Eriadu_ES_Hypervelocity_Gun_Use_Upgrade,
 				Eriadu_ES_Level_Five_Starbase_Upgrade
 		</Tactical_Buildable_Objects_Multiplayer>
@@ -1090,23 +1106,30 @@
 
 		<!-- Tactical Production Options -->
 		<SpaceBehavior> SPACE_OBSTACLE, POWERED, SHIELDED, HIDE_WHEN_FOGGED, REVEAL, UNIT_AI, SPAWN_SQUADRON, ION_STUN_EFFECT</SpaceBehavior>
-		<Tactical_Buildable_Objects_Multiplayer> 
+		<Tactical_Buildable_Objects_Multiplayer>
 			Eriadu,
 				Eriadu_TIE_Interceptor_Squadron,
-				Tier_I_Shipyard_Skirmish,
-				Tier_II_Shipyard_Skirmish,
-				Tier_III_Shipyard_Skirmish,
-				Eriadu_ES_Enhanced_Reactors_L2_Upgrade,
-				Eriadu_ES_Enhanced_Reactors_L3_Upgrade,
-				Eriadu_ES_Reinforced_Armor_L1_Upgrade,
-				Eriadu_ES_Reinforced_Armor_L2_Upgrade,
-				Eriadu_ES_Reinforced_Armor_L3_Upgrade,
-				Eriadu_ES_Improved_Weapons_L1_Upgrade,
-				Eriadu_ES_Improved_Weapons_L2_Upgrade,
-				Eriadu_ES_Improved_Weapons_L3_Upgrade,
-				Eriadu_ES_Improved_Defenses_L1_Upgrade,
-				Eriadu_ES_Improved_Defenses_L2_Upgrade,
-				Eriadu_ES_Improved_Defenses_L3_Upgrade,
+				Eriadu_Raider,
+				Eriadu_Missile_Boat_Squadron,
+				Eriadu_TIE_Defender_Squadron,
+				Eriadu_TIE_Scout_Squadron,
+				Eriadu_Acclamator,
+				Eriadu_Dreadnought,
+				Eriadu_Velox_Frigate,
+				Eriadu_Gladiator,
+				Eriadu_Interdictor,
+				Eriadu_Procursator,
+				Eriadu_Eidolon,
+				Eriadu_Venator,
+				Eriadu_Victory_Destroyer_I,
+				Eriadu_Praetor_Battlecruiser,
+				Eriadu_Star_Destroyer,
+				Eriadu_Star_Destroyer_II,
+				Skirmish_Research_Station,
+				Research_Clearance_L2,
+				Research_Clearance_L3,
+				Research_Clearance_L4,
+				Research_Clearance_L5,
 				Eriadu_ES_Hypervelocity_Gun_Use_Upgrade
 		</Tactical_Buildable_Objects_Multiplayer>
 		<Visible_To_Enemies_When_Empty>True</Visible_To_Enemies_When_Empty>

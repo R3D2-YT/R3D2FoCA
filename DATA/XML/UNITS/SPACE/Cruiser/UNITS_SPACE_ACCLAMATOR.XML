@@ -177,6 +177,7 @@
 
 	<SpaceUnit Name="Eriadu_Acclamator">
 		<Variant_Of_Existing_Type>Acclamator_Assault_Ship_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ACCLAMATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>4885</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4885</Build_Cost_Credits>
 		<Affiliation>Eriadu</Affiliation>
@@ -355,7 +356,7 @@
 			
 		</Unit_Abilities_Data>
 		
-		<Encyclopedia_Text> TEXT_TOOLTIP_ACCLAMATOR</Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ACCLAMATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_1_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_FRIGATE </Encyclopedia_Unit_Class>
 		<Score_Cost_Credits> 1800</Score_Cost_Credits>
 
@@ -372,12 +373,14 @@
 
 	<SpaceUnit Name="Maldrood_Acclamator">
 		<Variant_Of_Existing_Type>Acclamator_Assault_Ship</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ACCLAMATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_1_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Affiliation>Maldrood</Affiliation>
 		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Acclamator_Assault_Ship_Pentastar">
 		<Variant_Of_Existing_Type>Acclamator_Assault_Ship_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ACCLAMATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>4885</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4885</Build_Cost_Credits>
 

@@ -77,7 +77,7 @@
 			HP_Carrack_Fighter_Bay, HP_Carrack_Weapon_00, HP_Carrack_Weapon_01, HP_Carrack_Weapon_02, HP_Carrack_Weapon_03
 		</HardPoints>
 
-		<Starting_Spawned_Units_Tech_0>V19_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 1</Starting_Spawned_Units_Tech_0> <!-- was V19_Squadron (undefined) (2026-12-11) -->
 
 		<CategoryMask> Frigate | AntiCorvette</CategoryMask>
 		<Icon_Name>I_BUTTON_CARRACK.TGA</Icon_Name>
@@ -162,9 +162,7 @@
 		</Unit_Abilities_Data>
 		
 
-		<Encyclopedia_Text>
-			TEXT_TOOLTIP_CARRACK
-		</Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_CARRACK TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_1_0</Encyclopedia_Text>
 		
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_FRIGATE </Encyclopedia_Unit_Class>
 		<Score_Cost_Credits> 2250</Score_Cost_Credits>
@@ -359,6 +357,7 @@
 
 	<SpaceUnit Name="Zsinj_Carrack">
 		<Variant_Of_Existing_Type>E_Carrack_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_CARRACK TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_RAPTOR_SQUADRON_1_0</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>2330</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>2330</Build_Cost_Credits>
 		<Affiliation>Zsinj</Affiliation>
@@ -368,9 +367,10 @@
 		<Tech_Level>1</Tech_Level>
 	</SpaceUnit>
 
-	<!-- E_Carrack launches V19s (Clone Wars leftover, not registered) - TIE Fighters instead, like Zsinj -->
+	<!-- Maldrood Carrack launches TIE Fighters, like E_Carrack -->
 	<SpaceUnit Name="Maldrood_Carrack">
 		<Variant_Of_Existing_Type>E_Carrack_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_CARRACK TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_1_0</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>2290</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>2290</Build_Cost_Credits>
 		<Affiliation>Maldrood</Affiliation>
@@ -381,6 +381,7 @@
 
 	<SpaceUnit Name="Pentastar_Carrack">
 		<Variant_Of_Existing_Type>E_Carrack_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_CARRACK TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_0</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>2340</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>2340</Build_Cost_Credits>
 		<Affiliation>Pentastar</Affiliation>

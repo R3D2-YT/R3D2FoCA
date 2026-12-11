@@ -10,7 +10,7 @@
 		<Text_ID>TEXT_UNIT_KRAYT_DESTROYER</Text_ID>
 		<Encyclopedia_Good_Against> Calamari_Cruiser Star_Destroyer </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> TIE_Bomber Y-Wing </Encyclopedia_Vulnerable_To>
-		<Encyclopedia_Text> TEXT_TOOLTIP_KRAYT_DESTROYER </Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_KRAYT_DESTROYER TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_STARVIPER_SQUADRON_2_8</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_CAPITAL </Encyclopedia_Unit_Class>
 		<Icon_Name>i_button_uv_krayt.tga</Icon_Name>
 
@@ -192,6 +192,7 @@
 
 	<SpaceUnit Name="Zsinj_Krayt_Destroyer">
 		<Variant_Of_Existing_Type>Krayt_Class_Destroyer</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_KRAYT_DESTROYER TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_STARVIPER_SQUADRON_2_8</Encyclopedia_Text>
 		<Affiliation>Zsinj</Affiliation>
 	</SpaceUnit>
 

@@ -177,6 +177,7 @@
 
 	<SpaceUnit Name="Eriadu_Venator">
 		<Variant_Of_Existing_Type>Venator_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_VENATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_3_9 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_5</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>9290</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>9290</Build_Cost_Credits>
 		<Affiliation>Eriadu</Affiliation>
@@ -195,6 +196,7 @@
 
 	<SpaceUnit Name="Venator_Destroyer">
 		<Variant_Of_Existing_Type>Venator_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_VENATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_3_9 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_5</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>9015</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>9015</Build_Cost_Credits>
 		<Icon_Name>i_button_jedi_cruiser_E.tga</Icon_Name>
@@ -218,6 +220,7 @@
 
 	<SpaceUnit Name="Venator_Destroyer_Pentastar">
 		<Variant_Of_Existing_Type>Venator_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_VENATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_3_9 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_5</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>9290</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>9290</Build_Cost_Credits>
 		<Icon_Name>i_button_jedi_cruiser_E.tga</Icon_Name>
@@ -296,6 +299,7 @@
 
 	<UniqueUnit Name="Jedi_Cruiser_U">
 		<Variant_Of_Existing_Type>Venator_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_VENATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_3_9 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_5</Encyclopedia_Text>
 		<Build_Cost_Credits>9015</Build_Cost_Credits>
 		<Affiliation>Underworld</Affiliation>
 		<Tech_Level>99</Tech_Level>

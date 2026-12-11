@@ -1813,7 +1813,12 @@
 		<Variant_Of_Existing_Type>Proj_Ground_Laser_Cannon_Red</Variant_Of_Existing_Type>
 		<Damage_Type>Damage_ATAT</Damage_Type>
 		<Projectile_Damage>25.0</Projectile_Damage>
-	</Projectile>	
+	</Projectile>
+
+	<!-- R3D2FoCA 2026-12-04: AT_AP referenced this but it was never defined (crash when the AT-AP was fielded) -->
+	<Projectile Name="Proj_Ground_Laser_Cannon_ATAP">
+		<Variant_Of_Existing_Type>Proj_Ground_Laser_Cannon_Red</Variant_Of_Existing_Type>
+	</Projectile>
 
 	<Projectile Name="Proj_Ground_AV_Turret_Laser_Green"> <!-- used by empire AV turret -->
 		<Text_ID>TEXT_NONE</Text_ID>

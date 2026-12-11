@@ -27,6 +27,7 @@
 
 	<SpaceUnit Name="Eidolon_Strike_Cruiser">
 		<Variant_Of_Existing_Type>Eidolon_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_EIDOLON TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_1_1 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_1</Encyclopedia_Text>
 		<Tech_Level>1</Tech_Level>
 		<Build_Cost_Credits>3465</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>3465</Tactical_Build_Cost_Multiplayer>
@@ -39,6 +40,7 @@
 
 	<SpaceUnit Name="Pentastar_Eidolon">
 		<Variant_Of_Existing_Type>Eidolon_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_EIDOLON TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_1 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_1</Encyclopedia_Text>
 		<Affiliation>Pentastar</Affiliation>
 		<Tech_Level>1</Tech_Level>
 		<Build_Cost_Credits>3530</Build_Cost_Credits>
@@ -52,6 +54,7 @@
 
 	<SpaceUnit Name="Eriadu_Eidolon">
 		<Variant_Of_Existing_Type>Eidolon_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_EIDOLON TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_1 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_1</Encyclopedia_Text>
 		<Affiliation>Eriadu</Affiliation>
 		<Tech_Level>1</Tech_Level>
 		<Build_Cost_Credits>3530</Build_Cost_Credits>

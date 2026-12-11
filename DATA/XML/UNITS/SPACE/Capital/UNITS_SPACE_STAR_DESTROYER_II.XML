@@ -219,6 +219,7 @@
 
 	<SpaceUnit Name="Zsinj_Star_Destroyer_II">
 		<Variant_Of_Existing_Type>Star_Destroyer_II_E_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ISDII TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_RAPTOR_SQUADRON_2_8 TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>18495</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>18495</Build_Cost_Credits>
 		<Affiliation>Zsinj</Affiliation>
@@ -238,6 +239,7 @@
 
 	<SpaceUnit Name="Eriadu_Star_Destroyer_II">
 		<Variant_Of_Existing_Type>Star_Destroyer_II_E_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ISDII TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_3_12 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>18550</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>18550</Build_Cost_Credits>
 		<Affiliation>Eriadu</Affiliation>
@@ -262,9 +264,7 @@
 
 		<Text_ID>TEXT_UNIT_STAR_DESTROYER_II</Text_ID>
 
-		<Encyclopedia_Text> 
-			TEXT_TOOLTIP_ISDII
-		</Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ISDII TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_8 TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_CAPITAL </Encyclopedia_Unit_Class>
 		<Encyclopedia_Good_Against> Corellian_Corvette Interceptor4_Frigate Nebulon_B_Frigate </Encyclopedia_Good_Against>
@@ -300,6 +300,7 @@
 
 	<SpaceUnit Name="Maldrood_Star_Destroyer_II">
 		<Variant_Of_Existing_Type>Star_Destroyer_II_E</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ISDII TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_8 TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Affiliation>Maldrood</Affiliation>
 	</SpaceUnit>
 
@@ -313,9 +314,7 @@
 
 		<Text_ID>TEXT_UNIT_STAR_DESTROYER_II</Text_ID>
 
-		<Encyclopedia_Text> 
-			TEXT_TOOLTIP_ISDII
-		</Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ISDII TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_3_12 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_CAPITAL </Encyclopedia_Unit_Class>
 		<Encyclopedia_Good_Against> Corellian_Corvette Interceptor4_Frigate Nebulon_B_Frigate </Encyclopedia_Good_Against>

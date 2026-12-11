@@ -3,10 +3,10 @@
 
 	<GroundVehicle Name="A4_Juggernaut">
 		<LOD_Bias>0.5</LOD_Bias>
-		<Text_ID>TEXT_UNIT_JUGGERNAUT</Text_ID>
+		<Text_ID>TEXT_UNIT_A4_JUGGERNAUT</Text_ID>
 		<Encyclopedia_Good_Against> MAL_Rocket_Vehicle MPTL Plex_Soldier </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> T4B_Tank MZ8_Pulse_Cannon_Tank </Encyclopedia_Vulnerable_To>
-  		<Encyclopedia_Text>TEXT_TOOLTIP_JUGGERNAUT</Encyclopedia_Text>
+  		<Encyclopedia_Text>TEXT_TOOLTIP_A4_JUGGERNAUT</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_TRANSPORT</Encyclopedia_Unit_Class>
 		<Icon_Name>i_button_a4_juggernaut.tga</Icon_Name>
 	

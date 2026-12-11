@@ -647,7 +647,7 @@
 	<UpgradeObject Name="ZeroCommand_ES_Level_Two_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>ZeroCommand</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 2000 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>1500</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>300</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 80 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_ZeroCommand_Star_Base_1 </Tactical_Build_Prerequisites>
@@ -677,7 +677,7 @@
 	<UpgradeObject Name="ZeroCommand_ES_Level_Three_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>ZeroCommand</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 3200 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>2400</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>600</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 100 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_ZeroCommand_Star_Base_2 </Tactical_Build_Prerequisites>
@@ -707,7 +707,7 @@
 	<UpgradeObject Name="ZeroCommand_ES_Level_Four_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>ZeroCommand</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 4000 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>3000</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>900</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 120 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_ZeroCommand_Star_Base_3 </Tactical_Build_Prerequisites>
@@ -737,7 +737,7 @@
 	<UpgradeObject Name="ZeroCommand_ES_Level_Five_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>ZeroCommand</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 5500 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>4125</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>1100</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 140 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_ZeroCommand_Star_Base_4 </Tactical_Build_Prerequisites>
@@ -1406,7 +1406,7 @@
 	<UpgradeObject Name="Pentastar_ES_Level_Two_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Pentastar</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 2000 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>1500</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>300</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 80 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Pentastar_Star_Base_1 </Tactical_Build_Prerequisites>
@@ -1436,7 +1436,7 @@
 	<UpgradeObject Name="Pentastar_ES_Level_Three_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Pentastar</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 3200 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>2400</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>600</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 100 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Pentastar_Star_Base_2 </Tactical_Build_Prerequisites>
@@ -1466,7 +1466,7 @@
 	<UpgradeObject Name="Pentastar_ES_Level_Four_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Pentastar</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 4000 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>3000</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>900</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 120 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Pentastar_Star_Base_3 </Tactical_Build_Prerequisites>
@@ -1496,7 +1496,7 @@
 	<UpgradeObject Name="Pentastar_ES_Level_Five_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Pentastar</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 5500 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>4125</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>1100</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 140 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Pentastar_Star_Base_4 </Tactical_Build_Prerequisites>
@@ -2165,7 +2165,7 @@
 	<UpgradeObject Name="Zsinj_ES_Level_Two_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Zsinj</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 2000 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>1500</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>300</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 80 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Zsinj_Star_Base_1 </Tactical_Build_Prerequisites>
@@ -2195,7 +2195,7 @@
 	<UpgradeObject Name="Zsinj_ES_Level_Three_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Zsinj</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 3200 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>2400</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>600</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 100 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Zsinj_Star_Base_2 </Tactical_Build_Prerequisites>
@@ -2225,7 +2225,7 @@
 	<UpgradeObject Name="Zsinj_ES_Level_Four_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Zsinj</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 4000 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>3000</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>900</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 120 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Zsinj_Star_Base_3 </Tactical_Build_Prerequisites>
@@ -2255,7 +2255,7 @@
 	<UpgradeObject Name="Zsinj_ES_Level_Five_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Zsinj</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 5500 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>4125</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>1100</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 140 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Zsinj_Star_Base_4 </Tactical_Build_Prerequisites>
@@ -2924,7 +2924,7 @@
 	<UpgradeObject Name="Maldrood_ES_Level_Two_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Maldrood</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 2000 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>1500</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>300</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 80 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Maldrood_Star_Base_1 </Tactical_Build_Prerequisites>
@@ -2954,7 +2954,7 @@
 	<UpgradeObject Name="Maldrood_ES_Level_Three_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Maldrood</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 3200 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>2400</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>600</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 100 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Maldrood_Star_Base_2 </Tactical_Build_Prerequisites>
@@ -2984,7 +2984,7 @@
 	<UpgradeObject Name="Maldrood_ES_Level_Four_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Maldrood</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 4000 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>3000</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>900</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 120 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Maldrood_Star_Base_3 </Tactical_Build_Prerequisites>
@@ -3014,7 +3014,7 @@
 	<UpgradeObject Name="Maldrood_ES_Level_Five_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Maldrood</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 5500 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>4125</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>1100</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 140 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Maldrood_Star_Base_4 </Tactical_Build_Prerequisites>
@@ -3683,7 +3683,7 @@
 	<UpgradeObject Name="Eriadu_ES_Level_Two_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Eriadu</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 2000 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>1500</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>300</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 80 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Eriadu_Star_Base_1 </Tactical_Build_Prerequisites>
@@ -3713,7 +3713,7 @@
 	<UpgradeObject Name="Eriadu_ES_Level_Three_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Eriadu</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 3200 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>2400</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>600</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 100 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Eriadu_Star_Base_2 </Tactical_Build_Prerequisites>
@@ -3743,7 +3743,7 @@
 	<UpgradeObject Name="Eriadu_ES_Level_Four_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Eriadu</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 4000 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>3000</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>900</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 120 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Eriadu_Star_Base_3 </Tactical_Build_Prerequisites>
@@ -3773,7 +3773,7 @@
 	<UpgradeObject Name="Eriadu_ES_Level_Five_Starbase_Upgrade">
 		<Behavior>DUMMY_UPGRADE</Behavior>
 		<Affiliation>Eriadu</Affiliation>
-		<Tactical_Build_Cost_Multiplayer> 5500 </Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>4125</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Cost_Campaign>1100</Tactical_Build_Cost_Campaign>
 		<Tactical_Build_Time_Seconds> 140 </Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites> Skirmish_Eriadu_Star_Base_4 </Tactical_Build_Prerequisites>

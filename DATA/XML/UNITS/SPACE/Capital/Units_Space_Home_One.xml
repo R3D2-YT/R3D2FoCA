@@ -180,6 +180,7 @@
 
 	<UniqueUnit Name="Calamari_Cruiser_Home_One">
 		<Variant_Of_Existing_Type>Calamari_Cruiser_Home_One_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_CALAMARI_CRUISER_HOME_ONE TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_REBEL_X_WING_SQUADRON_2_4 TEXT_FIGHTERS_A_WING_SQUADRON_1_2</Encyclopedia_Text>
 		<Tech_Level>1</Tech_Level>
 		<Build_Cost_Credits>13530</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>13530</Tactical_Build_Cost_Multiplayer>

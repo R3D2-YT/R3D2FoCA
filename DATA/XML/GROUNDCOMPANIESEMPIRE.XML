@@ -694,6 +694,12 @@
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Population_Value>1</Population_Value>
 	</GroundCompany>
+
+	<!-- Warlord ground skirmish (2026-12-03) -->
+	<GroundCompany Name="Warlord_Pod_Walker_Company">
+		<Variant_Of_Existing_Type>EN_Imperial_Pod_Walker_Company</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
+	</GroundCompany>
 	<!--multiplayer cantina-->
 		
 </EmpireGroundCompanies>

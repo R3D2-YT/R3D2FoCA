@@ -49,7 +49,7 @@ function Definitions()
 	TaskForce = {
 	{
 		"MainForce"
-		,"UC_Imperial_Command_Center | UC_Rebel_Command_Center = 1"
+		,"UC_Imperial_Command_Center | UC_Rebel_Command_Center | UC_Warlord_Command_Center = 1"
 	}
 	}
 	AllowFreeStoreUnits = false

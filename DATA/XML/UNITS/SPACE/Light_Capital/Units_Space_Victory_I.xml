@@ -202,6 +202,7 @@
 
 	<SpaceUnit Name="Zsinj_Victory_Destroyer_I">
 		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_VICTORY TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_RAPTOR_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>8585</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>8585</Build_Cost_Credits>
 		<Affiliation>Zsinj</Affiliation>
@@ -217,6 +218,7 @@
 
 	<SpaceUnit Name="Eriadu_Victory_Destroyer_I">
 		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_VICTORY TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>8635</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>8635</Build_Cost_Credits>
 		<Affiliation>Eriadu</Affiliation>
@@ -234,6 +236,7 @@
 	
 	<SpaceUnit Name="Victory_Destroyer_I_E">
 		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_VICTORY TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>8455</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>8455</Build_Cost_Credits>
 		<Required_Special_Structures> Tier_II_Shipyard </Required_Special_Structures>
@@ -252,6 +255,7 @@
 
 	<SpaceUnit Name="Victory_Destroyer_I_ZeroCommand">
 		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_VICTORY TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_BRUTE_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>8635</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>8635</Build_Cost_Credits>
 		<Required_Special_Structures> Tier_II_Shipyard </Required_Special_Structures>
@@ -270,6 +274,7 @@
 
 	<SpaceUnit Name="Victory_Destroyer_Crimson_Command">
 		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_VICTORY TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>8455</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>8455</Build_Cost_Credits>
 		<Required_Special_Structures> Tier_II_Shipyard </Required_Special_Structures>

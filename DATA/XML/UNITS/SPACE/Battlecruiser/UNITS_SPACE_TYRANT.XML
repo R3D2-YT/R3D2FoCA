@@ -211,6 +211,7 @@
 	<SpaceUnit Name="Tyrant_Pentastar">
 
 		<Variant_Of_Existing_Type>Tyrant</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_TYRANT TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_3_12</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>18225</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>18225</Build_Cost_Credits>
 

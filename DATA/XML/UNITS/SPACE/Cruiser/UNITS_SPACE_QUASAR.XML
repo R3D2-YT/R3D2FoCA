@@ -160,6 +160,7 @@
 
 	<SpaceUnit Name="Zsinj_Quasar_Carrier">
 		<Variant_Of_Existing_Type>Quasar_Carrier_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_QUASAR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_RAPTOR_SQUADRON_1_3 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_3</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>3035</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>3035</Build_Cost_Credits>
 		<Affiliation>Zsinj</Affiliation>
@@ -176,6 +177,7 @@
 
 	<SpaceUnit Name="Quasar_Carrier">
 		<Variant_Of_Existing_Type>Quasar_Carrier_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_QUASAR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_1_3 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_3</Encyclopedia_Text>
 		<Affiliation>Empire, Independant</Affiliation>
 		<Tactical_Build_Cost_Multiplayer>2965</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>2965</Build_Cost_Credits>
@@ -197,6 +199,7 @@
 
 	<SpaceUnit Name="Quasar_Carrier_Rebel">
 		<Variant_Of_Existing_Type>Quasar_Carrier_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_QUASAR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_REBEL_X_WING_SQUADRON_1_2 TEXT_FIGHTERS_Y_WING_SQUADRON_1_2</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>2750</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>2750</Build_Cost_Credits>
 		<Tech_Level>1</Tech_Level>

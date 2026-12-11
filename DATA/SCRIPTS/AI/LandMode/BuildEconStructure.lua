@@ -49,7 +49,7 @@ function Definitions()
 	TaskForce = {
 	{
 		"MainForce"
-		,"UC_Empire_Mineral_Processor | UC_Rebel_Mineral_Processor | UC_Empire_Ground_Mining_Facility | UC_Rebel_Ground_Mining_Facility = 1"
+		,"UC_Empire_Mineral_Processor | UC_Rebel_Mineral_Processor | UC_Empire_Ground_Mining_Facility | UC_Rebel_Ground_Mining_Facility | UC_Warlord_Mineral_Processor | UC_Warlord_Ground_Mining_Facility = 1"
 	}
 	}
 --	RequiredCategories = {"Structure"}

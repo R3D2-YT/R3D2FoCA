@@ -169,7 +169,7 @@
 			
 		</Unit_Abilities_Data>
 
-		<Encyclopedia_Text> TEXT_TOOLTIP_ENFORCER</Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ENFORCER TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_6</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_FRIGATE </Encyclopedia_Unit_Class>
 		<Score_Cost_Credits> 3000</Score_Cost_Credits>
 

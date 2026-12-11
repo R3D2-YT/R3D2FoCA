@@ -66,6 +66,7 @@
 
 	<SpaceUnit Name="Endurance_Fleet_Carrier">
 		<Variant_Of_Existing_Type>Endurance_Fleet_Carrier_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ENDURANCE_FLEET_CARRIER TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_REBEL_E_WING_SQUADRON_2_4 TEXT_FIGHTERS_B_WING_SQUADRON_1_2</Encyclopedia_Text>
 		<Tech_Level>3</Tech_Level>
 		<Build_Cost_Credits>11710</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>11710</Tactical_Build_Cost_Multiplayer>

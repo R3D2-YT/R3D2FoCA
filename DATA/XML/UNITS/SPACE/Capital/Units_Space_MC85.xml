@@ -88,6 +88,7 @@
 
 	<SpaceUnit Name="MC85_Star_Cruiser">
 		<Variant_Of_Existing_Type>MC85_Star_Cruiser_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_MC85 TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_REBEL_X_WING_SQUADRON_2_6 TEXT_FIGHTERS_A_WING_SQUADRON_1_4 TEXT_FIGHTERS_Y_WING_SQUADRON_1_4 TEXT_FIGHTERS_B_WING_SQUADRON_1_4</Encyclopedia_Text>
 		<Tech_Level>2</Tech_Level>
 		<Build_Cost_Credits>22275</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>22275</Tactical_Build_Cost_Multiplayer>

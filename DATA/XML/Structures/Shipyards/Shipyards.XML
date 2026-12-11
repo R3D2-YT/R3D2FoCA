@@ -396,36 +396,39 @@
 
 	</SpecialStructure>
 
-	<SpaceUnit Name="Tier_I_Shipyard_Skirmish">
-		<Text_ID>TEXT_TIER_I_SHIPYARD</Text_ID>
+	<!-- R3D2FoCA (2026-12-04): skirmish research station. Replaces the three skirmish shipyards
+	     (their ships are now built at the starbase). Sells the *_Research upgrade copies from
+	     UpgradeObjects_Research.xml; higher levels still need the matching starbase level-up.
+	     Model: Nb_GolanColony2.alo by SpyLakeWalker. -->
+	<SpaceUnit Name="Skirmish_Research_Station">
+		<Text_ID>TEXT_SKIRMISH_RESEARCH_STATION</Text_ID>
 		<GUI_Row> 1 </GUI_Row>
-		<Space_Model_Name>Nb_DeepSpaceManufacturingFacility.alo</Space_Model_Name>
-		<Select_Box_Scale>370</Select_Box_Scale>
+		<Space_Model_Name>Nb_GolanColony2.alo</Space_Model_Name>
+		<Select_Box_Scale>350</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
 		<Mass>0.9995</Mass>
-		<Scale_Factor>0.5</Scale_Factor>
+		<Scale_Factor>0.3</Scale_Factor>
 		<No_Colorization_Color> 255, 255, 255, 255 </No_Colorization_Color>
 		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
 
-        <Ranking_In_Category>7</Ranking_In_Category>
+		<Ranking_In_Category>7</Ranking_In_Category>
 		<Ranged_Target_Z_Adjust>0</Ranged_Target_Z_Adjust>
-		
+
 		<Max_Speed>0</Max_Speed>
 		<Max_Rate_Of_Turn>0</Max_Rate_Of_Turn>
 		<MovementClass> Space </MovementClass>
 		<Space_Layer> Corvette </Space_Layer>
 		<Layer_Z_Adjust>0</Layer_Z_Adjust>
-		<Max_Rate_Of_Roll>0.2</Max_Rate_Of_Roll>
-		<Bank_Turn_Angle>15</Bank_Turn_Angle>
+		<Max_Rate_Of_Roll>0</Max_Rate_Of_Roll>
+		<Bank_Turn_Angle>0</Bank_Turn_Angle>
 		<OverrideAcceleration> .065 </OverrideAcceleration>
 		<OverrideDeceleration> .065 </OverrideDeceleration>
 
 		<Armor_Type> Armor_Station </Armor_Type>
-        <Shield_Armor_Type>Shield_Capital</Shield_Armor_Type>
+		<Shield_Armor_Type>Shield_Capital</Shield_Armor_Type>
 		<Required_Special_Structures></Required_Special_Structures>
 		<Max_Thrust>0.8</Max_Thrust>
-		<Hyperspace>Yes</Hyperspace>
-		<Hyperspace_Speed>1.5</Hyperspace_Speed>
+		<Hyperspace>No</Hyperspace>
 		<Maintenance_Cost>0.05</Maintenance_Cost>
 
 		<Affiliation>Empire, Rebel, ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
@@ -434,142 +437,151 @@
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Shield_Points>800</Shield_Points>
 		<Tactical_Health>1600</Tactical_Health>
-		<Damage>20</Damage>
-		<Autoresolve_Health>900</Autoresolve_Health> 
+		<Autoresolve_Health>900</Autoresolve_Health>
 		<Shield_Refresh_Rate>10</Shield_Refresh_Rate>
 		<Energy_Capacity>4500</Energy_Capacity>
 		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
 		<Ship_Class>corvette</Ship_Class>
-		<Formation_Priority>3</Formation_Priority>
-		<Is_Escort>Yes</Is_Escort>
-		<Is_Bomber>no</Is_Bomber>
 		<Political_Control>0</Political_Control>
-		<Squadron_Capacity>5</Squadron_Capacity>
-		<Transport_Capacity>4</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
 		<Build_Cost_Credits>1650</Build_Cost_Credits>
-		<Piracy_Value_Credits>50</Piracy_Value_Credits>
-		<AI_Combat_Power>1250</AI_Combat_Power>
+		<AI_Combat_Power>100</AI_Combat_Power>
 		<Build_Time_Seconds>15</Build_Time_Seconds>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
 		<Size_Value>120</Size_Value>
-		<Behavior>ABILITY_COUNTDOWN, DUMMY_STARSHIP, SELECTABLE, POWERED, SHIELDED</Behavior>
+		<Behavior>DUMMY_STARSHIP, SELECTABLE, POWERED, SHIELDED</Behavior>
 		<SpaceBehavior> SIMPLE_SPACE_LOCOMOTOR, TARGETING, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
 
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Large_Explosion_Space_Empire</Death_Explosions>
-
-		<Death_Clone>Damage_Normal, Tartan_Patrol_Cruiser_Death_Clone</Death_Clone>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
 		<Space_FOW_Reveal_Range>1200.0</Space_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>2000.0</Targeting_Max_Attack_Distance>
 
-		<Space_FOW_Reveal_Range>1200.0</Space_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>800.0</Targeting_Max_Attack_Distance>
-
-		<CategoryMask> Corvette | AntiFighter | AntiBomber </CategoryMask>
-		<Icon_Name>i_button_shipyard_1.tga</Icon_Name>
-		<GUI_Model_Name>EV_TartanCruiser.alo</GUI_Model_Name>
-		<GUI_Distance>900</GUI_Distance>
+		<CategoryMask> Corvette </CategoryMask>
+		<Icon_Name>i_button_research.tga</Icon_Name>
+		<GUI_Model_Name>Nb_GolanColony2.alo</GUI_Model_Name>
+		<GUI_Distance>2400</GUI_Distance>
 		<GUI_Offset>0 0 0</GUI_Offset>
 		<GUI_Velocity>45</GUI_Velocity>
-		<Victory_Relevant>yes</Victory_Relevant>
+		<Victory_Relevant>No</Victory_Relevant>
 		<Has_Space_Evaluator>True</Has_Space_Evaluator>
 
 		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
 		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
-		<SFXEvent_Build_Complete></SFXEvent_Build_Complete>
-		<SFXEvent_Ambient_Loop></SFXEvent_Ambient_Loop>
-		<SFXEvent_Select></SFXEvent_Select>
-		<SFXEvent_Move></SFXEvent_Move>
-		<SFXEvent_Fleet_Move></SFXEvent_Fleet_Move>
-		<SFXEvent_Attack></SFXEvent_Attack>
-		<SFXEvent_Guard></SFXEvent_Guard>
-		<SFXEvent_Stop></SFXEvent_Stop>
-		<SFXEvent_Barrage></SFXEvent_Barrage>
-		<SFXEvent_Move_Into_Nebula>  </SFXEvent_Move_Into_Nebula>
-
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_LASER,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MISSILE,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_TORPEDO,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_ION_CANNON,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_SHIELD_GENERATOR,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENGINE,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_GRAVITY_WELL,  </SFXEvent_Attack_Hardpoint>
-
-		<SFXEvent_Engine_Idle_Loop> Unit_Tartan_Idle_Engine_Loop </SFXEvent_Engine_Idle_Loop>
-		<SFXEvent_Engine_Moving_Loop> Unit_Tartan_Moving_Engine_Loop </SFXEvent_Engine_Moving_Loop>
-		<SFXEvent_Engine_Cinematic_Focus_Loop> Unit_Tartan_Cinematic_Engine_Loop </SFXEvent_Engine_Cinematic_Focus_Loop>
-
-		<Tactical_Bribe_Cost>625</Tactical_Bribe_Cost>
-
 		<Death_SFXEvent_Start_Die>Unit_Corvette_Death_SFX</Death_SFXEvent_Start_Die>
-
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
-		 
-		<MovementClass> Space </MovementClass>
-		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
-		<Idle_Chase_Range>400.0</Idle_Chase_Range>
-		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>
-		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
 		<Targeting_Priority_Set>Corvette</Targeting_Priority_Set>
-		<Autonomous_Move_Extension_Vs_Attacker>300.0</Autonomous_Move_Extension_Vs_Attacker>
 
-		<Tactical_Buildable_Objects_Multiplayer> 
+		<Tactical_Buildable_Objects_Multiplayer>
 			Empire,
-				TIE_Fighter_Squadron,
-				TIE_Bomber_Squadron,
-				Missile_Boat_Squadron,
-				Preybird_Squadron,
-				TIE_Interceptor_Squadron,
-				TIE_Avenger_Squadron,
+				Admonitor_Star_Destroyer,
+				Accuser_Star_Destroyer,
 				TIE_Phantom_Squadron,
-				TIE_Scout_Squadron,
-				Tartan_Patrol_Cruiser,
-				Broadside_Class_Cruiser,
-				Quasar_Carrier,
-				E_Lancer,
+				TIE_Avenger_Squadron,
+				Interdictor_Cruiser,
+				TIE_Defender_Squadron,
+				Resurgent_Battlecruiser,
+				ES_Enhanced_Reactors_L1_Upgrade_Research,
+				ES_Reinforced_Armor_L1_Upgrade_Research,
+				ES_Improved_Weapons_L1_Upgrade_Research,
+				ES_Enhanced_Reactors_L2_Upgrade_Research,
+				ES_Reinforced_Armor_L2_Upgrade_Research,
+				ES_Improved_Weapons_L2_Upgrade_Research,
+				ES_Improved_Defenses_L1_Upgrade_Research,
+				ES_Improved_Defenses_L2_Upgrade_Research,
+				ES_Enhanced_Reactors_L3_Upgrade_Research,
+				ES_Reinforced_Armor_L3_Upgrade_Research,
+				ES_Improved_Weapons_L3_Upgrade_Research,
+				ES_Improved_Defenses_L3_Upgrade_Research,
 			Rebel,
-				Rebel_X-Wing_Squadron, 
+				Han_Solo_Team_Space_MP,
+				Sundered_Heart,
+				Rogue_Squadron_Space,
+				Home_One,
 				Rebel_E-Wing_Squadron,
 				Rebel_T-70_X-Wing_Squadron,
-				Y-Wing_Squadron, 
-				Corellian_Corvette,
-				Nebulon_B_Frigate,
-				A_Wing_Squadron,
-				Corellian_Gunboat,
-				B-Wing_Squadron,
-				Marauder_Missile_Cruiser,
-				Quasar_Carrier_Rebel,
+				Starhawk_Battlecruiser,
+				RS_Enhanced_Shielding_L1_Upgrade_Research,
+				RS_Improved_Weapons_L1_Upgrade_Research,
+				RS_Enhanced_Shielding_L2_Upgrade_Research,
+				RS_Improved_Weapons_L2_Upgrade_Research,
+				RS_Improved_Defenses_L1_Upgrade_Research,
+				RS_Improved_Defenses_L2_Upgrade_Research,
+				RS_Enhanced_Shielding_L3_Upgrade_Research,
+				RS_Improved_Weapons_L3_Upgrade_Research,
+				RS_Improved_Defenses_L3_Upgrade_Research,
 			ZeroCommand,
-				Lancer_Zero_Command,
-				Raider_II_Zero_Command,
-				TIE_Avenger_Squadron_Zero_Command,
+				Harrsk,
+				ZeroCommand_ES_Enhanced_Reactors_L1_Upgrade_Research,
+				ZeroCommand_ES_Reinforced_Armor_L1_Upgrade_Research,
+				ZeroCommand_ES_Improved_Weapons_L1_Upgrade_Research,
+				ZeroCommand_ES_Enhanced_Reactors_L2_Upgrade_Research,
+				ZeroCommand_ES_Reinforced_Armor_L2_Upgrade_Research,
+				ZeroCommand_ES_Improved_Weapons_L2_Upgrade_Research,
+				ZeroCommand_ES_Improved_Defenses_L1_Upgrade_Research,
+				ZeroCommand_ES_Improved_Defenses_L2_Upgrade_Research,
+				ZeroCommand_ES_Enhanced_Reactors_L3_Upgrade_Research,
+				ZeroCommand_ES_Reinforced_Armor_L3_Upgrade_Research,
+				ZeroCommand_ES_Improved_Weapons_L3_Upgrade_Research,
+				ZeroCommand_ES_Improved_Defenses_L3_Upgrade_Research,
 			Pentastar,
-				Broadside_Class_Cruiser_Pentastar,
-				Pentastar_Lancer,
-				Raider_I,
-				Raider_II,
-				TIE_Defender_Squadron_Pentastar,
+				Pentastar_ES_Enhanced_Reactors_L1_Upgrade_Research,
+				Pentastar_ES_Reinforced_Armor_L1_Upgrade_Research,
+				Pentastar_ES_Improved_Weapons_L1_Upgrade_Research,
+				Pentastar_ES_Enhanced_Reactors_L2_Upgrade_Research,
+				Pentastar_ES_Reinforced_Armor_L2_Upgrade_Research,
+				Pentastar_ES_Improved_Weapons_L2_Upgrade_Research,
+				Pentastar_ES_Improved_Defenses_L1_Upgrade_Research,
+				Pentastar_ES_Improved_Defenses_L2_Upgrade_Research,
+				Pentastar_ES_Enhanced_Reactors_L3_Upgrade_Research,
+				Pentastar_ES_Reinforced_Armor_L3_Upgrade_Research,
+				Pentastar_ES_Improved_Weapons_L3_Upgrade_Research,
+				Pentastar_ES_Improved_Defenses_L3_Upgrade_Research,
 			Zsinj,
-				Zsinj_Crusader_Gunship,
-				Zsinj_Lancer,
-				Zsinj_Raider,
-				Zsinj_Skipray_Squadron,
+				Zsinj_ES_Enhanced_Reactors_L1_Upgrade_Research,
+				Zsinj_ES_Reinforced_Armor_L1_Upgrade_Research,
+				Zsinj_ES_Improved_Weapons_L1_Upgrade_Research,
+				Zsinj_ES_Enhanced_Reactors_L2_Upgrade_Research,
+				Zsinj_ES_Reinforced_Armor_L2_Upgrade_Research,
+				Zsinj_ES_Improved_Weapons_L2_Upgrade_Research,
+				Zsinj_ES_Improved_Defenses_L1_Upgrade_Research,
+				Zsinj_ES_Improved_Defenses_L2_Upgrade_Research,
+				Zsinj_ES_Enhanced_Reactors_L3_Upgrade_Research,
+				Zsinj_ES_Reinforced_Armor_L3_Upgrade_Research,
+				Zsinj_ES_Improved_Weapons_L3_Upgrade_Research,
+				Zsinj_ES_Improved_Defenses_L3_Upgrade_Research,
 			Maldrood,
-				Maldrood_Lancer,
-				Maldrood_TIE_Avenger_Squadron,
-				Maldrood_Missile_Boat_Squadron,
-				Maldrood_TIE_Scout_Squadron,
-				Maldrood_Tartan_Patrol_Cruiser,
+				Teradoc_13X,
+				Maldrood_ES_Enhanced_Reactors_L1_Upgrade_Research,
+				Maldrood_ES_Reinforced_Armor_L1_Upgrade_Research,
+				Maldrood_ES_Improved_Weapons_L1_Upgrade_Research,
+				Maldrood_ES_Enhanced_Reactors_L2_Upgrade_Research,
+				Maldrood_ES_Reinforced_Armor_L2_Upgrade_Research,
+				Maldrood_ES_Improved_Weapons_L2_Upgrade_Research,
+				Maldrood_ES_Improved_Defenses_L1_Upgrade_Research,
+				Maldrood_ES_Improved_Defenses_L2_Upgrade_Research,
+				Maldrood_ES_Enhanced_Reactors_L3_Upgrade_Research,
+				Maldrood_ES_Reinforced_Armor_L3_Upgrade_Research,
+				Maldrood_ES_Improved_Weapons_L3_Upgrade_Research,
+				Maldrood_ES_Improved_Defenses_L3_Upgrade_Research,
 			Eriadu,
-				Eriadu_Raider,
-				Eriadu_Missile_Boat_Squadron,
-				Eriadu_TIE_Defender_Squadron,
-				Eriadu_TIE_Scout_Squadron
+				Delvardus_Praetor,
+				Eriadu_ES_Enhanced_Reactors_L1_Upgrade_Research,
+				Eriadu_ES_Reinforced_Armor_L1_Upgrade_Research,
+				Eriadu_ES_Improved_Weapons_L1_Upgrade_Research,
+				Eriadu_ES_Enhanced_Reactors_L2_Upgrade_Research,
+				Eriadu_ES_Reinforced_Armor_L2_Upgrade_Research,
+				Eriadu_ES_Improved_Weapons_L2_Upgrade_Research,
+				Eriadu_ES_Improved_Defenses_L1_Upgrade_Research,
+				Eriadu_ES_Improved_Defenses_L2_Upgrade_Research,
+				Eriadu_ES_Enhanced_Reactors_L3_Upgrade_Research,
+				Eriadu_ES_Reinforced_Armor_L3_Upgrade_Research,
+				Eriadu_ES_Improved_Weapons_L3_Upgrade_Research,
+				Eriadu_ES_Improved_Defenses_L3_Upgrade_Research
 		</Tactical_Buildable_Objects_Multiplayer>
-	
-		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_TIER_I_SHIPYARD</Encyclopedia_Text>
-		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_CORVETTE</Encyclopedia_Unit_Class>
+
+		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_SKIRMISH_RESEARCH_STATION</Encyclopedia_Text>
+		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
 		<Score_Cost_Credits> 1250</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
@@ -578,389 +590,6 @@
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
 		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
-		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
-		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
-		<Population_Value>0</Population_Value>
-	</SpaceUnit>
-
-	<SpaceUnit Name="Tier_II_Shipyard_Skirmish">
-		<Text_ID>TEXT_TIER_II_SHIPYARD</Text_ID>
-		<GUI_Row> 1 </GUI_Row>
-		<Space_Model_Name>Nb_TelgornShipyard.alo</Space_Model_Name>
-		<Select_Box_Scale>370</Select_Box_Scale>
-		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
-		<Mass>0.9995</Mass>
-		<Scale_Factor>0.30</Scale_Factor>
-		<No_Colorization_Color> 255, 255, 255, 255 </No_Colorization_Color>
-		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
-
-        <Ranking_In_Category>7</Ranking_In_Category>
-		<Ranged_Target_Z_Adjust>0</Ranged_Target_Z_Adjust>
-		
-		<Max_Speed>0</Max_Speed>
-		<Max_Rate_Of_Turn>0</Max_Rate_Of_Turn>
-		<MovementClass> Space </MovementClass>
-		<Space_Layer> Corvette </Space_Layer>
-		<Layer_Z_Adjust>0</Layer_Z_Adjust>
-		<Max_Rate_Of_Roll>0.2</Max_Rate_Of_Roll>
-		<Bank_Turn_Angle>15</Bank_Turn_Angle>
-		<OverrideAcceleration> .065 </OverrideAcceleration>
-		<OverrideDeceleration> .065 </OverrideDeceleration>
-
-		<Armor_Type> Armor_Station </Armor_Type>
-        <Shield_Armor_Type>Shield_Capital</Shield_Armor_Type>
-		<Required_Special_Structures></Required_Special_Structures>
-		<Max_Thrust>0.8</Max_Thrust>
-		<Hyperspace>Yes</Hyperspace>
-		<Hyperspace_Speed>1.5</Hyperspace_Speed>
-		<Maintenance_Cost>0.05</Maintenance_Cost>
-
-		<Affiliation>Empire, Rebel, ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
-		<Tech_Level>99</Tech_Level>
-		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
-		<Required_Star_Base_Level>1</Required_Star_Base_Level>
-		<Shield_Points>1200</Shield_Points>
-		<Tactical_Health>2600</Tactical_Health>
-		<Damage>20</Damage>
-		<Autoresolve_Health>900</Autoresolve_Health> 
-		<Shield_Refresh_Rate>10</Shield_Refresh_Rate>
-		<Energy_Capacity>4500</Energy_Capacity>
-		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
-		<Ship_Class>corvette</Ship_Class>
-		<Formation_Priority>3</Formation_Priority>
-		<Is_Escort>Yes</Is_Escort>
-		<Is_Bomber>no</Is_Bomber>
-		<Political_Control>0</Political_Control>
-		<Squadron_Capacity>5</Squadron_Capacity>
-		<Transport_Capacity>4</Transport_Capacity>
-		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>1650</Build_Cost_Credits>
-		<Piracy_Value_Credits>50</Piracy_Value_Credits>
-		<AI_Combat_Power>1250</AI_Combat_Power>
-		<Build_Time_Seconds>15</Build_Time_Seconds>
-		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
-		<Size_Value>120</Size_Value>
-		<Behavior>ABILITY_COUNTDOWN, DUMMY_STARSHIP, SELECTABLE, POWERED, SHIELDED</Behavior>
-		<SpaceBehavior> SIMPLE_SPACE_LOCOMOTOR, TARGETING, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
-
-		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
-		<Death_Explosions>Large_Explosion_Space_Empire</Death_Explosions>
-
-		<Death_Clone>Damage_Normal, Tartan_Patrol_Cruiser_Death_Clone</Death_Clone>
-		<Space_FOW_Reveal_Range>1200.0</Space_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>2000.0</Targeting_Max_Attack_Distance>
-
-		<Space_FOW_Reveal_Range>1200.0</Space_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>800.0</Targeting_Max_Attack_Distance>
-
-		<CategoryMask> Corvette | AntiFighter | AntiBomber </CategoryMask>
-		<Icon_Name>i_button_shipyard_2.tga</Icon_Name>
-		<GUI_Model_Name>EV_TartanCruiser.alo</GUI_Model_Name>
-		<GUI_Distance>900</GUI_Distance>
-		<GUI_Offset>0 0 0</GUI_Offset>
-		<GUI_Velocity>45</GUI_Velocity>
-		<Victory_Relevant>yes</Victory_Relevant>
-		<Has_Space_Evaluator>True</Has_Space_Evaluator>
-
-		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
-		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
-		<SFXEvent_Build_Complete></SFXEvent_Build_Complete>
-		<SFXEvent_Ambient_Loop></SFXEvent_Ambient_Loop>
-		<SFXEvent_Select></SFXEvent_Select>
-		<SFXEvent_Move></SFXEvent_Move>
-		<SFXEvent_Fleet_Move></SFXEvent_Fleet_Move>
-		<SFXEvent_Attack></SFXEvent_Attack>
-		<SFXEvent_Guard></SFXEvent_Guard>
-		<SFXEvent_Stop></SFXEvent_Stop>
-		<SFXEvent_Barrage></SFXEvent_Barrage>
-		<SFXEvent_Move_Into_Nebula>  </SFXEvent_Move_Into_Nebula>
-
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_LASER,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MISSILE,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_TORPEDO,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_ION_CANNON,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_SHIELD_GENERATOR,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENGINE,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_GRAVITY_WELL,  </SFXEvent_Attack_Hardpoint>
-
-		<SFXEvent_Engine_Idle_Loop> Unit_Tartan_Idle_Engine_Loop </SFXEvent_Engine_Idle_Loop>
-		<SFXEvent_Engine_Moving_Loop> Unit_Tartan_Moving_Engine_Loop </SFXEvent_Engine_Moving_Loop>
-		<SFXEvent_Engine_Cinematic_Focus_Loop> Unit_Tartan_Cinematic_Engine_Loop </SFXEvent_Engine_Cinematic_Focus_Loop>
-
-		<Tactical_Bribe_Cost>625</Tactical_Bribe_Cost>
-
-		<Death_SFXEvent_Start_Die>Unit_Corvette_Death_SFX</Death_SFXEvent_Start_Die>
-
-		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
-		 
-		<MovementClass> Space </MovementClass>
-		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
-		<Idle_Chase_Range>400.0</Idle_Chase_Range>
-		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>
-		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
-		<Targeting_Priority_Set>Corvette</Targeting_Priority_Set>
-		<Autonomous_Move_Extension_Vs_Attacker>300.0</Autonomous_Move_Extension_Vs_Attacker>
-
-		<Tactical_Buildable_Objects_Multiplayer> 
-			Empire, Imperial_Support_Cruiser,
-				E_Arquitens,
-				E_Dreadnought,
-				Velox_Frigate,
-				Procursator_Star_Destroyer,
-				Strike,
-				Eidolon_Strike_Cruiser,
-				Acclamator_Assault_Ship,
-				Ton_Falk_Carrier,
-				Vindicator_Cruiser,
-				Interdictor_Cruiser,
-				Gladiator,
-			Rebel,
-				Alliance_Assault_Frigate_MKI,
-				Alliance_Assault_Frigate,
-				MC30_Frigate,
-				MC40,
-				Nebulon_C_Frigate,
-			ZeroCommand,
-				ZeroCommand_Imperial_Support_Cruiser,
-				Arquitens_Zero_Command,
-				E_Carrack,
-				ZeroCommand_Velox_Frigate,
-				Gladiator_Zero_Command,
-				Interdictor_Zero_Command,
-				NebulonB_Zero_Command,
-				Strike_Zero_Command,
-				Victory_Destroyer_I_ZeroCommand,
-				Vindicator_Zero_Command,
-			Pentastar,
-				Acclamator_Assault_Ship_Pentastar,
-				Enforcer_Cruiser,
-				Gladiator_Pentastar,
-				Interdictor_Pentastar,
-				Pentastar_Arquitens,
-				Pentastar_Carrack,
-				Pentastar_Imperial_Support_Cruiser,
-				Pentastar_Munificent,
-				Pentastar_Procursator,
-				Strike_Pentastar,
-				Pentastar_Eidolon,
-				Venator_Destroyer_Pentastar,
-			Zsinj,
-				Neutron_Star_Bulk_Cruiser,
-				Zsinj_Interdictor,
-				Zsinj_Carrack,
-				Zsinj_Dreadnought,
-				Zsinj_Interceptor4_Frigate,
-				Zsinj_Nebulon_B,
-				Zsinj_Quasar_Carrier,
-				Zsinj_Strike,
-				Zsinj_Interdictor_Strike,
-				Zsinj_Vengeance_Frigate,
-				Zsinj_Victory_Destroyer_I,
-			Maldrood,
-				Neutron_Star_Bulk_Cruiser,
-				Maldrood_Dreadnought,
-				Maldrood_Interdictor,
-				Maldrood_Arquitens,
-				Maldrood_Carrack,
-				Maldrood_Acclamator,
-				Maldrood_Gladiator,
-				Maldrood_Strike,
-				Maldrood_Interdictor_Strike,
-				Maldrood_Ton_Falk_Carrier,
-				Victory_Destroyer_Crimson_Command,
-			Eriadu,
-				Eriadu_Acclamator,
-				Eriadu_Dreadnought,
-				Eriadu_Velox_Frigate,
-				Eriadu_Gladiator,
-				Eriadu_Interdictor,
-				Eriadu_Procursator,
-				Eriadu_Eidolon,
-				Eriadu_Venator,
-				Eriadu_Victory_Destroyer_I
-		</Tactical_Buildable_Objects_Multiplayer>
-	
-		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_TIER_II_SHIPYARD</Encyclopedia_Text>
-		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_CORVETTE</Encyclopedia_Unit_Class>
-		<Score_Cost_Credits> 1250</Score_Cost_Credits>
-
-		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>2000</Tactical_Build_Cost_Multiplayer>
-		<Tactical_Build_Time_Seconds>30</Tactical_Build_Time_Seconds>
-		<Tactical_Build_Prerequisites />
-		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
-		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
-		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
-		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
-		<Population_Value>0</Population_Value>
-	</SpaceUnit>
-
-	<SpaceUnit Name="Tier_III_Shipyard_Skirmish">
-		<Text_ID>TEXT_TIER_III_SHIPYARD</Text_ID>
-		<GUI_Row> 1 </GUI_Row>
-		<Space_Model_Name>Nb_SluisVanShipyards_Gray.alo</Space_Model_Name>
-		<Select_Box_Scale>370</Select_Box_Scale>
-		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
-		<Mass>0.9995</Mass>
-		<Scale_Factor>0.30</Scale_Factor>
-		<No_Colorization_Color> 255, 255, 255, 255 </No_Colorization_Color>
-		<Dense_FOW_Reveal_Range_Multiplier>0.2</Dense_FOW_Reveal_Range_Multiplier>
-
-        <Ranking_In_Category>7</Ranking_In_Category>
-		<Ranged_Target_Z_Adjust>0</Ranged_Target_Z_Adjust>
-		
-		<Max_Speed>0</Max_Speed>
-		<Max_Rate_Of_Turn>0</Max_Rate_Of_Turn>
-		<MovementClass> Space </MovementClass>
-		<Space_Layer> Corvette </Space_Layer>
-		<Layer_Z_Adjust>0</Layer_Z_Adjust>
-		<Max_Rate_Of_Roll>0.2</Max_Rate_Of_Roll>
-		<Bank_Turn_Angle>15</Bank_Turn_Angle>
-		<OverrideAcceleration> .065 </OverrideAcceleration>
-		<OverrideDeceleration> .065 </OverrideDeceleration>
-
-		<Armor_Type> Armor_Station </Armor_Type>
-        <Shield_Armor_Type>Shield_Capital</Shield_Armor_Type>
-		<Required_Special_Structures></Required_Special_Structures>
-		<Max_Thrust>0.8</Max_Thrust>
-		<Hyperspace>Yes</Hyperspace>
-		<Hyperspace_Speed>1.5</Hyperspace_Speed>
-		<Maintenance_Cost>0.05</Maintenance_Cost>
-
-		<Affiliation>Empire, Rebel, ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
-		<Tech_Level>99</Tech_Level>
-		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
-		<Required_Star_Base_Level>1</Required_Star_Base_Level>
-		<Shield_Points>2000</Shield_Points>
-		<Tactical_Health>3000</Tactical_Health>
-		<Damage>20</Damage>
-		<Autoresolve_Health>900</Autoresolve_Health> 
-		<Shield_Refresh_Rate>10</Shield_Refresh_Rate>
-		<Energy_Capacity>4500</Energy_Capacity>
-		<Energy_Refresh_Rate>300</Energy_Refresh_Rate>
-		<Ship_Class>corvette</Ship_Class>
-		<Formation_Priority>3</Formation_Priority>
-		<Is_Escort>Yes</Is_Escort>
-		<Is_Bomber>no</Is_Bomber>
-		<Political_Control>0</Political_Control>
-		<Squadron_Capacity>5</Squadron_Capacity>
-		<Transport_Capacity>4</Transport_Capacity>
-		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>1650</Build_Cost_Credits>
-		<Piracy_Value_Credits>50</Piracy_Value_Credits>
-		<AI_Combat_Power>1250</AI_Combat_Power>
-		<Build_Time_Seconds>15</Build_Time_Seconds>
-		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
-		<Size_Value>120</Size_Value>
-		<Behavior>ABILITY_COUNTDOWN, DUMMY_STARSHIP, SELECTABLE, POWERED, SHIELDED</Behavior>
-		<SpaceBehavior> SIMPLE_SPACE_LOCOMOTOR, TARGETING, SELECTABLE, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
-
-		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
-		<Death_Explosions>Large_Explosion_Space_Empire</Death_Explosions>
-
-		<Death_Clone>Damage_Normal, Tartan_Patrol_Cruiser_Death_Clone</Death_Clone>
-		<Space_FOW_Reveal_Range>1200.0</Space_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>2000.0</Targeting_Max_Attack_Distance>
-
-		<Space_FOW_Reveal_Range>1200.0</Space_FOW_Reveal_Range>
-		<Targeting_Max_Attack_Distance>800.0</Targeting_Max_Attack_Distance>
-
-		<CategoryMask> Corvette | AntiFighter | AntiBomber </CategoryMask>
-		<Icon_Name>i_button_shipyard_3.tga</Icon_Name>
-		<GUI_Model_Name>EV_TartanCruiser.alo</GUI_Model_Name>
-		<GUI_Distance>900</GUI_Distance>
-		<GUI_Offset>0 0 0</GUI_Offset>
-		<GUI_Velocity>45</GUI_Velocity>
-		<Victory_Relevant>yes</Victory_Relevant>
-		<Has_Space_Evaluator>True</Has_Space_Evaluator>
-
-		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
-		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
-		<SFXEvent_Build_Complete></SFXEvent_Build_Complete>
-		<SFXEvent_Ambient_Loop></SFXEvent_Ambient_Loop>
-		<SFXEvent_Select></SFXEvent_Select>
-		<SFXEvent_Move></SFXEvent_Move>
-		<SFXEvent_Fleet_Move></SFXEvent_Fleet_Move>
-		<SFXEvent_Attack></SFXEvent_Attack>
-		<SFXEvent_Guard></SFXEvent_Guard>
-		<SFXEvent_Stop></SFXEvent_Stop>
-		<SFXEvent_Barrage></SFXEvent_Barrage>
-		<SFXEvent_Move_Into_Nebula>  </SFXEvent_Move_Into_Nebula>
-
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_LASER,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_MISSILE,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_TORPEDO,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_WEAPON_ION_CANNON,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_SHIELD_GENERATOR,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_ENGINE,  </SFXEvent_Attack_Hardpoint>
-		<SFXEvent_Attack_Hardpoint> HARD_POINT_GRAVITY_WELL,  </SFXEvent_Attack_Hardpoint>
-
-		<SFXEvent_Engine_Idle_Loop> Unit_Tartan_Idle_Engine_Loop </SFXEvent_Engine_Idle_Loop>
-		<SFXEvent_Engine_Moving_Loop> Unit_Tartan_Moving_Engine_Loop </SFXEvent_Engine_Moving_Loop>
-		<SFXEvent_Engine_Cinematic_Focus_Loop> Unit_Tartan_Cinematic_Engine_Loop </SFXEvent_Engine_Cinematic_Focus_Loop>
-
-		<Tactical_Bribe_Cost>625</Tactical_Bribe_Cost>
-
-		<Death_SFXEvent_Start_Die>Unit_Corvette_Death_SFX</Death_SFXEvent_Start_Die>
-
-		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
-		 
-		<MovementClass> Space </MovementClass>
-		<Guard_Chase_Range>1000.0</Guard_Chase_Range>
-		<Idle_Chase_Range>400.0</Idle_Chase_Range>
-		<Attack_Move_Response_Range>400.0</Attack_Move_Response_Range>
-		<Targeting_Stickiness_Time_Threshold>5.0</Targeting_Stickiness_Time_Threshold>
-		<Targeting_Priority_Set>Corvette</Targeting_Priority_Set>
-		<Autonomous_Move_Extension_Vs_Attacker>300.0</Autonomous_Move_Extension_Vs_Attacker>
-
-		<Tactical_Buildable_Objects_Multiplayer> 
-			Empire,
-				Venator_Destroyer,
-				Victory_Destroyer_I_E,
-				Invincible_E,
-				Star_Destroyer_E,
-				Star_Destroyer_II_E,
-				Tector_Star_Destroyer_E,
-				Resurgent_Battlecruiser,
-			Rebel,
-				Dauntless,
-				Calamari_Cruiser, MC80B_Cruiser, Starhawk_Battlecruiser,
-				Nebula_Star_Destroyer, Endurance_Fleet_Carrier,
-				MC85_Star_Cruiser,
-				Calamari_Cruiser_Home_One,
-			ZeroCommand,
-				Star_Destroyer_ZeroCommand,
-				Tector_ZeroCommand,
-			Pentastar,
-				Star_Destroyer_II_Pentastar,
-				Tyrant_Pentastar,
-			Zsinj,
-				Zsinj_Invincible,
-				Zsinj_Krayt_Destroyer,
-				Zsinj_Star_Destroyer,
-				Zsinj_Star_Destroyer_II,
-			Maldrood,
-				Maldrood_Star_Destroyer,
-				Maldrood_Star_Destroyer_II,
-				Maldrood_Tector,
-				Mandator_IV_Star_Dreadnought,
-			Eriadu,
-				Eriadu_Praetor_Battlecruiser,
-				Eriadu_Star_Destroyer,
-				Eriadu_Star_Destroyer_II
-		</Tactical_Buildable_Objects_Multiplayer>
-	
-		<Encyclopedia_Text>TEXT_ENCYCLOPEDIA_TIER_III_SHIPYARD</Encyclopedia_Text>
-		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_CORVETTE</Encyclopedia_Unit_Class>
-		<Score_Cost_Credits> 1250</Score_Cost_Credits>
-
-		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3000</Tactical_Build_Cost_Multiplayer>
-		<Tactical_Build_Time_Seconds>30</Tactical_Build_Time_Seconds>
-		<Tactical_Build_Prerequisites />
-		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
-		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
-		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 		<Population_Value>0</Population_Value>
 	</SpaceUnit>

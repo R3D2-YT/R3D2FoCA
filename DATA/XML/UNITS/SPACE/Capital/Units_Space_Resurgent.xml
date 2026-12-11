@@ -101,9 +101,11 @@
 
 	<SpaceUnit Name="Resurgent_Battlecruiser">
 		<Variant_Of_Existing_Type>Resurgent_Battlecruiser_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_RESURGENT TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_3_8 TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Tech_Level>5</Tech_Level>
 		<Build_Cost_Credits>24750</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>24750</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Prerequisites>Research_Clearance_L5</Tactical_Build_Prerequisites><!-- R3D2FoCA 2026-12-04: skirmish research station; needs a level 5 starbase -->
 		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 3</Starting_Spawned_Units_Tech_0>
 		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>

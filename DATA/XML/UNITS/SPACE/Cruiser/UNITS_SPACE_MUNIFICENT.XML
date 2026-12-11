@@ -187,6 +187,7 @@
 
 	<SpaceUnit Name="Pentastar_Munificent">
 		<Variant_Of_Existing_Type>Munificent</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_MUNIFICENT TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>5025</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>5025</Build_Cost_Credits>
 		<Affiliation>Pentastar, Independant</Affiliation>

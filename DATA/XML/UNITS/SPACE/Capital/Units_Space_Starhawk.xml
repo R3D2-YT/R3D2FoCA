@@ -97,9 +97,11 @@
 
 	<SpaceUnit Name="Starhawk_Battlecruiser">
 		<Variant_Of_Existing_Type>Starhawk_Battlecruiser_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_STARHAWK TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_REBEL_X_WING_SQUADRON_3_6 TEXT_FIGHTERS_Y_WING_SQUADRON_2_4</Encyclopedia_Text>
 		<Tech_Level>2</Tech_Level>
 		<Build_Cost_Credits>22700</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>22700</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Prerequisites>Research_Clearance_L5</Tactical_Build_Prerequisites><!-- R3D2FoCA 2026-12-04: skirmish research station; same starbase level as before -->
 		<Spawned_Squadron_Delay_Seconds>5</Spawned_Squadron_Delay_Seconds>
 		<Starting_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 3</Starting_Spawned_Units_Tech_0>
 		<Starting_Spawned_Units_Tech_0>Y-Wing_Squadron, 2</Starting_Spawned_Units_Tech_0>

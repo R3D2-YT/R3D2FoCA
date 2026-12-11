@@ -179,6 +179,7 @@
 
 	<SpaceUnit Name="Zsinj_Strike">
 		<Variant_Of_Existing_Type>Genaric_STRIKE</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_STRIKE TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_RAPTOR_SQUADRON_2_0</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>3365</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>3365</Build_Cost_Credits>
 		<Affiliation>Zsinj</Affiliation>
@@ -191,6 +192,7 @@
 
 	<SpaceUnit Name="Strike">
 		<Variant_Of_Existing_Type>Genaric_Strike</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_STRIKE TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_0</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>3290</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>3290</Build_Cost_Credits>
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
@@ -201,12 +203,14 @@
 
 	<SpaceUnit Name="Maldrood_Strike">
 		<Variant_Of_Existing_Type>Strike</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_STRIKE TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_0</Encyclopedia_Text>
 		<Affiliation>Maldrood</Affiliation>
 		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Strike_Zero_Command">
 		<Variant_Of_Existing_Type>Genaric_Strike</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_STRIKE TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_BRUTE_SQUADRON_2_0</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>3395</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>3395</Build_Cost_Credits>
 		<Starting_Spawned_Units_Tech_0>TIE_Brute_Squadron, 2</Starting_Spawned_Units_Tech_0>
@@ -217,6 +221,7 @@
 
 	<SpaceUnit Name="Strike_Pentastar">
 		<Variant_Of_Existing_Type>Genaric_Strike</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_STRIKE TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_2_0</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>3395</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>3395</Build_Cost_Credits>
 		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 2</Starting_Spawned_Units_Tech_0>

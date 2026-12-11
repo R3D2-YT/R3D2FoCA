@@ -208,6 +208,7 @@
 
 	<SpaceUnit Name="Zsinj_Star_Destroyer">
 		<Variant_Of_Existing_Type>Star_Destroyer_E_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ISD TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_RAPTOR_SQUADRON_3_8 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>19345</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>19345</Build_Cost_Credits>
 		<Affiliation>Zsinj</Affiliation>
@@ -225,6 +226,7 @@
 
 	<SpaceUnit Name="Eriadu_Star_Destroyer">
 		<Variant_Of_Existing_Type>Star_Destroyer_E_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ISD TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_3_8 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>19415</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>19415</Build_Cost_Credits>
 		<Affiliation>Eriadu</Affiliation>
@@ -251,9 +253,7 @@
 
 		<Text_ID>TEXT_UNIT_STAR_DESTROYER</Text_ID>
 
-		<Encyclopedia_Text> 
-			TEXT_TOOLTIP_ISD
-		</Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ISD TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_3_8 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_CAPITAL </Encyclopedia_Unit_Class>
 		<Encyclopedia_Good_Against> Corellian_Corvette Interceptor4_Frigate Nebulon_B_Frigate </Encyclopedia_Good_Against>
@@ -287,6 +287,7 @@
 
 	<SpaceUnit Name="Maldrood_Star_Destroyer">
 		<Variant_Of_Existing_Type>Star_Destroyer_E</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ISD TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_3_8 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Affiliation>Maldrood</Affiliation>
 	</SpaceUnit>
 
@@ -300,9 +301,7 @@
 
 		<Text_ID>TEXT_UNIT_STAR_DESTROYER</Text_ID>
 
-		<Encyclopedia_Text> 
-			TEXT_TOOLTIP_ISD
-		</Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_ISD TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_3_8 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_CAPITAL </Encyclopedia_Unit_Class>
 		<Encyclopedia_Good_Against> Corellian_Corvette Interceptor4_Frigate Nebulon_B_Frigate </Encyclopedia_Good_Against>

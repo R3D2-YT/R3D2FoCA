@@ -196,6 +196,7 @@
 
 	<SpaceUnit Name="Zsinj_Invincible">
 		<Variant_Of_Existing_Type>Invincible</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_INVINCIBLE TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_RAPTOR_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>11950</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>11950</Build_Cost_Credits>
 		<Affiliation>Zsinj</Affiliation>
@@ -212,6 +213,7 @@
 	
 	<SpaceUnit Name="Invincible_U">
 		<Variant_Of_Existing_Type>Invincible</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_INVINCIBLE TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_Z95_HEADHUNTER_UNDERWORLD_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>11390</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>11390</Build_Cost_Credits>
 		<Encyclopedia_Good_Against> Ton_Falk_Carrier_No_Fighters Quasar_Carrier R_Dreadnought </Encyclopedia_Good_Against>
@@ -227,6 +229,7 @@
 
 	<SpaceUnit Name="Invincible_E">
 		<Variant_Of_Existing_Type>Invincible</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_INVINCIBLE TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>11815</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>11815</Build_Cost_Credits>
 		<Encyclopedia_Good_Against> Ton_Falk_Carrier_No_Fighters Quasar_Carrier R_Dreadnought </Encyclopedia_Good_Against>
@@ -242,6 +245,7 @@
 
 	<SpaceUnit Name="Invincible_R">
 		<Variant_Of_Existing_Type>Invincible</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_INVINCIBLE TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_Z95_HEADHUNTER_REBEL_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>11390</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>11390</Build_Cost_Credits>
 		<Encyclopedia_Good_Against> Ton_Falk_Carrier_No_Fighters Quasar_Carrier R_Dreadnought </Encyclopedia_Good_Against>

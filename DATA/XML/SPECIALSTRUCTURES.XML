@@ -2880,7 +2880,7 @@
 				Imperial_Army_Trooper_Squad,
 				Imperial_Stormtrooper_Squad,
 				Imperial_Light_Scout_Squad,
-				Field_Com_Empire_Team,
+				Noghri_Assassin_Squad,
 				DarkTrooper_P1_Company,
 				DarkTrooper_P2_Company,
 				DarkTrooper_P3_Company,
@@ -3053,9 +3053,8 @@
 		
 		<Tactical_Buildable_Objects_Multiplayer> 
 			Rebel,
-				Rebel_Infantry_Squad,
+				Rebel_Infantry_Squad_2,
 				Rebel_Tank_Buster_Squad,
-				Field_Com_Rebel_Team,
 				Rebel_Infiltrator_Team,
 				RL_Combat_Armor_L1_Upgrade,
 				RL_Combat_Armor_L2_Upgrade,
@@ -3230,7 +3229,6 @@
 				Imperial_Anti_Infantry_Brigade,
 				Imperial_Heavy_Scout_Squad,
 				Imperial_Anti_Aircraft_Company,
-				Empire_MDU_Company,
 				EL_Light_Reflective_Armor_L1_Upgrade,
 				EL_Light_Reflective_Armor_L2_Upgrade,
 				EL_Enhanced_Reactors_L1_Upgrade,
@@ -3421,7 +3419,6 @@
 			Rebel,
 				Rebel_Light_Tank_Brigade,
 				Rebel_Speeder_Wing,
-				Rebel_MDU_Company,
 				RL_Light_Armor_L1_Upgrade,
 				RL_Light_Armor_L2_Upgrade,
 				RL_Enhanced_Repulsors_L1_Upgrade,
@@ -3575,7 +3572,7 @@
 		<Tactical_Buildable_Objects_Multiplayer> 
 			Empire,
 				Imperial_Armor_Group,
-				TIE_Tank_Company,
+				A5_Juggernaut_Company,
 				Imperial_Artillery_Corp,
 				Imperial_Heavy_Assault_Company,
 				Lancet_Air_Wing,
@@ -5363,12 +5360,8 @@
 		<Tactical_Buildable_Objects_Multiplayer> 
 			Rebel,
 				Han_Solo_Team_Land_MP,
-				Obi_Wan_Team,
 				Droids_Team,
-				Katarn_Team,
 				Luke_Skywalker_Jedi_Team,
-				Yoda_Team,
-				Garm_Bel_Iblis_Team,
 				RC_Level_Two_Tech_Upgrade,
 				RC_Level_Three_Tech_Upgrade,
 			</Tactical_Buildable_Objects_Multiplayer>
@@ -5518,11 +5511,7 @@
 		
 		<Tactical_Buildable_Objects_Multiplayer> 
 			Empire,
-				Boba_Fett_Team_Land_MP,
-				Darth_Team_Land_MP,
 				General_Veers_Team,
-				Emperor_Palpatine_Team,
-				Mara_Jade_Team,
 				EC_Level_Two_Tech_Upgrade,
 				EC_Level_Three_Tech_Upgrade,
 				
@@ -5799,6 +5788,7 @@
 		<SpaceBehavior>SPACE_OBSTACLE, REVEAL,UNIT_AI</SpaceBehavior>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Small_Explosion_Space</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
 		<Space_FOW_Reveal_Range>700.0</Space_FOW_Reveal_Range>
 		<Victory_Relevant>yes</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
@@ -5835,6 +5825,7 @@
 		<SpaceBehavior>SPACE_OBSTACLE, REVEAL,UNIT_AI</SpaceBehavior>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>medium_Explosion_Space</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
 		<Space_FOW_Reveal_Range>700.0</Space_FOW_Reveal_Range>
 		<Victory_Relevant>yes</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
@@ -5873,6 +5864,7 @@
 		<SpaceBehavior>SPACE_OBSTACLE, REVEAL,UNIT_AI</SpaceBehavior>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Large_Explosion_Space</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
 		<Space_FOW_Reveal_Range>700.0</Space_FOW_Reveal_Range>
 		<Victory_Relevant>yes</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>
@@ -5911,6 +5903,7 @@
 		<SpaceBehavior>SPACE_OBSTACLE, REVEAL,UNIT_AI</SpaceBehavior>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Huge_Explosion_Space</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
 		<Space_FOW_Reveal_Range>700.0</Space_FOW_Reveal_Range>
 		<Victory_Relevant>yes</Victory_Relevant>
 		<No_Reflection_Below_Detail_Level>1</No_Reflection_Below_Detail_Level>

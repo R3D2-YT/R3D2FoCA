@@ -8,7 +8,7 @@
 		<Text_ID>TEXT_UNIT_MC40</Text_ID>
 		<Encyclopedia_Good_Against> Star_Destroyer Kedalbe_Battleship </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> TIE_Bomber Vengeance_Frigate </Encyclopedia_Vulnerable_To>
-		<Encyclopedia_Text> TEXT_TOOLTIP_MC40</Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_MC40 TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_REBEL_X_WING_SQUADRON_1_2 TEXT_FIGHTERS_Y_WING_SQUADRON_1_2</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_FRIGATE </Encyclopedia_Unit_Class>
 		<Icon_Name>i_button_mc40.tga</Icon_Name>
 		

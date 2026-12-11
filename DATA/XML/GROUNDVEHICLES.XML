@@ -2844,6 +2844,7 @@
 
 		<Damaged_Smoke_Asset_Name>P_Smoke_Small02.alo</Damaged_Smoke_Asset_Name>
 		<Death_Explosions>Medium_Explosion_Land</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
 		<Icon_Name>i_button_rebel_speeder.tga</Icon_Name>
 		<CategoryMask> Air </CategoryMask>
 		<MovementClass> Flying </MovementClass>
@@ -2902,6 +2903,7 @@
 		<Targeting_Max_Attack_Distance>150.0</Targeting_Max_Attack_Distance>
 		<Collidable_By_Projectile_Living>Yes</Collidable_By_Projectile_Living>
 		<Death_Explosions>Medium_Explosion_Land</Death_Explosions>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
 		<Asteroid_Damage_Hit_Particles>Small_Explosion_Space</Asteroid_Damage_Hit_Particles>
 		<HardPoints>HP_Gallofree_01</HardPoints>
 				

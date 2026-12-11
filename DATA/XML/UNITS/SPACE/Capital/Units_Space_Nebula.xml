@@ -73,6 +73,7 @@
 
 	<SpaceUnit Name="Nebula_Star_Destroyer">
 		<Variant_Of_Existing_Type>Nebula_Star_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_NEBULA_STAR_DESTROYER TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_REBEL_E_WING_SQUADRON_2_4</Encyclopedia_Text>
 		<Tech_Level>3</Tech_Level>
 		<Build_Cost_Credits>14655</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>14655</Tactical_Build_Cost_Multiplayer>

@@ -1,10 +1,10 @@
 -- R3D2FoCA: written for the shipyard AI (2026-12-01)
 require("pgevents")
 
--- Skirmish only: builds the next skirmish shipyard the starbase offers
--- (Tier I at starbase level 2, Tier II at 3, Tier III at 4; each is limited to one per player).
--- The finished shipyard is parked: Prevent_AI_Usage keeps attack/free-store plans from
--- dragging it into fights, since it's a mobile unit with a Corvette category mask.
+-- Skirmish only: builds the research station (sells the space upgrades; one per player).
+-- (2026-12-04: replaced the three skirmish shipyards; ships are now built at the starbase.)
+-- The finished station is parked: Prevent_AI_Usage keeps attack/free-store plans from
+-- dragging it into fights, since it's a unit with a Corvette category mask.
 
 function Definitions()
 
@@ -15,7 +15,7 @@ function Definitions()
 		"MainForce"
 		,"DenySpecialWeaponAttach"
 		,"DenyHeroAttach"
-		,"Tier_I_Shipyard_Skirmish | Tier_II_Shipyard_Skirmish | Tier_III_Shipyard_Skirmish = 1"
+		,"Skirmish_Research_Station = 1"
 	}
 	}
 	AllowFreeStoreUnits = false

@@ -179,7 +179,7 @@
 		<Variant_Of_Existing_Type>Star_Destroyer_E_No_Fighters</Variant_Of_Existing_Type>
 		
 		<Text_ID>TEXT_UNIT_SD_ADMONITOR</Text_ID>
-		<Encyclopedia_Text> TEXT_TOOLTIP_SD_ADMONITOR </Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_SD_ADMONITOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_DEFENDER_SQUADRON_2_8 TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_FLEET_COMMANDER </Encyclopedia_Unit_Class>
 		<Encyclopedia_Good_Against> Kedalbe_Battleship Calamari_Cruiser </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> B-Wing MC30_Frigate Skipray_Blastboat </Encyclopedia_Vulnerable_To>
@@ -283,7 +283,7 @@
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
 		<Tactical_Build_Cost_Multiplayer>6200</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>40</Tactical_Build_Time_Seconds>
-		<Tactical_Build_Prerequisites />
+		<Tactical_Build_Prerequisites>Research_Clearance_L4</Tactical_Build_Prerequisites><!-- R3D2FoCA 2026-12-04: skirmish research station; starbase level gate -->
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
 		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player>
 		<Build_Limit_Lifetime_For_All_Allies>-1</Build_Limit_Lifetime_For_All_Allies>  
@@ -537,6 +537,7 @@
 	
 	<UniqueUnit Name="Admonitor_Star_Destroyer_No_Engine_Hardpoint">
 		<Variant_Of_Existing_Type>Admonitor_Star_Destroyer</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_SD_ADMONITOR</Encyclopedia_Text>
 
 		<!-- HP_Thrawn_SD_* list removed: it was made for a different model (HP_F-L_BONE, SPAWN_00...). The parent
 		     Admonitor's ISD hardpoints fit Imperator_1_Chimaera.alo and have no engine hardpoint, so it inherits those.

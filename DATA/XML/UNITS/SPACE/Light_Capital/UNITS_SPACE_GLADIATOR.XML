@@ -180,6 +180,7 @@
 
 	<SpaceUnit Name="Eriadu_Gladiator">
 		<Variant_Of_Existing_Type>Genaric_Gladiator</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_GLADIATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_3 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_3</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>4675</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4675</Build_Cost_Credits>
 		<Affiliation>Eriadu</Affiliation>
@@ -191,6 +192,7 @@
 
 	<SpaceUnit Name="Gladiator">
 		<Variant_Of_Existing_Type>Genaric_Gladiator</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_GLADIATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_1_3 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_3</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>4585</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4585</Build_Cost_Credits>
 		<Affiliation>Empire, Independant</Affiliation>
@@ -205,11 +207,13 @@
 
 	<SpaceUnit Name="Maldrood_Gladiator">
 		<Variant_Of_Existing_Type>Gladiator</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_GLADIATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_1_3 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_3</Encyclopedia_Text>
 		<Affiliation>Maldrood</Affiliation>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Gladiator_Pentastar">
 		<Variant_Of_Existing_Type>Genaric_Gladiator</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_GLADIATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_3 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_3</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>4675</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4675</Build_Cost_Credits>
 		<Affiliation>Pentastar</Affiliation>
@@ -224,6 +228,7 @@
 
 	<SpaceUnit Name="Gladiator_Zero_Command">
 		<Variant_Of_Existing_Type>Genaric_Gladiator</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_GLADIATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_BRUTE_SQUADRON_1_3 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_3</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>4675</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4675</Build_Cost_Credits>
 		<Affiliation>ZeroCommand</Affiliation>

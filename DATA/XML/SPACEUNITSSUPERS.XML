@@ -113,6 +113,7 @@
 		<!-- it's kind of a special case and we don't want to limit the number of 'real' space units -->
 		<!-- based on its presence in the background.  -->
 		<Space_Override_Population_Value>0</Space_Override_Population_Value>
+		<Remove_Upon_Death>true</Remove_Upon_Death>
 	</SpaceUnit>
 	
 	

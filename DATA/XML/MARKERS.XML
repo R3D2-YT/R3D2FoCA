@@ -866,6 +866,11 @@
 
 		<Faction_Anim_Subindex>Rebel, 0</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Empire, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>ZeroCommand, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Pentastar, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Zsinj, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Maldrood, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Eriadu, 1</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Neutral, 2</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Pirates, 2</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Underworld, 3</Faction_Anim_Subindex>
@@ -952,6 +957,11 @@
 
 		<Faction_Anim_Subindex>Rebel, 0</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Empire, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>ZeroCommand, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Pentastar, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Zsinj, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Maldrood, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Eriadu, 1</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Neutral, 2</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Pirates, 2</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Underworld, 3</Faction_Anim_Subindex>
@@ -1000,6 +1010,11 @@
 		
 		<Faction_Anim_Subindex>Rebel, 0</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Empire, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>ZeroCommand, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Pentastar, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Zsinj, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Maldrood, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Eriadu, 1</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Neutral, 2</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Pirates, 2</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Underworld, 3</Faction_Anim_Subindex>
@@ -1039,6 +1054,37 @@
 		<Additional_Population_Capacity>4</Additional_Population_Capacity>
 	</Marker>
 
+	<!-- Warlord ground skirmish (2026-12-03) -->
+	<Marker Name="Reinforcement_Point_Zsinj">
+		<Variant_Of_Existing_Type>Reinforcement_Point_Empire</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
+	</Marker>
+
+	<Marker Name="Reinforcement_Point_Zsinj_Plus4_Cap">
+		<Variant_Of_Existing_Type>Reinforcement_Point_Zsinj</Variant_Of_Existing_Type>
+		<Additional_Population_Capacity>4</Additional_Population_Capacity>
+	</Marker>
+
+	<Marker Name="Reinforcement_Point_Maldrood">
+		<Variant_Of_Existing_Type>Reinforcement_Point_Empire</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</Marker>
+
+	<Marker Name="Reinforcement_Point_Maldrood_Plus4_Cap">
+		<Variant_Of_Existing_Type>Reinforcement_Point_Maldrood</Variant_Of_Existing_Type>
+		<Additional_Population_Capacity>4</Additional_Population_Capacity>
+	</Marker>
+
+	<Marker Name="Reinforcement_Point_Eriadu">
+		<Variant_Of_Existing_Type>Reinforcement_Point_Empire</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
+	</Marker>
+
+	<Marker Name="Reinforcement_Point_Eriadu_Plus4_Cap">
+		<Variant_Of_Existing_Type>Reinforcement_Point_Eriadu</Variant_Of_Existing_Type>
+		<Additional_Population_Capacity>4</Additional_Population_Capacity>
+	</Marker>
+
 
 
 	 <Marker Name="Reinforcement_Point_Underworld">
@@ -1069,6 +1115,11 @@
 		
 		<Faction_Anim_Subindex>Rebel, 0</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Empire, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>ZeroCommand, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Pentastar, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Zsinj, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Maldrood, 1</Faction_Anim_Subindex>
+		<Faction_Anim_Subindex>Eriadu, 1</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Neutral, 2</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Pirates, 2</Faction_Anim_Subindex>
 		<Faction_Anim_Subindex>Underworld, 3</Faction_Anim_Subindex>

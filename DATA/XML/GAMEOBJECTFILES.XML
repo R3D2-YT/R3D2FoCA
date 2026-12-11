@@ -122,7 +122,6 @@
 	<File>UNITS\LAND\Units_Rebel_MPTL.xml</File>
 	<File>UNITS\LAND\Units_EMPIRE_TIE_TANK.xml</File>
 	<File>UNITS\LAND\Units_ATAP.xml</File>
-	<File>UNITS\LAND\UNITS_LAND_ATTE.xml</File>
 	<File>UNITS\LAND\UNITS_LAND_A5_JUGGERNAUT.xml</File>
 
 	<!-- Fighters -->
@@ -137,6 +136,7 @@
 
 	<!-- Corvettes-->
 	<File>UNITS\SPACE\CORVETTE\UNITS_SPACE_RAIDER.XML</File>
+	<File>UNITS\SPACE\Corvette\Units_Space_Bothan_Corvette.xml</File>
 
 	<!-- Frigates -->
 
@@ -155,12 +155,14 @@
 
 	<File>UNITS\SPACE\CRUISER\UNITS_SPACE_QUASAR.xml</File>
 	<File>UNITS\SPACE\CRUISER\Assault_Frigate_MKI.xml</File>
+	<File>UNITS\SPACE\Cruiser\Units_Space_Bothan_Assault_Cruiser.xml</File>
 	<File>UNITS\SPACE\CRUISER\Assault_Frigate_MKII.xml</File>
 	<File>UNITS\SPACE\CRUISER\UNITS_SPACE_REBEL_MC40.xml</File>
 	<File>UNITS\SPACE\CRUISER\UNITS_SPACE_STRIKE.xml</File>
 	<File>UNITS\SPACE\Cruiser\UNITS_SPACE_EIDOLON.XML</File>
 	<File>UNITS\SPACE\Cruiser\UNITS_SPACE_INTERDICTOR_STRIKE.XML</File>
 	<File>UNITS\SPACE\CRUISER\UNITS_SPACE_DREADNOUGHT_E.xml</File>
+	<File>UNITS\HERO\Units_Hero_Bel_Iblis.XML</File>
 	<File>UNITS\SPACE\Cruiser\UNITS_SPACE_IMPERIAL_SUPPORT_CRUISER.XML</File>
 	<File>UNITS\SPACE\Cruiser\UNITS_SPACE_NEUTRON_STAR.XML</File>
 	<File>UNITS\SPACE\CRUISER\UNITS_SPACE_ACCLAMATOR.XML</File>
@@ -179,6 +181,7 @@
 	<File>UNITS\SPACE\FIGHTERS\UNITS_SPACE_EMPIRE_MISSILE_BOAT.XML</File>
 	<File>UNITS\SPACE\FIGHTERS\UNITS_SPACE_EMPIRE_PREYBIRD.XML</File>
 	<File>UNITS\SPACE\LIGHT_CAPITAL\Units_Space_Dauntless.XML</File>
+	<File>UNITS\SPACE\Light_Capital\Units_Space_Bothan_Heavy_Assault_Cruiser.xml</File>
 
 	<!-- Capital Ships -->
 	<File>UNITS\SPACE\CAPITAL\Units_Space_Invincible.Xml</File>
@@ -222,6 +225,7 @@
 	<File>Units_Hero_Rebel_Yoda.xml</File>
 	<File>Units_Hero_Rebel_LukeSkywalker.xml</File>
 	<File>Units_Hero_Rebel_Gargantuan.xml</File>
+	<File>UNITS\LAND\UNITS_LAND_GARGANTUAN.XML</File>
 	<File>Units_Hero_Rebel_Rogue_Squadron.xml</File>
 
 	<File>Units_Land_Rebel_Gallofree_HTT.xml</File>
@@ -286,6 +290,7 @@
 	<File>Multiplayer_Structure_Markers.XML</File>
 	<File>UpgradeObjects_Underworld.XML</File>
 	<File>UpgradeObjects_Factions.xml</File>
+	<File>UpgradeObjects_Research.xml</File>
 	<File>Corruption_Special_Units.XML</File>
 
 

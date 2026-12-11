@@ -233,6 +233,7 @@
 
 	<UniqueUnit Name="Mandator_IV_Star_Dreadnought">
 		<Variant_Of_Existing_Type>Mandator_IV_Star_Dreadnought_No_Fighters</Variant_Of_Existing_Type>
+		<Encyclopedia_Text>TEXT_TOOLTIP_MANDATORIV TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_8 TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_2_8</Encyclopedia_Text>
 		<Tech_Level>1</Tech_Level>
 		<Build_Cost_Credits>35000</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>27500</Tactical_Build_Cost_Multiplayer>

@@ -37,6 +37,7 @@
 		<Autoresolve_Health>350</Autoresolve_Health>
 		<Build_Cost_Credits>650</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>955</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Prerequisites>Research_Clearance_L2</Tactical_Build_Prerequisites><!-- R3D2FoCA 2026-12-04: skirmish research station; same starbase level as before -->
 		<Unit_Abilities_Data SubObjectList="Yes">
 			<Unit_Ability>
 				<Type>HUNT</Type>

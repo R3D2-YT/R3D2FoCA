@@ -53,6 +53,49 @@
 
 	</GroundBuildable>
 
+	<!-- Warlord ground skirmish (2026-12-03) -->
+	<GroundBuildable Name="Warlord_Build_Pad">
+		<Variant_Of_Existing_Type>Empire_Build_Pad</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
+		<Tactical_Buildable_Objects_Multiplayer>
+			ZeroCommand,
+				UC_ZeroCommand_Buildable_Anti_Vehicle_Turret,
+				UC_ZeroCommand_Buildable_Anti_Infantry_Turret,
+				UC_ZeroCommand_Buildable_Anti_Aircraft_Turret,
+				UC_ZeroCommand_Buildable_Bacta_Tank,
+				UC_ZeroCommand_Buildable_Repair_Facility,
+				UC_ZeroCommand_Buildable_Sensor_Node,
+			Pentastar,
+				UC_Pentastar_Buildable_Anti_Vehicle_Turret,
+				UC_Pentastar_Buildable_Anti_Infantry_Turret,
+				UC_Pentastar_Buildable_Anti_Aircraft_Turret,
+				UC_Pentastar_Buildable_Bacta_Tank,
+				UC_Pentastar_Buildable_Repair_Facility,
+				UC_Pentastar_Buildable_Sensor_Node,
+			Zsinj,
+				UC_Zsinj_Buildable_Anti_Vehicle_Turret,
+				UC_Zsinj_Buildable_Anti_Infantry_Turret,
+				UC_Zsinj_Buildable_Anti_Aircraft_Turret,
+				UC_Zsinj_Buildable_Bacta_Tank,
+				UC_Zsinj_Buildable_Repair_Facility,
+				UC_Zsinj_Buildable_Sensor_Node,
+			Maldrood,
+				UC_Maldrood_Buildable_Anti_Vehicle_Turret,
+				UC_Maldrood_Buildable_Anti_Infantry_Turret,
+				UC_Maldrood_Buildable_Anti_Aircraft_Turret,
+				UC_Maldrood_Buildable_Bacta_Tank,
+				UC_Maldrood_Buildable_Repair_Facility,
+				UC_Maldrood_Buildable_Sensor_Node,
+			Eriadu,
+				UC_Eriadu_Buildable_Anti_Vehicle_Turret,
+				UC_Eriadu_Buildable_Anti_Infantry_Turret,
+				UC_Eriadu_Buildable_Anti_Aircraft_Turret,
+				UC_Eriadu_Buildable_Bacta_Tank,
+				UC_Eriadu_Buildable_Repair_Facility,
+				UC_Eriadu_Buildable_Sensor_Node,
+		</Tactical_Buildable_Objects_Multiplayer>
+	</GroundBuildable>
+
 	<GroundBuildable Name="Empire_Build_Pad_Offensive">
 
 		<Variant_Of_Existing_Type> Empire_Build_Pad </Variant_Of_Existing_Type>

@@ -175,7 +175,7 @@
 		</Unit_Abilities_Data>
 		
 
-		<Encyclopedia_Text> TEXT_TOOLTIP_DAUNTLESS</Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_DAUNTLESS TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_Y_WING_SQUADRON_1_0 TEXT_FIGHTERS_REBEL_X_WING_SQUADRON_1_0</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_FRIGATE </Encyclopedia_Unit_Class>
 		<Score_Cost_Credits> 2500</Score_Cost_Credits>
 

@@ -4,11 +4,13 @@
 
 	<SpaceUnit Name="Delvardus_Praetor">
 		<Variant_Of_Existing_Type>Eriadu_Praetor_Battlecruiser</Variant_Of_Existing_Type>
+		<Tactical_Build_Prerequisites>Research_Clearance_L5</Tactical_Build_Prerequisites><!-- R3D2FoCA 2026-12-04: skirmish research station; starbase level gate -->
+		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player><!-- one per player in skirmish -->
 
 		<Icon_Name>I_BUTTON_DELVARDUS.tga</Icon_Name>
 
 		<Text_ID>TEXT_UNIT_DELVARDUS</Text_ID>
-		<Encyclopedia_Text> TEXT_TOOLTIP_DELVARDUS </Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_DELVARDUS TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_4_10 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_2_5</Encyclopedia_Text>
 
 		<Affiliation>Eriadu</Affiliation>
 		<Tech_Level>99</Tech_Level>
