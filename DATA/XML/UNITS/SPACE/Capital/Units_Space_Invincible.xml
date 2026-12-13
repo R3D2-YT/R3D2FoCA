@@ -236,7 +236,7 @@
 		<Encyclopedia_Vulnerable_To> Y-Wing TIE_Bomber Star_Destroyer_E_No_Fighters </Encyclopedia_Vulnerable_To>
 		<Required_Special_Structures>Tier_III_Shipyard, Rendili</Required_Special_Structures>
 		<Affiliation>Empire, Independant</Affiliation>
-		<Tech_Level>1</Tech_Level>
+		<Tech_Level>99</Tech_Level>
 
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
 		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 6</Reserve_Spawned_Units_Tech_0>

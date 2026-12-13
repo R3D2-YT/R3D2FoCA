@@ -6,7 +6,7 @@
 		<Text_ID>TEXT_UNIT_RAIDER_I</Text_ID>
 		<Encyclopedia_Good_Against> X-wing Y-wing Starviper_Fighter </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Vengeance_Frigate Alliance_Assault_Frigate Nebulon_B_Frigate </Encyclopedia_Vulnerable_To>
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>0</GUI_Row>
 		<Space_Model_Name>Ev_RaiderCorvette.alo</Space_Model_Name>
 		<Select_Box_Scale>370</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
@@ -167,11 +167,13 @@
 
 	<SpaceUnit Name="Zsinj_Raider">
 		<Variant_Of_Existing_Type>Raider_I</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Affiliation>Zsinj</Affiliation>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Eriadu_Raider">
 		<Variant_Of_Existing_Type>Raider_I</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Affiliation>Eriadu</Affiliation>
 	</SpaceUnit>
 
@@ -180,7 +182,7 @@
 		<Text_ID>TEXT_UNIT_RAIDER_II</Text_ID>
 		<Encyclopedia_Good_Against> X-wing Y-wing Starviper_Fighter </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Vengeance_Frigate Alliance_Assault_Frigate Nebulon_B_Frigate </Encyclopedia_Vulnerable_To>
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>0</GUI_Row>
 		<Space_Model_Name>Ev_RaiderCorvette2.alo</Space_Model_Name>
 		<Select_Box_Scale>370</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
@@ -341,6 +343,7 @@
 
 	<SpaceUnit Name="Raider_II_Zero_Command">
 		<Variant_Of_Existing_Type>Raider_II</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Affiliation>ZeroCommand</Affiliation>
 	</SpaceUnit>
 

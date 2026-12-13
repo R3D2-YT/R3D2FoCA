@@ -171,7 +171,7 @@
             <Stop_When_Activated>No</Stop_When_Activated>
    
             <!--<SFXEvent_GUI_Unit_Ability_Activated>Unit_Self_Destruct_Krayt_Class_Destroyer</SFXEvent_GUI_Unit_Ability_Activated>-->
-                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
    
          </Unit_Ability>
 
@@ -184,7 +184,7 @@
              <Expiration_Seconds>60.0</Expiration_Seconds>
              <SFXEvent_GUI_Unit_Ability_Activated>Unit_Stealth_On_Vengeance_Frigate</SFXEvent_GUI_Unit_Ability_Activated>
              <SFXEvent_GUI_Unit_Ability_Deactivated>Unit_Stealth_Off_Vengeance_Frigate</SFXEvent_GUI_Unit_Ability_Deactivated>
-             <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+             <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
          </Unit_Ability>
             
 		</Unit_Abilities_Data>
@@ -195,7 +195,7 @@
                 <Stealth_Color>255, 255, 255, 255</Stealth_Color>
                 <Stealth_Transition_Time>.5</Stealth_Transition_Time>
                 <SFXEvent_Activate></SFXEvent_Activate>
-                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
             </Stealth_Ability>
         </Abilities>
 

@@ -5,7 +5,7 @@
 		<Text_ID>TEXT_UNIT_TARTAN_CRUISER</Text_ID>
 		<Encyclopedia_Good_Against> X-wing Y-wing Starviper_Fighter </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Vengeance_Frigate Alliance_Assault_Frigate Nebulon_B_Frigate </Encyclopedia_Vulnerable_To>
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>0</GUI_Row>
 		<Space_Model_Name>EV_TartanCruiser.alo</Space_Model_Name>
 		<Select_Box_Scale>370</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
@@ -166,11 +166,13 @@
 
 	<SpaceUnit Name="Maldrood_Tartan_Patrol_Cruiser">
 		<Variant_Of_Existing_Type>Tartan_Patrol_Cruiser</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Affiliation>Maldrood</Affiliation>
 	</SpaceUnit>
 	
 	<SpaceUnit Name="Tartan_Patrol_Cruiser_Easy">
 		<Variant_Of_Existing_Type>Tartan_Patrol_Cruiser</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Tactical_Build_Cost_Multiplayer>815</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>395</Build_Cost_Credits>
 		<Tech_Level>10</Tech_Level>
@@ -201,7 +203,7 @@
 		<Text_ID>TEXT_UNIT_CORELLIAN_CORVETTE</Text_ID>
 		<Encyclopedia_Good_Against> TIE_Fighter TIE_Bomber Starviper_Fighter </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Vengeance_Frigate Victory_Destroyer Acclamator_Assault_Ship </Encyclopedia_Vulnerable_To>
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>0</GUI_Row>
 		<Space_Model_Name>Rv_CR90Base_Base.ALO</Space_Model_Name>
 		<GUI_Model_Name>RV_CORVETTE.ALO</GUI_Model_Name>
 		<Select_Box_Scale>250</Select_Box_Scale>
@@ -387,7 +389,7 @@
 		<Text_ID>TEXT_UNIT_CORELLIAN_GUNBOAT</Text_ID>
 		<Encyclopedia_Good_Against> Tartan_Patrol_Cruiser TIE_Bomber Skipray_Blastboat</Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Vengeance_Frigate Victory_Destroyer Interceptor4_Frigate </Encyclopedia_Vulnerable_To>
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>0</GUI_Row>
 		<Space_Model_Name>RV_GUNSHIP.ALO</Space_Model_Name>
 		<Select_Box_Scale>250</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
@@ -798,7 +800,7 @@
 		<Text_ID>TEXT_UNIT_BROADSIDE_CRUISER</Text_ID>
 		<Encyclopedia_Good_Against> Rebel_Star_Base_1 X-wing Skipray_Blastboat </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Vengeance_Frigate Alliance_Assault_Frigate Corellian_Gunboat </Encyclopedia_Vulnerable_To>
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>0</GUI_Row>
 		<Space_Model_Name>Ev_BroadsideCruiser.alo</Space_Model_Name>
 		<Icon_Name>i_button_broadside.tga</Icon_Name>
 		<Select_Box_Scale>250</Select_Box_Scale>
@@ -968,6 +970,7 @@
 
 	<SpaceUnit Name="Broadside_Class_Cruiser_Pentastar">
 		<Variant_Of_Existing_Type>Broadside_Class_Cruiser</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Affiliation>Pentastar</Affiliation>
 	</SpaceUnit>
 
@@ -994,7 +997,7 @@
 		<Text_ID>TEXT_UNIT_MARAUDER_CRUISER</Text_ID>
 		<Encyclopedia_Good_Against> Empire_Star_Base_1 TIE_Fighter Starviper_Fighter </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Vengeance_Frigate Victory_Destroyer Acclamator_Assault_Ship </Encyclopedia_Vulnerable_To>
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>0</GUI_Row>
 		<Space_Model_Name>rv_missile_ship.alo</Space_Model_Name>
 		<Icon_Name>i_button_marauder.tga</Icon_Name>
 		<Select_Box_Scale>250</Select_Box_Scale>

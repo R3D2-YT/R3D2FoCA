@@ -181,7 +181,7 @@
 		<Affiliation>Empire, Independant</Affiliation>
 		<Tactical_Build_Cost_Multiplayer>2965</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>2965</Build_Cost_Credits>
-		<Tech_Level>1</Tech_Level>
+		<Tech_Level>99</Tech_Level>
 		<!-- Fighter complement -->
 		<!-- Set to spawn all units once and then not continue - no reserves -->
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 1</Starting_Spawned_Units_Tech_0>

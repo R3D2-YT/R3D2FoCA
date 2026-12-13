@@ -218,6 +218,7 @@
 
 	<SpaceUnit Name="Eriadu_Victory_Destroyer_I">
 		<Variant_Of_Existing_Type>Victory_Destroyer_I_No_Fighters</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_VICTORY TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>8635</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>8635</Build_Cost_Credits>

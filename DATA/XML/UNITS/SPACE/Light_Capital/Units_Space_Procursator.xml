@@ -14,6 +14,7 @@
 		<Encyclopedia_Text> TEXT_TOOLTIP_PROCURSATOR </Encyclopedia_Text>
 		<Space_Model_Name>Procursator_NewTex.ALO</Space_Model_Name>
 		<GUI_Model_Name>Procursator_NewTex.ALO</GUI_Model_Name>
+		<Icon_Name>I_BUTTON_PROCURSATOR.tga</Icon_Name>
 		<Scale_Factor>0.25</Scale_Factor>
 		<Select_Box_Scale>420</Select_Box_Scale>
 		<Death_Clone>Damage_Normal</Death_Clone>

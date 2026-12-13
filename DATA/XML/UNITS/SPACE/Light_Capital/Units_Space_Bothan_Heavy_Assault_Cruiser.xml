@@ -187,6 +187,7 @@
 		<Variant_Of_Existing_Type>Bothan_Heavy_Assault_Cruiser_No_Fighters</Variant_Of_Existing_Type>
 		<Encyclopedia_Text>TEXT_TOOLTIP_BOTHAN_HEAVY_ASSAULT_CRUISER TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_Y_WING_SQUADRON_1_0 TEXT_FIGHTERS_REBEL_X_WING_SQUADRON_1_0</Encyclopedia_Text>
 		<Tech_Level>1</Tech_Level>
+		<Required_Special_Structures>NR_Shipyard, SoroSuub</Required_Special_Structures>
 		<Build_Cost_Credits>6705</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>6705</Tactical_Build_Cost_Multiplayer>
 		<Starting_Spawned_Units_Tech_0>Y-Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>

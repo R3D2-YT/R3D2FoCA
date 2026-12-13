@@ -104,6 +104,11 @@
 		<Function>Need_Shipyard_Tier_II</Function>
 	</Build_Shipyard_Tier_II>
 
+	<Build_Shipyard_NR>
+		<Goal>Build_Shipyard_NR</Goal>
+		<Function>Need_Shipyard_NR</Function>
+	</Build_Shipyard_NR>
+
 	<Build_Shipyard_Tier_III>
 		<Goal>Build_Shipyard_Tier_III</Goal>
 		<Function>Need_Shipyard_Tier_III</Function>

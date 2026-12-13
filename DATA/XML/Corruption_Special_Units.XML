@@ -1544,6 +1544,7 @@
 
 	<SpaceUnit Name="Acclamator_Underworld">
 		<Variant_Of_Existing_Type>Acclamator_Assault_Ship</Variant_Of_Existing_Type>
+		<GUI_Row>1</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_ACCLAMATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_STARVIPER_SQUADRON_1_1</Encyclopedia_Text>
 		<Affiliation>Underworld</Affiliation>
 
@@ -1565,6 +1566,7 @@
 
 	<SpaceUnit Name="Tartan_Underworld">
 		<Variant_Of_Existing_Type>Tartan_Patrol_Cruiser</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Affiliation>Underworld</Affiliation>
 		<Build_Cost_Credits>1500</Build_Cost_Credits>
 		<Build_Time_Seconds>15</Build_Time_Seconds>
@@ -1576,6 +1578,7 @@
 
 	<SpaceUnit Name="Broadside_Underworld">
 		<Variant_Of_Existing_Type>Broadside_Class_Cruiser</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Affiliation>Underworld</Affiliation>
 		<Build_Cost_Credits>2000</Build_Cost_Credits>
 		<Build_Time_Seconds>15</Build_Time_Seconds>
@@ -1587,6 +1590,7 @@
 
 	<SpaceUnit Name="Nebulon_B_Underworld">
 		<Variant_Of_Existing_Type>Nebulon_B_Frigate</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Affiliation>Underworld</Affiliation>
 		<Build_Cost_Credits>2400</Build_Cost_Credits>
 		<Build_Time_Seconds>15</Build_Time_Seconds>
@@ -1599,6 +1603,7 @@
 
 	<SpaceUnit Name="Marauder_Underworld">
 		<Variant_Of_Existing_Type>Marauder_Missile_Cruiser</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Affiliation>Underworld</Affiliation>
 		<Build_Cost_Credits>2000</Build_Cost_Credits>
 		<Build_Time_Seconds>15</Build_Time_Seconds>
@@ -1611,6 +1616,7 @@
 
 	<SpaceUnit Name="Corellian_Corvette_Underworld">
 		<Variant_Of_Existing_Type>Corellian_Corvette</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Affiliation>Underworld</Affiliation>
 		<Build_Cost_Credits>1500</Build_Cost_Credits>
 		<Build_Time_Seconds>15</Build_Time_Seconds>
@@ -1633,7 +1639,7 @@
 		<Encyclopedia_Text>TEXT_TOOLTIP_A_WING</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_FIGHTER</Encyclopedia_Unit_Class>
 		<Encyclopedia_Vulnerable_To> Tartan_Patrol_Cruiser </Encyclopedia_Vulnerable_To>
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>0</GUI_Row>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Formation_Priority>1</Formation_Priority>
 		<Is_Escort>Yes</Is_Escort>
@@ -1699,7 +1705,7 @@
 		<Encyclopedia_Vulnerable_To> Corellian_Corvette </Encyclopedia_Vulnerable_To>
 		<Icon_Name>i_button_EV_TIE_Defender.tga</Icon_Name>
 
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>0</GUI_Row>
 		<Is_Dummy>Yes</Is_Dummy>
 		<Formation_Priority>1</Formation_Priority>
 		<Is_Escort>Yes</Is_Escort>

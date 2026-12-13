@@ -183,6 +183,7 @@
 	<SpaceUnit Name="Bothan_Assault_Cruiser">
 		<Variant_Of_Existing_Type>Bothan_Assault_Cruiser_No_Fighters</Variant_Of_Existing_Type>
 		<Tech_Level>1</Tech_Level>
+		<Required_Special_Structures>NR_Shipyard</Required_Special_Structures>
 		<Build_Cost_Credits>4305</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>4305</Tactical_Build_Cost_Multiplayer>
 	</SpaceUnit>

@@ -6,7 +6,7 @@
 		<Text_ID>TEXT_UNIT_ACCLAMATOR</Text_ID>
 		<Encyclopedia_Good_Against> Corellian_Corvette Marauder_Missile_Cruiser Crusader_Gunship </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Calamari_Cruiser Skipray_Blastboat Y-wing </Encyclopedia_Vulnerable_To>
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>0</GUI_Row>
 		<Space_Model_Name>Ev_Acclamator1.ALO</Space_Model_Name>
 		<Select_Box_Scale>350</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
@@ -177,6 +177,7 @@
 
 	<SpaceUnit Name="Eriadu_Acclamator">
 		<Variant_Of_Existing_Type>Acclamator_Assault_Ship_No_Fighters</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_ACCLAMATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>4885</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4885</Build_Cost_Credits>
@@ -194,7 +195,7 @@
 		<Text_ID>TEXT_UNIT_ACCLAMATOR</Text_ID>
 		<Encyclopedia_Good_Against> Corellian_Corvette Marauder_Missile_Cruiser Crusader_Gunship </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Calamari_Cruiser Skipray_Blastboat Y-wing </Encyclopedia_Vulnerable_To>
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>0</GUI_Row>
 		<Space_Model_Name>Ev_Acclamator1.ALO</Space_Model_Name>
 		<Select_Box_Scale>350</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
@@ -373,6 +374,7 @@
 
 	<SpaceUnit Name="Maldrood_Acclamator">
 		<Variant_Of_Existing_Type>Acclamator_Assault_Ship</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_ACCLAMATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_1_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Affiliation>Maldrood</Affiliation>
 		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
@@ -380,6 +382,7 @@
 
 	<SpaceUnit Name="Acclamator_Assault_Ship_Pentastar">
 		<Variant_Of_Existing_Type>Acclamator_Assault_Ship_No_Fighters</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_ACCLAMATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_1_4 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_4</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>4885</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4885</Build_Cost_Credits>

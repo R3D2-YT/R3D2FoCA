@@ -151,7 +151,7 @@
 				<Type>SWAP_WEAPONS</Type>
 				<Alternate_Name_Text>TEXT_TOOLTIP_BOSSK_SWAP</Alternate_Name_Text>
 				<Alternate_Description_Text>TEXT_BOSSK_SWAP_DESCRIPTION</Alternate_Description_Text>
-                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
                 <GUI_Activated_Ability_Name>Disruptor_Swap_Weapon</GUI_Activated_Ability_Name> 
 					 <SFXEvent_GUI_Unit_Ability_Activated> Unit_Attack_Bossk </SFXEvent_GUI_Unit_Ability_Activated> 
 			</Unit_Ability>

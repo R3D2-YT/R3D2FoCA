@@ -177,6 +177,7 @@
 
 	<SpaceUnit Name="Eriadu_Venator">
 		<Variant_Of_Existing_Type>Venator_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_VENATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_3_9 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_5</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>9290</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>9290</Build_Cost_Credits>
@@ -203,7 +204,7 @@
 		<Affiliation>Empire, Independant</Affiliation>
 		<Space_Model_Name>Venator_Empire.alo</Space_Model_Name>
 		
-		<Tech_Level>1</Tech_Level>
+		<Tech_Level>99</Tech_Level>
 		<Required_Special_Structures> Tier_II_Shipyard, KDY </Required_Special_Structures>
 		<!-- Fighter complement -->
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 3</Starting_Spawned_Units_Tech_0>

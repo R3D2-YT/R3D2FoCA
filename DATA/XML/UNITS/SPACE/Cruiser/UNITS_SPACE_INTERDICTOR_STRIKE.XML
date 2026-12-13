@@ -63,6 +63,7 @@
 
 	<SpaceUnit Name="Maldrood_Interdictor_Strike">
 		<Variant_Of_Existing_Type>Zsinj_Interdictor_Strike</Variant_Of_Existing_Type>
+		<GUI_Row>1</GUI_Row>
 		<Affiliation>Maldrood</Affiliation>
 	</SpaceUnit>
 

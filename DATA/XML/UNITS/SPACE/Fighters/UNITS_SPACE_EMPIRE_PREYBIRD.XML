@@ -99,7 +99,7 @@
 
 		<CategoryMask> Fighter | AntiBomber</CategoryMask>
 		<Property_Flags> SmallShip </Property_Flags>
-		<Icon_Name>i_button_tie_fighter.tga</Icon_Name>
+		<Icon_Name>I_Button_Preybird.tga</Icon_Name>
 		<Victory_Relevant>Yes</Victory_Relevant>
 		<Is_Visible_On_Radar>Yes</Is_Visible_On_Radar>
 
@@ -162,7 +162,7 @@
 		<Required_Timeline />
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Behavior>DUMMY_SPACE_FIGHTER_SQUADRON</Behavior>
-		<Icon_Name>i_button_tie_fighter.tga</Icon_Name>
+		<Icon_Name>I_Button_Preybird.tga</Icon_Name>
 		<GUI_Model_Name>Ev_Preybird.ALO</GUI_Model_Name>
 		<GUI_Distance>120</GUI_Distance>
 		<GUI_Offset>0 0 0</GUI_Offset>

@@ -1566,7 +1566,7 @@
                 <Activation_Style> User_Input </Activation_Style>
                 <Stealth_Color>255, 64, 64, 120</Stealth_Color>
                 <Stealth_Transition_Time>.6</Stealth_Transition_Time>
-                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
             </Stealth_Ability>
 
         </Abilities>

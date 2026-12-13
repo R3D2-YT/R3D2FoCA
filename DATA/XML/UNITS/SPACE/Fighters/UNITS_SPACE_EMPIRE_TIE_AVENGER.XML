@@ -174,7 +174,7 @@
 		<Build_Cost_Credits>735</Build_Cost_Credits>
 		<Build_Time_Seconds>15</Build_Time_Seconds>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
-		<Tech_Level>1</Tech_Level>
+		<Tech_Level>99</Tech_Level>
 		<Required_Timeline />
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Special_Structures>Tier_I_Shipyard</Required_Special_Structures>
@@ -229,12 +229,14 @@
 
 	<Squadron Name="Maldrood_TIE_Avenger_Squadron">
 		<Variant_Of_Existing_Type>TIE_Avenger_Squadron</Variant_Of_Existing_Type>
+		<Tech_Level>1</Tech_Level>
 		<Tactical_Build_Prerequisites /><!-- keeps the Empire skirmish prerequisite off this variant -->
 		<Affiliation>Maldrood</Affiliation>
 	</Squadron>
 
 	<Squadron Name="TIE_Avenger_Squadron_Zero_Command">
 		<Variant_Of_Existing_Type>TIE_Avenger_Squadron</Variant_Of_Existing_Type>
+		<Tech_Level>1</Tech_Level>
 		<Tactical_Build_Prerequisites /><!-- keeps the Empire skirmish prerequisite off this variant -->
 		<Affiliation>ZeroCommand</Affiliation>
 	</Squadron>

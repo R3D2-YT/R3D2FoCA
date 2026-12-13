@@ -759,7 +759,8 @@
 		(0 == Variable_Self.StructureCount {Parameter_Type = "Tier_I_Shipyard", Parameter_Only_Consider_Complete = 0.0}
 				+ Variable_Self.StructureCount {Parameter_Type = "Tier_II_Shipyard", Parameter_Only_Consider_Complete = 0.0}
 				+ Variable_Self.StructureCount {Parameter_Type = "Tier_III_Shipyard", Parameter_Only_Consider_Complete = 0.0}
-				+ Variable_Self.StructureCount {Parameter_Type = "Asteroid_Shipyard", Parameter_Only_Consider_Complete = 0.0})
+				+ Variable_Self.StructureCount {Parameter_Type = "Asteroid_Shipyard", Parameter_Only_Consider_Complete = 0.0}
+				+ Variable_Self.StructureCount {Parameter_Type = "NR_Shipyard", Parameter_Only_Consider_Complete = 0.0})
 	</Has_No_Shipyards>
 
 	<Need_Shipyard_Tier_I>
@@ -791,6 +792,22 @@
 		*
 		(1.0 - Function_Need_Tech_Upgrade_Unblocked.Evaluate)
 	</Need_Shipyard_Tier_II>
+
+	<!-- R3D2FoCA 2026-12-12: New Republic Shipyard (Rebel only; HasTechToProduce is 0 for everyone else).
+	Wanted on about a quarter of Rebel planets once a Tier I yard exists, preferring planets that already have one. -->
+	<Need_Shipyard_NR>
+		Variable_Self.HasTechToProduce {Parameter_Type = "NR_Shipyard"}
+		*
+		(0 == Variable_Target.StructureCount {Parameter_Type = "NR_Shipyard", Parameter_Only_Consider_Complete = 0.0})
+		*
+		(Variable_Self.StructureCount {Parameter_Type = "Tier_I_Shipyard", Parameter_Only_Consider_Complete = 0.0} > 0)
+		*
+		20 * clamp(0.25 - (Variable_Self.StructureCount {Parameter_Type = "NR_Shipyard", Parameter_Only_Consider_Complete = 0.0} / Variable_Self.PlanetsControlledUnnormalized), 0.0, 0.25)
+		*
+		(Function_Shipyard_Location_Bonus.Evaluate + 2.0 * (Variable_Target.StructureCount {Parameter_Type = "Tier_I_Shipyard", Parameter_Only_Consider_Complete = 0.0} > 0))
+		*
+		(1.0 - Function_Need_Tech_Upgrade_Unblocked.Evaluate)
+	</Need_Shipyard_NR>
 
 	<!-- Planets that can hold a Tier III shipyard (mirrors Tier_III_Shipyard's Required_Planets in
 	Structures/Shipyards/Shipyards.XML - keep the two lists in sync).

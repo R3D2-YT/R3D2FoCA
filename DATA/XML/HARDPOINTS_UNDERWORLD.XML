@@ -3754,8 +3754,8 @@
 
     <HardPoint Name="HP_MC30_LASER_00">
 			<Type> HARD_POINT_WEAPON_LASER </Type>
-            <Is_Targetable>Yes</Is_Targetable>
-            <Is_Destroyable>Yes</Is_Destroyable>
+            <Is_Targetable>No</Is_Targetable>
+            <Is_Destroyable>No</Is_Destroyable>
             <Tooltip_Text>TEXT_WEAPON_LASERCANNON</Tooltip_Text>
             <Health>400.0</Health>
 
@@ -3791,8 +3791,8 @@
 
 	<HardPoint Name="HP_MC30_LASER_01">
 			<Type> HARD_POINT_WEAPON_LASER </Type>
-            <Is_Targetable>Yes</Is_Targetable>
-            <Is_Destroyable>Yes</Is_Destroyable>
+            <Is_Targetable>No</Is_Targetable>
+            <Is_Destroyable>No</Is_Destroyable>
             <Tooltip_Text>TEXT_WEAPON_LASERCANNON</Tooltip_Text>
             <Health>400.0</Health>
 
@@ -3828,8 +3828,8 @@
 
     <HardPoint Name="HP_MC30_TORP_REAR">
 			<Type> HARD_POINT_WEAPON_TORPEDO </Type>
-            <Is_Targetable>Yes</Is_Targetable>
-            <Is_Destroyable>Yes</Is_Destroyable>
+            <Is_Targetable>No</Is_Targetable>
+            <Is_Destroyable>No</Is_Destroyable>
             <Tooltip_Text>TEXT_WEAPON_TORPEDOES</Tooltip_Text>
             <Health>350.0</Health>
 
@@ -3868,8 +3868,8 @@
 
     <HardPoint Name="HP_MC30_TORP_LEFT_FRONT">
 			<Type> HARD_POINT_WEAPON_TORPEDO </Type>
-            <Is_Targetable>Yes</Is_Targetable>
-            <Is_Destroyable>Yes</Is_Destroyable>
+            <Is_Targetable>No</Is_Targetable>
+            <Is_Destroyable>No</Is_Destroyable>
             <Tooltip_Text>TEXT_WEAPON_TORPEDOES</Tooltip_Text>
             <Health>400.0</Health>
 
@@ -3898,8 +3898,8 @@
 
     <HardPoint Name="HP_MC30_TORP_RIGHT_FRONT">
 			<Type> HARD_POINT_WEAPON_TORPEDO </Type>
-            <Is_Targetable>Yes</Is_Targetable>
-            <Is_Destroyable>Yes</Is_Destroyable>
+            <Is_Targetable>No</Is_Targetable>
+            <Is_Destroyable>No</Is_Destroyable>
             <Tooltip_Text>TEXT_WEAPON_TORPEDOES</Tooltip_Text>
             <Health>400.0</Health>
 
@@ -3928,8 +3928,8 @@
 
     <HardPoint Name="HP_MC30_ENGINES_00">
 		<Type> HARD_POINT_ENGINE </Type>
-        <Is_Targetable>Yes</Is_Targetable>
-        <Is_Destroyable>Yes</Is_Destroyable>
+        <Is_Targetable>No</Is_Targetable>
+        <Is_Destroyable>No</Is_Destroyable>
         <Tooltip_Text>TEXT_ENGINE_HARDPOINT</Tooltip_Text>
         <Health>400.0</Health>
 

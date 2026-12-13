@@ -47,6 +47,7 @@
 
 	<SpaceUnit Name="Imperial_Support_Cruiser">
 		<Variant_Of_Existing_Type>Imperial_Support_Cruiser_No_Fighters</Variant_Of_Existing_Type>
+		<GUI_Row>1</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_ISC TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_2_4</Encyclopedia_Text>
 		<Tech_Level>1</Tech_Level>
 		<Build_Cost_Credits>4270</Build_Cost_Credits>
@@ -58,12 +59,14 @@
 	<!-- Faction copies of the Imperial Support Cruiser (Pentastar's replaces its old Dreadnought) -->
 	<SpaceUnit Name="Pentastar_Imperial_Support_Cruiser">
 		<Variant_Of_Existing_Type>Imperial_Support_Cruiser</Variant_Of_Existing_Type>
+		<GUI_Row>1</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_ISC TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_2_4</Encyclopedia_Text>
 		<Affiliation>Pentastar</Affiliation>
 	</SpaceUnit>
 
 	<SpaceUnit Name="ZeroCommand_Imperial_Support_Cruiser">
 		<Variant_Of_Existing_Type>Imperial_Support_Cruiser</Variant_Of_Existing_Type>
+		<GUI_Row>1</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_ISC TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_2_4</Encyclopedia_Text>
 		<Affiliation>ZeroCommand</Affiliation>
 	</SpaceUnit>

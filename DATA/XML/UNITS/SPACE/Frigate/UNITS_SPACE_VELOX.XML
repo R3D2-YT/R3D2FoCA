@@ -48,7 +48,7 @@
 	<SpaceUnit Name="Velox_Frigate">
 		<Variant_Of_Existing_Type>Velox_Frigate_No_Fighters</Variant_Of_Existing_Type>
 		<Encyclopedia_Text>TEXT_TOOLTIP_VELOX TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_1_0</Encyclopedia_Text>
-		<Tech_Level>1</Tech_Level>
+		<Tech_Level>99</Tech_Level>
 		<Build_Cost_Credits>1845</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>1845</Tactical_Build_Cost_Multiplayer>
 		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 1</Starting_Spawned_Units_Tech_0>
@@ -57,6 +57,7 @@
 
 	<SpaceUnit Name="ZeroCommand_Velox_Frigate">
 		<Variant_Of_Existing_Type>Velox_Frigate</Variant_Of_Existing_Type>
+		<Tech_Level>1</Tech_Level>
 		<Encyclopedia_Text>TEXT_TOOLTIP_VELOX TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_1_0</Encyclopedia_Text>
 		<Affiliation>ZeroCommand</Affiliation>
 	</SpaceUnit>

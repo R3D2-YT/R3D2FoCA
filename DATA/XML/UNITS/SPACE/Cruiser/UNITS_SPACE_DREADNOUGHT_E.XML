@@ -6,7 +6,7 @@
 		<Text_ID>TEXT_UNIT_DREADNOUGHT</Text_ID>
 		<Encyclopedia_Good_Against> Corellian_Corvette Corellian_Gunboat Crusader_Gunship </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-wing Skipray_Blastboat Calamari_Cruiser </Encyclopedia_Vulnerable_To>
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>1</GUI_Row>
 		<Space_Model_Name>NV_DreadnaughtHeavyCruiser.alo</Space_Model_Name>
 		<Select_Box_Scale>350</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
@@ -180,6 +180,7 @@
 
 	<SpaceUnit Name="Zsinj_Dreadnought">
 		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
+		<GUI_Row>1</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_DREADNOUGHT TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_RAPTOR_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>4670</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4670</Build_Cost_Credits>
@@ -195,6 +196,7 @@
 
 	<SpaceUnit Name="Eriadu_Dreadnought">
 		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
+		<GUI_Row>1</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_DREADNOUGHT TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>4720</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4720</Build_Cost_Credits>
@@ -209,6 +211,8 @@
 
 	<SpaceUnit Name="E_Dreadnought">
 		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
+		<Tech_Level>99</Tech_Level>
+		<GUI_Row>1</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_DREADNOUGHT TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_6</Encyclopedia_Text>
 		<Tactical_Build_Cost_Multiplayer>4535</Tactical_Build_Cost_Multiplayer>
 		<Build_Cost_Credits>4535</Build_Cost_Credits>
@@ -223,6 +227,8 @@
 
 	<SpaceUnit Name="Maldrood_Dreadnought">
 		<Variant_Of_Existing_Type>E_Dreadnought</Variant_Of_Existing_Type>
+		<Tech_Level>1</Tech_Level>
+		<GUI_Row>1</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_DREADNOUGHT TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_6</Encyclopedia_Text>
 		<Affiliation>Maldrood</Affiliation>
 	</SpaceUnit>
@@ -233,6 +239,7 @@
 
 	<SpaceUnit Name="R_Dreadnought">
 		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
+		<GUI_Row>1</GUI_Row>
 		<Affiliation>Rebel, Independant</Affiliation>
 		<Tech_Level>1</Tech_Level>
 		<Space_Model_Name>Nv_DreadnaughtHeavyCruiser_Rebel.alo</Space_Model_Name>
@@ -240,6 +247,7 @@
 
 	<SpaceUnit Name="U_Dreadnought">
 		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
+		<GUI_Row>1</GUI_Row>
 		<Affiliation>Underworld, Independant</Affiliation>
 	</SpaceUnit>
 

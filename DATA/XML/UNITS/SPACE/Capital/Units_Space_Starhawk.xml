@@ -11,6 +11,7 @@
 		<Variant_Of_Existing_Type>Calamari_Cruiser_No_Fighters</Variant_Of_Existing_Type>
 		<Tech_Level>99</Tech_Level>
 		<Text_ID>TEXT_UNIT_STARHAWK</Text_ID>
+		<Icon_Name>I_Button_Starhawk.tga</Icon_Name>
 		<Encyclopedia_Text> TEXT_TOOLTIP_STARHAWK </Encyclopedia_Text>
 		<Space_Model_Name>NRv_Starhawk.ALO</Space_Model_Name>
 		<GUI_Model_Name>NRv_Starhawk.ALO</GUI_Model_Name>

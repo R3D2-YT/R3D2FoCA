@@ -5,7 +5,7 @@
 		<Text_ID>TEXT_UNIT_ASSAULT_FRIGATE</Text_ID>
 		<Encyclopedia_Good_Against> Tartan_Patrol_Cruiser Crusader_Gunship Broadside_Class_Cruiser </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> TIE_Bomber Star_Destroyer Kedalbe_Battleship</Encyclopedia_Vulnerable_To>
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>1</GUI_Row>
 		<Space_Model_Name>Rv_AsssaultFrigateMK2_Base.ALO</Space_Model_Name>
 		<Select_Box_Scale>330</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>

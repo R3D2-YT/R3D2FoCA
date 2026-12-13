@@ -15,7 +15,7 @@
 		<Encyclopedia_Good_Against> Corellian_Corvette Interceptor4_Frigate Nebulon_B_Frigate </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-wing Skipray_Blastboat MC30_Frigate </Encyclopedia_Vulnerable_To>
 		<Space_Model_Name>Ev_Tyrant_Missile_Cruiser.ALO</Space_Model_Name>
-		<Icon_Name>i_button_tyrant.tga</Icon_Name>
+		<Icon_Name>I_Button_Tyrant.tga</Icon_Name>
 		<Scale_Factor>0.3</Scale_Factor>
 
 		<!-- Build Requirements -->

@@ -13,7 +13,7 @@
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_CORVETTE</Encyclopedia_Unit_Class>
 		<Icon_Name>i_button_Crusader.tga</Icon_Name>
 		
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>0</GUI_Row>
 		<Space_Model_Name>Uv_CrusaderGunship_Underworld.alo</Space_Model_Name>
 		<Select_Box_Scale>50</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
@@ -147,7 +147,7 @@
                 <Effective_Radius> 500.0 </Effective_Radius>
                 <SFXEvent_GUI_Unit_Ability_Activated> Unit_Laser_Defense_On_Crusader </SFXEvent_GUI_Unit_Ability_Activated>  <!--(by pressing the activate button)-->
 				<SFXEvent_GUI_Unit_Ability_Deactivated> Unit_Laser_Defense_Off_Crusader </SFXEvent_GUI_Unit_Ability_Deactivated>  <!--(by pressing deactivate)-->
-                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
                 <Supports_Autofire>False</Supports_Autofire>
            </Unit_Ability>
         </Unit_Abilities_Data>
@@ -166,7 +166,7 @@
                 <Lightning_Effect_Name>Force_Lightning</Lightning_Effect_Name>
                 <Laser_Beam_Texture>tractor_beam00.tga</Laser_Beam_Texture>
                 <Recharge_Time_In_Secs>.50</Recharge_Time_In_Secs>
-                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
                 <Zap_SFXEvent>Unit_Point_Laser_Fire</Zap_SFXEvent>
             </Laser_Defense_Ability>
 		</Abilities>
@@ -217,6 +217,7 @@
 
 	<SpaceUnit Name="Zsinj_Crusader_Gunship">
 		<Variant_Of_Existing_Type>Crusader_Gunship</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Affiliation>Zsinj</Affiliation>
 	</SpaceUnit>
 	

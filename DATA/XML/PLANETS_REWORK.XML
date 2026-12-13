@@ -997,7 +997,7 @@
 		<Planet_Destroyed_Credit_Value>2</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-86.82, -332.773, 10</Galactic_Position>
 		<Special_Structures_Land>8</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>5</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -1195,7 +1195,7 @@
 		<Planet_Destroyed_Credit_Value>9</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>277.05, -343.542, 10</Galactic_Position>
 		<Special_Structures_Land>4</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>5</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -1389,7 +1389,7 @@
 		<Planet_Destroyed_Credit_Value>15</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-68.212, 3.228, 10</Galactic_Position>
 		<Special_Structures_Land>8</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>5</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -2077,7 +2077,7 @@
 		<Planet_Destroyed_Credit_Value>7</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-285.542, -165.103, 10</Galactic_Position>
 		<Special_Structures_Land>4</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>5</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -3063,7 +3063,7 @@
 		<Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>311.453, -99.969, 10</Galactic_Position>
 		<Special_Structures_Land>3</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>5</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -3329,7 +3329,7 @@
 		<Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>851.701, 140.07, 10</Galactic_Position>
 		<Special_Structures_Land>3</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>5</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -3780,7 +3780,7 @@
 		<Planet_Destroyed_Credit_Value>12</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>607.905, -273.93, 10</Galactic_Position>
 		<Special_Structures_Land>8</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>5</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -4233,7 +4233,7 @@
 		<Planet_Destroyed_Credit_Value>5</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-159.678, -626.458, 10</Galactic_Position>
 		<Special_Structures_Land>4</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>5</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -5125,7 +5125,7 @@
 		<Planet_Destroyed_Credit_Value>15</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-240.313, 807.91, 10</Galactic_Position>
 		<Special_Structures_Land>8</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>5</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -5204,7 +5204,7 @@
 		<Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-163.477, 716.961, 10</Galactic_Position>
 		<Special_Structures_Land>3</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>5</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -5291,7 +5291,7 @@
 		<Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-327.19, 681.718, 10</Galactic_Position>
 		<Special_Structures_Land>3</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>5</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -5378,7 +5378,7 @@
 		<Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-115.748, 606.235, 10</Galactic_Position>
 		<Special_Structures_Land>3</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>5</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -5761,7 +5761,7 @@
 		<Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-130.603, 407.259, 10</Galactic_Position>
 		<Special_Structures_Land>3</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>4</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -5933,7 +5933,7 @@
 		<Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-139.376, 531.613, 10</Galactic_Position>
 		<Special_Structures_Land>3</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>3</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -6020,7 +6020,7 @@
 		<Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-251.814, 378.415, 10</Galactic_Position>
 		<Special_Structures_Land>3</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>2</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -6107,7 +6107,7 @@
 		<Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-138.142, 319.044, 10</Galactic_Position>
 		<Special_Structures_Land>3</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>3</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -6194,7 +6194,7 @@
 		<Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-118.36, 264.714, 10</Galactic_Position>
 		<Special_Structures_Land>3</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>3</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -6457,7 +6457,7 @@
 		<Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
 		<Galactic_Position>-335.472, 69.498, 10</Galactic_Position>
 		<Special_Structures_Land>3</Special_Structures_Land>
-		<Special_Structures_Space>3</Special_Structures_Space>
+		<Special_Structures_Space>2</Special_Structures_Space>
 		<Max_Space_Base>5</Max_Space_Base>
 		<The_Force>Neutral</The_Force>
 		<Force_Strength>0.0</Force_Strength>
@@ -11849,7 +11849,7 @@
     <Planet_Destroyed_Credit_Value>6</Planet_Destroyed_Credit_Value>
     <Galactic_Position>267.879, -163.107, 10</Galactic_Position>
     <Special_Structures_Land>3</Special_Structures_Land>
-    <Special_Structures_Space>3</Special_Structures_Space>
+    <Special_Structures_Space>2</Special_Structures_Space>
     <Max_Space_Base>5</Max_Space_Base>
     <The_Force>Neutral</The_Force>
     <Force_Strength>0.0</Force_Strength>

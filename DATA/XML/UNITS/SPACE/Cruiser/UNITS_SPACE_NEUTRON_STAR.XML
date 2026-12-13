@@ -17,7 +17,7 @@
 		<Space_Model_Name>Rv_NeutronStarBulkCruiser.ALO</Space_Model_Name>
 		<GUI_Model_Name>Rv_NeutronStarBulkCruiser.ALO</GUI_Model_Name>
 		<Scale_Factor>0.3</Scale_Factor>
-		<Icon_Name>i_button_dreadnought.tga</Icon_Name>	<!-- placeholder until a Neutron Star icon exists -->
+		<Icon_Name>I_BUTTON_NEUTRON_STAR.tga</Icon_Name>	<!-- placeholder until a Neutron Star icon exists -->
 		<Affiliation>Zsinj, Maldrood, Independant</Affiliation>
 		<Tech_Level>99</Tech_Level>
 		<Required_Special_Structures>Tier_II_Shipyard</Required_Special_Structures>
@@ -36,6 +36,7 @@
 
 	<SpaceUnit Name="Neutron_Star_Bulk_Cruiser">
 		<Variant_Of_Existing_Type>Neutron_Star_Bulk_Cruiser_No_Fighters</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_NEUTRON_STAR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_1_3 TEXT_FIGHTERS_TIE_BOMBER_SQUADRON_1_3</Encyclopedia_Text>
 		<Tech_Level>1</Tech_Level>
 		<Build_Cost_Credits>4765</Build_Cost_Credits>

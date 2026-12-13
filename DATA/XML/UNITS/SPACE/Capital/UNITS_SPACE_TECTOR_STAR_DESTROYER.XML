@@ -21,7 +21,7 @@
 		<!-- Build Requirements -->
 
 		<Affiliation>Empire, Independant</Affiliation>
-		<Tech_Level>1</Tech_Level>
+		<Tech_Level>99</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -200,12 +200,14 @@
 
 	<SpaceUnit Name="Maldrood_Tector">
 		<Variant_Of_Existing_Type>Tector_Star_Destroyer_E</Variant_Of_Existing_Type>
+		<Tech_Level>1</Tech_Level>
 		<Affiliation>Maldrood</Affiliation>
 	</SpaceUnit>
 
 	<SpaceUnit Name="Tector_ZeroCommand">
 
 		<Variant_Of_Existing_Type>Tector_Star_Destroyer_E</Variant_Of_Existing_Type>
+		<Tech_Level>1</Tech_Level>
 		<Affiliation>ZeroCommand</Affiliation>
 
 	</SpaceUnit>

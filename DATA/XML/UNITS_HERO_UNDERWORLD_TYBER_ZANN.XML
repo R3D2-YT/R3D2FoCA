@@ -643,7 +643,7 @@
              <GUI_Activated_Ability_Name>Stealth_Peacebringer</GUI_Activated_Ability_Name> 
              <Recharge_Seconds>10.0</Recharge_Seconds>
              <Expiration_Seconds>180.0</Expiration_Seconds>
-             <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+             <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
              <SFXEvent_GUI_Unit_Ability_Activated>Unit_Cloak_Tyber_Zann</SFXEvent_GUI_Unit_Ability_Activated>
          </Unit_Ability>
       
@@ -656,7 +656,7 @@
                 <Stealth_Color>255, 255, 255, 255</Stealth_Color>
                 <Stealth_Transition_Time>.3</Stealth_Transition_Time>
                 <SFXEvent_Activate>Unit_Lightsaber_Projectile_Block</SFXEvent_Activate>
-                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
 			</Stealth_Ability>
 
 			<Combat_Bonus_Ability Name="Tyber_Zann_Combat_Bonus">

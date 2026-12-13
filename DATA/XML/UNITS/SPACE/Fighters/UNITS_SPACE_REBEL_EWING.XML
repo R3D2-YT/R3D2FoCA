@@ -7,6 +7,7 @@
 	<SpaceUnit Name="E-Wing">
 		<Variant_Of_Existing_Type>X-Wing</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_E_WING</Text_ID>
+		<Icon_Name>I_BUTTON_E_WING.tga</Icon_Name>
 		<Encyclopedia_Text>TEXT_TOOLTIP_E_WING</Encyclopedia_Text>
 		<Space_Model_Name>EWingAhsoka_Base.ALO</Space_Model_Name>
 		<Scale_Factor>0.78</Scale_Factor>
@@ -27,7 +28,9 @@
 
 	<Squadron Name="Rebel_E-Wing_Squadron">
 		<Variant_Of_Existing_Type>Rebel_X-Wing_Squadron</Variant_Of_Existing_Type>
+		<Required_Special_Structures>NR_Shipyard</Required_Special_Structures>
 		<Text_ID>TEXT_E_WING_SQUADRON</Text_ID>
+		<Icon_Name>I_BUTTON_E_WING.tga</Icon_Name>
 		<Encyclopedia_Text>TEXT_TOOLTIP_E_WING</Encyclopedia_Text>
 		<Affiliation>Rebel, Independant</Affiliation>
 		<GUI_Model_Name>EWingAhsoka_Base.ALO</GUI_Model_Name>

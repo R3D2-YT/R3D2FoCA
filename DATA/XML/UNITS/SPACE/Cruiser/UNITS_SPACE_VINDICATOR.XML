@@ -186,6 +186,7 @@
 
 	<SpaceUnit Name="Vindicator_Zero_Command">
 		<Variant_Of_Existing_Type>Vindicator_Cruiser</Variant_Of_Existing_Type>
+		<GUI_Row>0</GUI_Row>
 		<Encyclopedia_Text>TEXT_TOOLTIP_VINDICATOR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_6</Encyclopedia_Text>
 		<Affiliation>ZeroCommand</Affiliation>
 

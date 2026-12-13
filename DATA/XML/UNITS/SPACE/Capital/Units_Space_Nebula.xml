@@ -11,6 +11,7 @@
 	<SpaceUnit Name="Nebula_Star_Destroyer_No_Fighters">
 		<Variant_Of_Existing_Type>Calamari_Cruiser_No_Fighters</Variant_Of_Existing_Type>
 		<Text_ID>TEXT_UNIT_NEBULA_STAR_DESTROYER</Text_ID>
+		<Icon_Name>I_Button_Nebula.tga</Icon_Name>
 		<Encyclopedia_Text> TEXT_TOOLTIP_NEBULA_STAR_DESTROYER </Encyclopedia_Text>
 		<Space_Model_Name>Rv_NebulaStarDestroyer.ALO</Space_Model_Name>
 		<GUI_Model_Name>Rv_NebulaStarDestroyer.ALO</GUI_Model_Name>
