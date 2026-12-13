@@ -7,7 +7,7 @@
 		<Text_ID>TEXT_UNIT_SACHEEN</Text_ID>
 		<Encyclopedia_Good_Against> Tartan_Patrol_Cruiser Crusader_Gunship </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> TIE_Bomber Vengeance_Frigate Victory_Destroyer </Encyclopedia_Vulnerable_To>
-		<GUI_Row>0</GUI_Row>
+		<GUI_Row>1</GUI_Row>
 		<Space_Model_Name>Rv_Sacheen.ALO</Space_Model_Name>
 		<No_Colorization_Color> 255, 255, 255, 255 </No_Colorization_Color>
 		<Mass>0.999</Mass>
@@ -190,7 +190,7 @@
 
 	<SpaceUnit Name="Sacheen">
 		<Variant_Of_Existing_Type>Sacheen_No_Fighters</Variant_Of_Existing_Type>
-		<GUI_Row>0</GUI_Row>
+		<GUI_Row>1</GUI_Row>
 		<Tech_Level>1</Tech_Level>
 		<Required_Special_Structures>NR_Shipyard</Required_Special_Structures>
 		<Build_Cost_Credits>900</Build_Cost_Credits>

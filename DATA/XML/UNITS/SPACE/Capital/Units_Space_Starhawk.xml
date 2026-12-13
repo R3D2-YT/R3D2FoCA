@@ -35,7 +35,7 @@
 		<Build_Cost_Credits>0</Build_Cost_Credits>
 		<Build_Time_Seconds>80</Build_Time_Seconds>
 		<Tactical_Build_Time_Seconds>45</Tactical_Build_Time_Seconds>
-		<Required_Special_Structures>Tier_III_Shipyard</Required_Special_Structures>
+		<Required_Special_Structures>Tier_III_Shipyard, NR_Shipyard</Required_Special_Structures>
 		<Build_Limit_Current_Per_Player>3</Build_Limit_Current_Per_Player>
 		<Population_Value>8</Population_Value>
 
@@ -100,6 +100,7 @@
 		<Variant_Of_Existing_Type>Starhawk_Battlecruiser_No_Fighters</Variant_Of_Existing_Type>
 		<Encyclopedia_Text>TEXT_TOOLTIP_STARHAWK TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_REBEL_X_WING_SQUADRON_3_6 TEXT_FIGHTERS_Y_WING_SQUADRON_2_4</Encyclopedia_Text>
 		<Tech_Level>2</Tech_Level>
+		<Required_Special_Structures>Tier_II_Shipyard, NR_Shipyard</Required_Special_Structures>
 		<Build_Cost_Credits>22700</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>22700</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Prerequisites>Research_Clearance_L5</Tactical_Build_Prerequisites><!-- R3D2FoCA 2026-12-04: skirmish research station; same starbase level as before -->

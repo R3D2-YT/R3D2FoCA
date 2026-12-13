@@ -7,7 +7,7 @@
 		<Text_ID>TEXT_UNIT_HAJEN</Text_ID>
 		<Encyclopedia_Good_Against> Tartan_Patrol_Cruiser Corellian_Corvette </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> TIE_Interceptor Vengeance_Frigate Victory_Destroyer </Encyclopedia_Vulnerable_To>
-		<GUI_Row>0</GUI_Row>
+		<GUI_Row>1</GUI_Row>
 		<Space_Model_Name>Rv_Hajen.ALO</Space_Model_Name>
 		<No_Colorization_Color> 255, 255, 255, 255 </No_Colorization_Color>
 		<Mass>0.999</Mass>
@@ -148,6 +148,36 @@
 
 		<Tactical_Bribe_Cost>1200</Tactical_Bribe_Cost>
 		
+		<!-- Fleet tender: same repair aura as the repair satellites (Rebel_Defense_Satellite_Repair). -->
+		<Abilities SubObjectList="Yes">
+			<Force_Healing_Ability Name="Hajen_Fleet_Tender_Healing">
+				<Activation_Style>Space_Automatic</Activation_Style>
+				<Heal_Range>400.0</Heal_Range>
+				<Heal_Percent> 0.10 </Heal_Percent>
+				<Blob_Color>0, 255, 0, 255</Blob_Color>
+				<Heal_Interval_In_Secs>2.0</Heal_Interval_In_Secs>
+				<Single_Target_Heal>Yes</Single_Target_Heal>
+				<Heal_Range_Blob_Material>Reinforcement_Point_Radius_Overlay</Heal_Range_Blob_Material>
+				<Applicable_Unit_Categories>Fighter, Transport, Bomber, Corvette, Frigate, Capital, Hero</Applicable_Unit_Categories>
+				<Applicable_Unit_Types />
+				<SFXEvent_Target_Affected>Unit_Force_Healing_Pulse</SFXEvent_Target_Affected>
+				<Target_Particle_Effect>Shield_Sparks_Medium</Target_Particle_Effect>
+				<Target_Particle_Bone_Name>B_TURRET, TURRET_00, B_TURRET_BASE</Target_Particle_Bone_Name>
+				<Target_Light_Effect_Type>Color_Flash</Target_Light_Effect_Type>
+				<Target_Light_Effect_Color>1.2, 1.2, 2.0</Target_Light_Effect_Color>
+				<Target_Light_Effect_Color2 />
+				<Target_Light_Effect_Duration>0.6</Target_Light_Effect_Duration>
+				<Target_Light_Effect_Pulse_Count>1</Target_Light_Effect_Pulse_Count>
+				<Owner_Particle_Bone_Name>ROOT</Owner_Particle_Bone_Name>
+				<Owner_Light_Effect_Type>Color_Flash</Owner_Light_Effect_Type>
+				<Owner_Light_Effect_Color>1.2, 1.2, 2.0</Owner_Light_Effect_Color>
+				<Owner_Light_Effect_Color2 />
+				<Owner_Light_Effect_Duration>0.6</Owner_Light_Effect_Duration>
+				<Owner_Light_Effect_Pulse_Count>1</Owner_Light_Effect_Pulse_Count>
+				<Lighting_Effect_Name>Repair_Facility_Effect</Lighting_Effect_Name>
+			</Force_Healing_Ability>
+		</Abilities>
+
 		<!-- Non-Hero unit abilities description -->
 		<Unit_Abilities_Data SubObjectList="Yes">
 			<!-- Primary ability -->
@@ -172,7 +202,7 @@
 		
 		
 
-		<Encyclopedia_Text>TEXT_TOOLTIP_HAJEN</Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_HAJEN TEXT_FIGHTERS_DIVIDER TEXT_TOOLTIP_HAJEN_REPAIR</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_FRIGATE </Encyclopedia_Unit_Class>
 		<Score_Cost_Credits>2200</Score_Cost_Credits>
 
@@ -190,12 +220,12 @@
 
 	<SpaceUnit Name="Hajen">
 		<Variant_Of_Existing_Type>Hajen_No_Fighters</Variant_Of_Existing_Type>
-		<GUI_Row>0</GUI_Row>
+		<GUI_Row>1</GUI_Row>
 		<Tech_Level>1</Tech_Level>
 		<Required_Special_Structures>NR_Shipyard</Required_Special_Structures>
 		<Build_Cost_Credits>1150</Build_Cost_Credits>
 		<Tactical_Build_Cost_Multiplayer>1150</Tactical_Build_Cost_Multiplayer>
-		<Encyclopedia_Text>TEXT_TOOLTIP_HAJEN TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_REBEL_X_WING_SQUADRON_1_0 TEXT_FIGHTERS_Y_WING_SQUADRON_1_0</Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_HAJEN TEXT_FIGHTERS_DIVIDER TEXT_TOOLTIP_HAJEN_REPAIR TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_REBEL_X_WING_SQUADRON_1_0 TEXT_FIGHTERS_Y_WING_SQUADRON_1_0</Encyclopedia_Text>
 		<Starting_Spawned_Units_Tech_0>Rebel_X-Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>
 		<Starting_Spawned_Units_Tech_0>Y-Wing_Squadron, 1</Starting_Spawned_Units_Tech_0>
 		<Spawned_Squadron_Delay_Seconds>3</Spawned_Squadron_Delay_Seconds>
