@@ -137,6 +137,7 @@
 	<!-- Corvettes-->
 	<File>UNITS\SPACE\CORVETTE\UNITS_SPACE_RAIDER.XML</File>
 	<File>UNITS\SPACE\Corvette\Units_Space_Bothan_Corvette.xml</File>
+	<File>UNITS\SPACE\Corvette\Units_Space_Star_Galleon.xml</File>
 	<File>UNITS\SPACE\Frigate\Units_Space_Sacheen.xml</File>
 	<File>UNITS\SPACE\Frigate\Units_Space_Hajen.xml</File>
 	<File>UNITS\SPACE\Cruiser\Units_Space_Hynestian.xml</File>
