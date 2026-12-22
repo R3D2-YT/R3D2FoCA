@@ -2148,6 +2148,39 @@
 #define IDC_ENEMY_SCROLLBAR             1921
 #define IDC_RESULTS_TEXT                1921
 #define IDC_NAT_PROGRESS_BAR            1922
+#define IDC_TECHTREE_Gallofree_HTT_Transport 1923
+#define IDC_TECHTREE_BWing_Squadron_Tech_Tree 1924
+#define IDC_TECHTREE_MC30_Frigate       1925
+#define IDC_TECHTREE_Alliance_Assault_Frigate_MKI 1926
+#define IDC_TECHTREE_Bothan_Assault_Cruiser 1927
+#define IDC_TECHTREE_Bothan_Corvette    1928
+#define IDC_TECHTREE_MC40               1929
+#define IDC_TECHTREE_Calamari_Cruiser_Home_One 1930
+#define IDC_TECHTREE_MC80B_Cruiser      1931
+#define IDC_TECHTREE_MC85_Star_Cruiser  1932
+#define IDC_TECHTREE_Bothan_Heavy_Assault_Cruiser 1933
+#define IDC_TECHTREE_T_70_X_Wing        1934
+#define IDC_TECHTREE_Dauntless          1935
+#define IDC_TECHTREE_NR_Shipyard        1936
+#define IDC_TECHTREE_Quasar_Carrier_Rebel 1937
+#define IDC_TECHTREE_E_Wing             1938
+#define IDC_TECHTREE_Endurance_Fleet_Carrier 1939
+#define IDC_STATIC_TECHTREE_TEXT1       1940
+#define IDC_TECHTREE_Defender_Cruiser   1941
+#define IDC_TECHTREE_Nebula_Star_Destroyer 1942
+#define IDC_TECHTREE_Starhawk_Battlecruiser 1943
+#define IDC_TECHTREE_Hajen              1944
+#define IDC_TECHTREE_Sacheen            1945
+#define IDC_TECHTREE_Hynestian          1946
+#define IDC_TECHTREE_Nebulon_C_Frigate  1947
+#define IDC_TECHTREE_R_Dreadnought      1948
+#define IDC_TECHTREE_Tier_I_Shipyard    1949
+#define IDC_TECHTREE_Tier_II_Shipyard   1950
+#define IDC_TECHTREE_Tier_III_Shipyard  1951
+#define IDC_DOWN_ARROW28                1952
+#define IDC_DOWN_ARROW29                1953
+#define IDC_DOWN_ARROW30                1954
+#define IDC_STATIC_TECHTREE_TEXT2       1955
 
 // Next default values for new objects
 // 
@@ -2155,7 +2188,7 @@
 #ifndef APSTUDIO_READONLY_SYMBOLS
 #define _APS_NEXT_RESOURCE_VALUE        211
 #define _APS_NEXT_COMMAND_VALUE         40001
-#define _APS_NEXT_CONTROL_VALUE         1923
+#define _APS_NEXT_CONTROL_VALUE         1956
 #define _APS_NEXT_SYMED_VALUE           101
 #endif
 #endif
