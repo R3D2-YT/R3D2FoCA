@@ -1,0 +1,62 @@
+<?xml version="1.0"?>
+
+
+<Template>
+
+	<SpaceUnit Name="Harbinger">
+		<Variant_Of_Existing_Type>Ton_Falk_Carrier_No_Fighters</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_RICHARD</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_RICHARD TEXT_COMMANDS TEXT_UNIT_TON_FALK </Encyclopedia_Text>
+		<Icon_Name>i_button_richard.tga</Icon_Name>
+		<Affiliation>Empire</Affiliation>
+		<Is_Named_Hero>Yes</Is_Named_Hero>
+		
+		<Tech_Level>99</Tech_Level>
+		<Required_Special_Structures> Tier_III_Shipyard </Required_Special_Structures>
+		
+		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Spawned_Squadron_Delay_Seconds>3</Spawned_Squadron_Delay_Seconds>
+		<!--Currently no reserves -->
+		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 4</Reserve_Spawned_Units_Tech_0> 
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0> 
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 4</Reserve_Spawned_Units_Tech_0>
+		
+		<SpaceBehavior>SPAWN_SQUADRON, ABILITY_COUNTDOWN, SIMPLE_SPACE_LOCOMOTOR, TARGETING, REVEAL, HIDE_WHEN_FOGGED, UNIT_AI, ASTEROID_FIELD_DAMAGE, DAMAGE_TRACKING, ION_STUN_EFFECT, NEBULA </SpaceBehavior>
+		<Population_Value>3</Population_Value>
+		<Tactical_Build_Prerequisites>  </Tactical_Build_Prerequisites>
+		<Tactical_Bribe_Cost>2800</Tactical_Bribe_Cost>
+		
+		<SFXEvent_Build_Started>EHD_Build_Vehicle</SFXEvent_Build_Started>
+		<SFXEvent_Build_Cancelled>EHD_Unit_Canceled</SFXEvent_Build_Cancelled>
+		<SFXEvent_Build_Complete>Unit_Complete_Richard</SFXEvent_Build_Complete>
+		<SFXEvent_Ambient_Loop>Unit_Acclamator_Moving_Engine_Loop</SFXEvent_Ambient_Loop>
+		<SFXEvent_Select>Unit_Select_Richard</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Richard</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Move_Richard</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_Richard</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_Richard</SFXEvent_Guard>
+		<SFXEvent_Stop></SFXEvent_Stop>
+		<SFXEvent_Barrage>Unit_Barrage_Richard</SFXEvent_Barrage>
+
+         <!-- Non-Hero unit abilities description -->
+		<Unit_Abilities_Data SubObjectList="Yes">
+			<!-- Primary ability -->
+			<Unit_Ability>
+				<Type>power_to_weapons</Type>
+				<Expiration_Seconds>20</Expiration_Seconds>
+				<Mod_Multiplier>WEAPON_DELAY_MULTIPLIER,	0.5f</Mod_Multiplier>
+				<Mod_Multiplier>SHIELD_REGEN_MULTIPLIER,	-3f</Mod_Multiplier>
+				<Mod_Multiplier>ENERGY_REGEN_MULTIPLIER,	1.0f</Mod_Multiplier>
+				<Mod_Multiplier>SPEED_MULTIPLIER,		0.5f</Mod_Multiplier>
+				<Recharge_Seconds>60</Recharge_Seconds>
+				
+				<SFXEvent_GUI_Unit_Ability_Activated>Unit_Barrage_Acclamator</SFXEvent_GUI_Unit_Ability_Activated>
+			</Unit_Ability>
+			
+		</Unit_Abilities_Data>
+		
+	</SpaceUnit>
+
+</Template>

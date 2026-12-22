@@ -191,7 +191,7 @@
 		<Damage>20</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
 		
-		<Affiliation>Underworld</Affiliation>
+		<Affiliation>Underworld, Independant</Affiliation>
 		<Build_Cost_Credits>3500</Build_Cost_Credits>
 		<Build_Time_Seconds>20</Build_Time_Seconds>
 		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>

@@ -1,0 +1,21 @@
+<?xml version="1.0"?>
+<!-- High Admiral Teradoc's flagship: named hero version of the Crimson Command Victory Star Destroyer -->
+<Teradoc>
+
+	<SpaceUnit Name="Teradoc_13X">
+		<Variant_Of_Existing_Type>Victory_Destroyer_Crimson_Command</Variant_Of_Existing_Type>
+		<Tactical_Build_Prerequisites>Research_Clearance_L3</Tactical_Build_Prerequisites><!-- R3D2FoCA 2026-12-04: skirmish research station; starbase level gate -->
+		<Build_Limit_Current_Per_Player>1</Build_Limit_Current_Per_Player><!-- one per player in skirmish -->
+
+		<Icon_Name>I_BUTTON_TERADOC.TGA</Icon_Name>
+
+		<Text_ID>TEXT_HERO_13X</Text_ID>
+		<Encyclopedia_Text>TEXT_TOOLTIP_TERADOC TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_FIGHTER_SQUADRON_2_6</Encyclopedia_Text>
+
+		<Affiliation>Maldrood</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Is_Named_Hero>Yes</Is_Named_Hero>
+
+	</SpaceUnit>
+
+</Teradoc>

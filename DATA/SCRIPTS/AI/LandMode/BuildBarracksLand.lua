@@ -49,7 +49,7 @@ function Definitions()
 	TaskForce = {
 	{
 		"MainForce"
-		,"UC_E_Ground_Barracks | UC_R_Ground_Barracks = 1"
+		,"UC_E_Ground_Barracks | UC_R_Ground_Barracks | UC_Warlord_Barracks = 1"
 	}
 	}
 	AllowFreeStoreUnits = false

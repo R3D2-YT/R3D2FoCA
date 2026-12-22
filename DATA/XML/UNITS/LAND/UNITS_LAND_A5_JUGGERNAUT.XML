@@ -173,7 +173,7 @@
 		<Damage>60</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
 		
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Build_Cost_Credits>650</Build_Cost_Credits>
 		<Build_Time_Seconds>50</Build_Time_Seconds>
 		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>

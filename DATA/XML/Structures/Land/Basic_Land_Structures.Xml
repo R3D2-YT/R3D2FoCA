@@ -5,21 +5,92 @@
 
         <Variant_Of_Existing_Type>Empire_Ground_Mining_Facility</Variant_Of_Existing_Type>
 
-        <Affiliation>ZeroCommand, Pentastar</Affiliation>
+        <Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
     </SpecialStructure>
 
 	<SpecialStructure Name="Warlord_Barracks">
 
         <Variant_Of_Existing_Type>E_Ground_Barracks</Variant_Of_Existing_Type>
 
-        <Affiliation>ZeroCommand, Pentastar</Affiliation>
+        <Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
+    
+		<Tactical_Buildable_Objects_Multiplayer>
+			ZeroCommand,
+				Imperial_Army_Trooper_Squad,
+				Imperial_Stormtrooper_Squad,
+				Imperial_Light_Scout_Squad,
+				EL_Increased_Mobility_Upgrade,
+				EL_Weatherproof_Upgrade,
+			Pentastar,
+				Imperial_Army_Trooper_Squad,
+				Imperial_Light_Scout_Squad,
+				EL_Increased_Mobility_Upgrade,
+				EL_Weatherproof_Upgrade,
+			Zsinj,
+				Imperial_Army_Trooper_Squad,
+				Imperial_Light_Scout_Squad,
+				EL_Increased_Mobility_Upgrade,
+				EL_Weatherproof_Upgrade,
+			Maldrood,
+				Imperial_Army_Trooper_Squad,
+				Imperial_Light_Scout_Squad,
+				EL_Increased_Mobility_Upgrade,
+				EL_Weatherproof_Upgrade,
+			Eriadu,
+				Imperial_Army_Trooper_Squad,
+				Imperial_Light_Scout_Squad,
+				DarkTrooper_P1_Company,
+				DarkTrooper_P2_Company,
+				DarkTrooper_P3_Company,
+				EL_Increased_Mobility_Upgrade,
+				EL_Weatherproof_Upgrade,
+		</Tactical_Buildable_Objects_Multiplayer>
     </SpecialStructure>
 
 	<SpecialStructure Name="Warlord_Light_Vehicle_Factory">
 
         <Variant_Of_Existing_Type>E_Ground_Light_Vehicle_Factory</Variant_Of_Existing_Type>
 
-        <Affiliation>ZeroCommand, Pentastar</Affiliation>
+        <Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
+    
+		<Tactical_Buildable_Objects_Multiplayer>
+			ZeroCommand,
+				Imperial_Anti_Infantry_Brigade,
+				Imperial_Heavy_Scout_Squad,
+				EL_Light_Reflective_Armor_L1_Upgrade,
+				EL_Light_Reflective_Armor_L2_Upgrade,
+				EL_Enhanced_Reactors_L1_Upgrade,
+				EL_Enhanced_Reactors_L2_Upgrade,
+			Pentastar,
+				Imperial_Anti_Infantry_Brigade,
+				Imperial_Heavy_Scout_Squad,
+				Imperial_Anti_Aircraft_Company,
+				EL_Light_Reflective_Armor_L1_Upgrade,
+				EL_Light_Reflective_Armor_L2_Upgrade,
+				EL_Enhanced_Reactors_L1_Upgrade,
+				EL_Enhanced_Reactors_L2_Upgrade,
+			Zsinj,
+				Imperial_Heavy_Scout_Squad,
+				Imperial_Anti_Aircraft_Company,
+				EL_Light_Reflective_Armor_L1_Upgrade,
+				EL_Light_Reflective_Armor_L2_Upgrade,
+				EL_Enhanced_Reactors_L1_Upgrade,
+				EL_Enhanced_Reactors_L2_Upgrade,
+			Maldrood,
+				Imperial_Anti_Infantry_Brigade,
+				Imperial_Anti_Aircraft_Company,
+				EL_Light_Reflective_Armor_L1_Upgrade,
+				EL_Light_Reflective_Armor_L2_Upgrade,
+				EL_Enhanced_Reactors_L1_Upgrade,
+				EL_Enhanced_Reactors_L2_Upgrade,
+			Eriadu,
+				Imperial_Heavy_Scout_Squad,
+				Imperial_Anti_Aircraft_Company,
+				EL_Light_Reflective_Armor_L1_Upgrade,
+				EL_Light_Reflective_Armor_L2_Upgrade,
+				EL_Enhanced_Reactors_L1_Upgrade,
+				EL_Enhanced_Reactors_L2_Upgrade,
+		</Tactical_Buildable_Objects_Multiplayer>
     </SpecialStructure>
 
 	<SpecialStructure Name="Warlord_Heavy_Vehicle_Factory">
@@ -27,7 +98,58 @@
         <Variant_Of_Existing_Type>E_Ground_Heavy_Vehicle_Factory</Variant_Of_Existing_Type>
 		<Required_Special_Structures>Warlord_Light_Vehicle_Factory</Required_Special_Structures>
 
-        <Affiliation>ZeroCommand, Pentastar</Affiliation>
+        <Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
+    
+		<Tactical_Buildable_Objects_Multiplayer>
+			ZeroCommand,
+				TIE_Tank_Company,
+				Imperial_Artillery_Corp,
+				Imperial_Heavy_Assault_Company,
+				AT_AP_Company,
+				EL_Heavy_Reflective_Armor_L1_Upgrade,
+				EL_Heavy_Reflective_Armor_L2_Upgrade,
+				EL_Improved_ATAT_Reactors_L1_Upgrade,
+				EL_Improved_ATAT_Reactors_L2_Upgrade,
+			Pentastar,
+				Imperial_Armor_Group,
+				Imperial_Artillery_Corp,
+				Imperial_Heavy_Assault_Company,
+				A5_Juggernaut_Company_Pentastar,
+				Lancet_Air_Wing_Pentastar,
+				EL_Heavy_Reflective_Armor_L1_Upgrade,
+				EL_Heavy_Reflective_Armor_L2_Upgrade,
+				EL_Improved_ATAT_Reactors_L1_Upgrade,
+				EL_Improved_ATAT_Reactors_L2_Upgrade,
+			Zsinj,
+				TIE_Tank_Company,
+				A4_Juggernaut_Company,
+				Imperial_Artillery_Corp,
+				Imperial_Heavy_Assault_Company,
+				EL_Heavy_Reflective_Armor_L1_Upgrade,
+				EL_Heavy_Reflective_Armor_L2_Upgrade,
+				EL_Improved_ATAT_Reactors_L1_Upgrade,
+				EL_Improved_ATAT_Reactors_L2_Upgrade,
+			Maldrood,
+				Imperial_Armor_Group,
+				TIE_Tank_Company,
+				Imperial_Artillery_Corp,
+				Imperial_Heavy_Assault_Company,
+				Lancet_Air_Wing_Maldrood,
+				EL_Heavy_Reflective_Armor_L1_Upgrade,
+				EL_Heavy_Reflective_Armor_L2_Upgrade,
+				EL_Improved_ATAT_Reactors_L1_Upgrade,
+				EL_Improved_ATAT_Reactors_L2_Upgrade,
+			Eriadu,
+				Imperial_Armor_Group,
+				TIE_Tank_Company,
+				Imperial_Artillery_Corp,
+				Imperial_Heavy_Assault_Company,
+				AT_AP_Company,
+				EL_Heavy_Reflective_Armor_L1_Upgrade,
+				EL_Heavy_Reflective_Armor_L2_Upgrade,
+				EL_Improved_ATAT_Reactors_L1_Upgrade,
+				EL_Improved_ATAT_Reactors_L2_Upgrade,
+		</Tactical_Buildable_Objects_Multiplayer>
     </SpecialStructure>
 
 	<SpecialStructure Name="Warlord_Advanced_Vehicle_Factory">
@@ -35,7 +157,125 @@
         <Variant_Of_Existing_Type>E_Ground_Advanced_Vehicle_Factory</Variant_Of_Existing_Type>
 		<Required_Special_Structures>Warlord_Heavy_Vehicle_Factory</Required_Special_Structures>
 
-        <Affiliation>ZeroCommand, Pentastar</Affiliation>
+        <Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
     </SpecialStructure>
+
+	<!-- Warlord ground skirmish (2026-12-03) -->
+
+	<SpecialStructure Name="Warlord_Command_Center">
+		<Variant_Of_Existing_Type>Imperial_Command_Center</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Tactical_Buildable_Objects_Multiplayer>
+			ZeroCommand,
+				EC_Level_Two_Tech_Upgrade,
+				EC_Level_Three_Tech_Upgrade,
+			Pentastar,
+				EC_Level_Two_Tech_Upgrade,
+				EC_Level_Three_Tech_Upgrade,
+			Zsinj,
+				EC_Level_Two_Tech_Upgrade,
+				EC_Level_Three_Tech_Upgrade,
+			Maldrood,
+				EC_Level_Two_Tech_Upgrade,
+				EC_Level_Three_Tech_Upgrade,
+			Eriadu,
+				EC_Level_Two_Tech_Upgrade,
+				EC_Level_Three_Tech_Upgrade,
+		</Tactical_Buildable_Objects_Multiplayer>
+	</SpecialStructure>
+
+	<SpecialStructure Name="Warlord_Research_Facility">
+		<Variant_Of_Existing_Type>E_Ground_Research_Facility</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Tactical_Buildable_Objects_Multiplayer>
+			ZeroCommand,
+				EL_Bombing_Run_Use_Upgrade,
+				EL_Reinforced_Structures_Upgrade,
+				EL_Enhanced_Turret_Firepower_L1_Upgrade,
+				EL_Enhanced_Turret_Firepower_L2_Upgrade,
+			Pentastar,
+				EL_Bombing_Run_Use_Upgrade,
+				EL_Reinforced_Structures_Upgrade,
+				EL_Enhanced_Turret_Firepower_L1_Upgrade,
+				EL_Enhanced_Turret_Firepower_L2_Upgrade,
+			Zsinj,
+				EL_Bombing_Run_Use_Upgrade,
+				EL_Reinforced_Structures_Upgrade,
+				EL_Enhanced_Turret_Firepower_L1_Upgrade,
+				EL_Enhanced_Turret_Firepower_L2_Upgrade,
+			Maldrood,
+				EL_Bombing_Run_Use_Upgrade,
+				EL_Reinforced_Structures_Upgrade,
+				EL_Enhanced_Turret_Firepower_L1_Upgrade,
+				EL_Enhanced_Turret_Firepower_L2_Upgrade,
+			Eriadu,
+				EL_Bombing_Run_Use_Upgrade,
+				EL_Reinforced_Structures_Upgrade,
+				EL_Enhanced_Turret_Firepower_L1_Upgrade,
+				EL_Enhanced_Turret_Firepower_L2_Upgrade,
+		</Tactical_Buildable_Objects_Multiplayer>
+	</SpecialStructure>
+
+	<SpecialStructure Name="Communications_Array_Warlord">
+		<Variant_Of_Existing_Type>Communications_Array_E</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
+		<Tech_Level>99</Tech_Level>
+	</SpecialStructure>
+
+	<SpecialStructure Name="Power_Generator_Warlord">
+		<Variant_Of_Existing_Type>Power_Generator_E_Multiplayer</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
+		<Tech_Level>99</Tech_Level>
+	</SpecialStructure>
+
+	<SpecialStructure Name="Warlord_Ground_Base_Shield">
+		<Variant_Of_Existing_Type>E_Ground_Base_Shield</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Tactical_Buildable_Objects_Multiplayer>
+			ZeroCommand,
+				EL_Enhanced_Base_Shield_Upgrade,
+			Pentastar,
+				EL_Enhanced_Base_Shield_Upgrade,
+			Zsinj,
+				EL_Enhanced_Base_Shield_Upgrade,
+			Maldrood,
+				EL_Enhanced_Base_Shield_Upgrade,
+			Eriadu,
+				EL_Enhanced_Base_Shield_Upgrade,
+		</Tactical_Buildable_Objects_Multiplayer>
+	</SpecialStructure>
+
+	<SpecialStructure Name="Warlord_Ground_Base_Shield_Small">
+		<Variant_Of_Existing_Type>E_Ground_Base_Shield_Small</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Tactical_Buildable_Objects_Multiplayer>
+			ZeroCommand,
+				EL_Enhanced_Base_Shield_Upgrade,
+			Pentastar,
+				EL_Enhanced_Base_Shield_Upgrade,
+			Zsinj,
+				EL_Enhanced_Base_Shield_Upgrade,
+			Maldrood,
+				EL_Enhanced_Base_Shield_Upgrade,
+			Eriadu,
+				EL_Enhanced_Base_Shield_Upgrade,
+		</Tactical_Buildable_Objects_Multiplayer>
+	</SpecialStructure>
+
+	<SpecialStructure Name="Warlord_Ground_Turbolaser_Tower">
+		<Variant_Of_Existing_Type>E_Ground_Turbolaser_Tower</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
+		<Tech_Level>99</Tech_Level>
+	</SpecialStructure>
+
+	<SpecialStructure Name="Garrison_Bunker_Warlord">
+		<Variant_Of_Existing_Type>Garrison_Bunker_Empire</Variant_Of_Existing_Type>
+		<Affiliation>ZeroCommand, Pentastar, Zsinj, Maldrood, Eriadu</Affiliation>
+		<Tech_Level>99</Tech_Level>
+	</SpecialStructure>
 
 </Corporations>

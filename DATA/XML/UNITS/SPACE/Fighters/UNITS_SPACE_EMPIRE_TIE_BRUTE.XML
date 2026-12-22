@@ -160,7 +160,7 @@
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_FIGHTER </Encyclopedia_Unit_Class>
 		<Encyclopedia_Good_Against> Starviper_Fighter X-wing </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Corellian_Corvette Crusader_Gunship Buzz_Droids </Encyclopedia_Vulnerable_To>
-		<Icon_Name>i_button_EV_TIE_Fighter.tga</Icon_Name>
+		<Icon_Name>i_button_tie_brute.tga</Icon_Name>
 		
 		<GUI_Row> 1 </GUI_Row>
 		<Is_Dummy>Yes</Is_Dummy>
@@ -169,12 +169,12 @@
 		<Is_Bomber>no</Is_Bomber>
 		<Autoresolve_Health>300</Autoresolve_Health>
 		<Damage>25</Damage>
-		<Affiliation>ZeroCommand</Affiliation>
+		<Affiliation>ZeroCommand, Independant</Affiliation>
 		<Political_Control>0</Political_Control>
-		<Build_Cost_Credits>375</Build_Cost_Credits>
+		<Build_Cost_Credits>535</Build_Cost_Credits>
 		<Build_Time_Seconds>15</Build_Time_Seconds>
 		<Build_Tab_Space_Units>No</Build_Tab_Space_Units>
-		<Tech_Level>4</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline />
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Special_Structures />
@@ -217,7 +217,7 @@
 		</Unit_Abilities_Data>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>550</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>785</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>15</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>

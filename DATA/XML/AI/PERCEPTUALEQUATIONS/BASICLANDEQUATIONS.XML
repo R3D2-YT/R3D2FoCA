@@ -159,22 +159,22 @@
 															Parameter_Type = "Underworld_Mass_Driver_Turret",
 															Parameter_Type = "Underworld_Torpedo_Turret"})
 			+
-			(10 * Variable_Target.Type.IsType { Parameter_Type = "E_Ground_Base_Shield",
+			(10 * Variable_Target.Type.IsType { Parameter_Type = "E_Ground_Base_Shield", Parameter_Type = "Warlord_Ground_Base_Shield",
 												Parameter_Type = "R_Ground_Base_Shield",
-												Parameter_Type = "Power_Generator_E",
+												Parameter_Type = "Power_Generator_E", Parameter_Type = "Power_Generator_Warlord",
 												Parameter_Type = "Power_Generator_R"})
 			+
-			(20 * Variable_Target.Type.IsType { Parameter_Type = "Empire_Mineral_Processor"
+			(20 * Variable_Target.Type.IsType { Parameter_Type = "Empire_Mineral_Processor", Parameter_Type = "Warlord_Mineral_Processor"
 												,Parameter_Type = "Rebel_Mineral_Processor"
 												,Parameter_Type = "Underworld_Mineral_Processor"
-												,Parameter_Type = "Skirmish_Ground_Mining_Facility_E"
+												,Parameter_Type = "Skirmish_Ground_Mining_Facility_E", Parameter_Type = "Skirmish_Ground_Mining_Facility_Warlord"
 												,Parameter_Type = "Skirmish_Ground_Mining_Facility_R"
 												,Parameter_Type = "Skirmish_Ground_Mining_Facility_U" })
 			+
 			(15.0 * (1 - Variable_Target.Location.EnemyForce))
 		)
 		*
-		(1 - (Variable_Target.Type.IsType {	Parameter_Type = "E_Ground_Turbolaser_Tower",
+		(1 - (Variable_Target.Type.IsType {	Parameter_Type = "E_Ground_Turbolaser_Tower", Parameter_Type = "Warlord_Ground_Turbolaser_Tower",
 											Parameter_Type = "R_Ground_Turbolaser_Tower"}))
 		*
 		(1.0 - Function_May_Lose_Land_Control_Game.Evaluate)
@@ -191,7 +191,7 @@
 		*
 		(1 - Variable_Target.Location.EnemyForce)
 		*
-		(Variable_Target.Type.IsType {	Parameter_Type = "E_Ground_Turbolaser_Tower",
+		(Variable_Target.Type.IsType {	Parameter_Type = "E_Ground_Turbolaser_Tower", Parameter_Type = "Warlord_Ground_Turbolaser_Tower",
 										Parameter_Type = "R_Ground_Turbolaser_Tower"})
 		*
 		50
@@ -401,7 +401,7 @@
 	<Need_AntiVehicle_Turret>
 		Variable_Target.Type.IsType {Parameter_Type = "Skirmish_Build_Pad"
 										,Parameter_Type = "Rebel_Build_Pad" 
-										,Parameter_Type = "Empire_Build_Pad"
+										,Parameter_Type = "Empire_Build_Pad", Parameter_Type = "Warlord_Build_Pad"
 										,Parameter_Type = "Underworld_Build_Pad"
 										,Parameter_Type = "Rebel_Build_Pad_Offensive"
 										,Parameter_Type = "Empire_Build_Pad_Offensive"		
@@ -450,7 +450,7 @@
 	<Need_AntiAir_Turret>
 		Variable_Target.Type.IsType {Parameter_Type = "Skirmish_Build_Pad"
 										,Parameter_Type = "Rebel_Build_Pad" 
-										,Parameter_Type = "Empire_Build_Pad"
+										,Parameter_Type = "Empire_Build_Pad", Parameter_Type = "Warlord_Build_Pad"
 										,Parameter_Type = "Underworld_Build_Pad"
 										,Parameter_Type = "Rebel_Build_Pad_Offensive"
 										,Parameter_Type = "Empire_Build_Pad_Offensive"		
@@ -551,7 +551,7 @@
 	<Need_Bacta_Tank>
 		Variable_Target.Type.IsType {Parameter_Type = "Skirmish_Build_Pad"
 												,Parameter_Type = "Rebel_Build_Pad" 
-												,Parameter_Type = "Empire_Build_Pad"
+												,Parameter_Type = "Empire_Build_Pad", Parameter_Type = "Warlord_Build_Pad"
 												,Parameter_Type = "Underworld_Build_Pad"
 												,Parameter_Type = "Rebel_Build_Pad_Defensive"
 												,Parameter_Type = "Empire_Build_Pad_Defensive"		
@@ -628,7 +628,7 @@
 	<Need_Repair_Bay>
 		Variable_Target.Type.IsType {Parameter_Type = "Skirmish_Build_Pad"
 												,Parameter_Type = "Rebel_Build_Pad" 
-												,Parameter_Type = "Empire_Build_Pad"
+												,Parameter_Type = "Empire_Build_Pad", Parameter_Type = "Warlord_Build_Pad"
 												,Parameter_Type = "Underworld_Build_Pad"
 												,Parameter_Type = "Rebel_Build_Pad_Defensive"
 												,Parameter_Type = "Empire_Build_Pad_Defensive"		
@@ -840,10 +840,10 @@
 	</Need_To_Secure_Contestable_Escorted_Land>
 
 	<Number_Resource_Structures_Land>
-		Variable_Self.TacticalBuiltStructureCount{Parameter_Type = "Empire_Mineral_Processor"
+		Variable_Self.TacticalBuiltStructureCount{Parameter_Type = "Empire_Mineral_Processor", Parameter_Type = "Warlord_Mineral_Processor"
 													,Parameter_Type = "Rebel_Mineral_Processor"
 													,Parameter_Type = "Underworld_Mineral_Processor"
-													,Parameter_Type = "Skirmish_Ground_Mining_Facility_E"
+													,Parameter_Type = "Skirmish_Ground_Mining_Facility_E", Parameter_Type = "Skirmish_Ground_Mining_Facility_Warlord"
 													,Parameter_Type = "Skirmish_Ground_Mining_Facility_R"
 													,Parameter_Type = "Skirmish_Ground_Mining_Facility_U" }
 	</Number_Resource_Structures_Land>
@@ -1131,7 +1131,7 @@
 				*
 				(1 - Function_Is_Saving_For_Refineries_Land.Evaluate)
 				*
-				(Variable_Self.HasUnit {Parameter_Type = "Imperial_Command_Center", 
+				(Variable_Self.HasUnit {Parameter_Type = "Imperial_Command_Center", Parameter_Type = "Warlord_Command_Center", 
 										Parameter_Type = "Rebel_Command_Center",
 										Parameter_Type = "U_Ground_Palace"} == 0.0)
 				*

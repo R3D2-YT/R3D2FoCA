@@ -3,10 +3,10 @@
 
 	<GroundVehicle Name="A4_Juggernaut">
 		<LOD_Bias>0.5</LOD_Bias>
-		<Text_ID>TEXT_UNIT_JUGGERNAUT</Text_ID>
+		<Text_ID>TEXT_UNIT_A4_JUGGERNAUT</Text_ID>
 		<Encyclopedia_Good_Against> MAL_Rocket_Vehicle MPTL Plex_Soldier </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> T4B_Tank MZ8_Pulse_Cannon_Tank </Encyclopedia_Vulnerable_To>
-  		<Encyclopedia_Text>TEXT_TOOLTIP_JUGGERNAUT</Encyclopedia_Text>
+  		<Encyclopedia_Text>TEXT_TOOLTIP_A4_JUGGERNAUT</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_TRANSPORT</Encyclopedia_Unit_Class>
 		<Icon_Name>i_button_a4_juggernaut.tga</Icon_Name>
 	
@@ -168,7 +168,7 @@
 		<Damage>60</Damage>
 		<Autoresolve_Health>100</Autoresolve_Health>
 		
-		<Affiliation>Underworld</Affiliation>
+		<Affiliation>Underworld, Zsinj, Independant</Affiliation>
 		<Build_Cost_Credits>350</Build_Cost_Credits>
 		<Build_Time_Seconds>25</Build_Time_Seconds>
 		<Build_Time_Reduced_By_Multiple_Factories> Yes </Build_Time_Reduced_By_Multiple_Factories>
@@ -176,11 +176,11 @@
 		<Build_Initially_Locked>No</Build_Initially_Locked>
 		<Build_Can_Be_Unlocked_By_Slicer>No</Build_Can_Be_Unlocked_By_Slicer>
 		<Slice_Cost_Credits>1400</Slice_Cost_Credits>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>1</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>0</Required_Star_Base_Level>
-		<Required_Special_Structures>U_Ground_Vehicle_Factory</Required_Special_Structures>
+		<Required_Special_Structures>U_Ground_Vehicle_Factory | Warlord_Heavy_Vehicle_Factory</Required_Special_Structures>
 		<Required_Planets />
 		
 		<Behavior>DUMMY_GROUND_COMPANY</Behavior>

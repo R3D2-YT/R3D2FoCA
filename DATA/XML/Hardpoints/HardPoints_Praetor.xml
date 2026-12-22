@@ -1,0 +1,1552 @@
+<?xml version="1.0"?>
+<HardPoints>
+
+<!-- Praetor Mk II Battlecruiser (Praetor_MarkII_Battlecruiser.ALO, 151 bones).
+     Generated from the model's bones: each QTL cluster of 3 = one turbolaser battery, DIC bones grouped by 3 nearest
+     (per hull quadrant) = one ion battery, each Con_Mil pair = one concussion missile launcher.
+     Fire_Bone_A/B are two real bones of the cluster; the attachment is the middle bone.
+     The model has no shield-generator, hangar or engine bones, so those subsystems are not targetable.
+     QTL_16/QTL_35/QTL_36 sit exactly on another bone and are unused. Weapon stats copy the ISD's hardpoints, except Fire_Pulse_Count = 2 on every weapon (user: every gun fires,
+     short 2-shot bursts rather than a continuous wave; 1 pulse left it weaker than an ISD).
+     Fighter bay is attached to Root (hull centre) - the model has no hangar bone, and squadrons don't spawn without a bay. -->
+
+	<!-- QTL_01, QTL_02, QTL_03 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_01">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_02</Attachment_Bone>
+			<Collision_Mesh>QTL_02</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_01</Fire_Bone_A>
+			<Fire_Bone_B>QTL_03</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_04, QTL_05, QTL_06 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_02">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_05</Attachment_Bone>
+			<Collision_Mesh>QTL_05</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_04</Fire_Bone_A>
+			<Fire_Bone_B>QTL_06</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_07, QTL_08, QTL_09 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_03">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_08</Attachment_Bone>
+			<Collision_Mesh>QTL_08</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_07</Fire_Bone_A>
+			<Fire_Bone_B>QTL_09</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_10, QTL_11, QTL_12 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_04">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_11</Attachment_Bone>
+			<Collision_Mesh>QTL_11</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_10</Fire_Bone_A>
+			<Fire_Bone_B>QTL_12</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_13, QTL_14, QTL_15 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_05">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_14</Attachment_Bone>
+			<Collision_Mesh>QTL_14</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_13</Fire_Bone_A>
+			<Fire_Bone_B>QTL_15</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_17, QTL_18, QTL_19 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_06">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_18</Attachment_Bone>
+			<Collision_Mesh>QTL_18</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_17</Fire_Bone_A>
+			<Fire_Bone_B>QTL_19</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_20, QTL_21, QTL_22 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_07">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_21</Attachment_Bone>
+			<Collision_Mesh>QTL_21</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_20</Fire_Bone_A>
+			<Fire_Bone_B>QTL_22</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_23, QTL_24, QTL_25 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_08">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_24</Attachment_Bone>
+			<Collision_Mesh>QTL_24</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_23</Fire_Bone_A>
+			<Fire_Bone_B>QTL_25</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_26, QTL_27, QTL_28 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_09">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_27</Attachment_Bone>
+			<Collision_Mesh>QTL_27</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_26</Fire_Bone_A>
+			<Fire_Bone_B>QTL_28</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_29, QTL_30, QTL_31 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_10">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_30</Attachment_Bone>
+			<Collision_Mesh>QTL_30</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_29</Fire_Bone_A>
+			<Fire_Bone_B>QTL_31</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_32, QTL_33, QTL_34 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_11">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_33</Attachment_Bone>
+			<Collision_Mesh>QTL_33</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_32</Fire_Bone_A>
+			<Fire_Bone_B>QTL_34</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_37, QTL_70, QTL_38 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_12">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_70</Attachment_Bone>
+			<Collision_Mesh>QTL_70</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_37</Fire_Bone_A>
+			<Fire_Bone_B>QTL_38</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_39, QTL_40, QTL_41 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_13">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_40</Attachment_Bone>
+			<Collision_Mesh>QTL_40</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_39</Fire_Bone_A>
+			<Fire_Bone_B>QTL_41</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_42, QTL_43, QTL_44 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_14">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_43</Attachment_Bone>
+			<Collision_Mesh>QTL_43</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_42</Fire_Bone_A>
+			<Fire_Bone_B>QTL_44</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_45, QTL_46, QTL_47 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_15">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_46</Attachment_Bone>
+			<Collision_Mesh>QTL_46</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_45</Fire_Bone_A>
+			<Fire_Bone_B>QTL_47</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_48, QTL_49, QTL_50 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_16">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_49</Attachment_Bone>
+			<Collision_Mesh>QTL_49</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_48</Fire_Bone_A>
+			<Fire_Bone_B>QTL_50</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_51, QTL_52, QTL_53 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_17">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_52</Attachment_Bone>
+			<Collision_Mesh>QTL_52</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_51</Fire_Bone_A>
+			<Fire_Bone_B>QTL_53</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_55, QTL_56, QTL_57 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_18">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_56</Attachment_Bone>
+			<Collision_Mesh>QTL_56</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_55</Fire_Bone_A>
+			<Fire_Bone_B>QTL_57</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_58, QTL_59, QTL_60 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_19">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_59</Attachment_Bone>
+			<Collision_Mesh>QTL_59</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_58</Fire_Bone_A>
+			<Fire_Bone_B>QTL_60</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_61, QTL_62, QTL_63 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_20">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_62</Attachment_Bone>
+			<Collision_Mesh>QTL_62</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_61</Fire_Bone_A>
+			<Fire_Bone_B>QTL_63</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_64, QTL_65, QTL_66 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_21">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_65</Attachment_Bone>
+			<Collision_Mesh>QTL_65</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_64</Fire_Bone_A>
+			<Fire_Bone_B>QTL_66</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- QTL_67, QTL_68, QTL_69 -->
+	<HardPoint Name="HP_Praetor_Turbolaser_22">
+			<Type> HARD_POINT_WEAPON_LASER </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_TURBOLASER</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Turbo_Laser_Death</Death_Explosion_SFXEvent>
+			<Damage_Type> Damage_Star_Destroyer </Damage_Type>
+			<Attachment_Bone>QTL_68</Attachment_Bone>
+			<Collision_Mesh>QTL_68</Collision_Mesh>
+			<Damage_Decal>HP_F-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>QTL_67</Fire_Bone_A>
+			<Fire_Bone_B>QTL_69</Fire_Bone_B>
+			<Fire_Cone_Width>160</Fire_Cone_Width>
+			<Fire_Cone_Height>130.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Turbolaser_Green</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Turbo_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 3.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 5.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_01, DIC_10, DIC_04 -->
+	<HardPoint Name="HP_Praetor_Ion_01">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_10</Attachment_Bone>
+			<Collision_Mesh>DIC_10</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_01</Fire_Bone_A>
+			<Fire_Bone_B>DIC_04</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_02, DIC_03, DIC_05 -->
+	<HardPoint Name="HP_Praetor_Ion_02">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_03</Attachment_Bone>
+			<Collision_Mesh>DIC_03</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_02</Fire_Bone_A>
+			<Fire_Bone_B>DIC_05</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_06, DIC_07, DIC_08 -->
+	<HardPoint Name="HP_Praetor_Ion_03">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_07</Attachment_Bone>
+			<Collision_Mesh>DIC_07</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_06</Fire_Bone_A>
+			<Fire_Bone_B>DIC_08</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_09, DIC_30, DIC_15 -->
+	<HardPoint Name="HP_Praetor_Ion_04">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_30</Attachment_Bone>
+			<Collision_Mesh>DIC_30</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_09</Fire_Bone_A>
+			<Fire_Bone_B>DIC_15</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_11, DIC_12, DIC_13 -->
+	<HardPoint Name="HP_Praetor_Ion_05">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_12</Attachment_Bone>
+			<Collision_Mesh>DIC_12</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_11</Fire_Bone_A>
+			<Fire_Bone_B>DIC_13</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_14 -->
+	<HardPoint Name="HP_Praetor_Ion_06">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_14</Attachment_Bone>
+			<Collision_Mesh>DIC_14</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_14</Fire_Bone_A>
+			<Fire_Bone_B>DIC_14</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_47, DIC_56, DIC_50 -->
+	<HardPoint Name="HP_Praetor_Ion_07">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_56</Attachment_Bone>
+			<Collision_Mesh>DIC_56</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_47</Fire_Bone_A>
+			<Fire_Bone_B>DIC_50</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_48, DIC_49, DIC_51 -->
+	<HardPoint Name="HP_Praetor_Ion_08">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_49</Attachment_Bone>
+			<Collision_Mesh>DIC_49</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_48</Fire_Bone_A>
+			<Fire_Bone_B>DIC_51</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_52, DIC_53, DIC_54 -->
+	<HardPoint Name="HP_Praetor_Ion_09">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_53</Attachment_Bone>
+			<Collision_Mesh>DIC_53</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_52</Fire_Bone_A>
+			<Fire_Bone_B>DIC_54</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_55, DIC_57, DIC_58 -->
+	<HardPoint Name="HP_Praetor_Ion_10">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_57</Attachment_Bone>
+			<Collision_Mesh>DIC_57</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_55</Fire_Bone_A>
+			<Fire_Bone_B>DIC_58</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_59, DIC_60 -->
+	<HardPoint Name="HP_Praetor_Ion_11">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_59</Attachment_Bone>
+			<Collision_Mesh>DIC_59</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_59</Fire_Bone_A>
+			<Fire_Bone_B>DIC_60</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_31, DIC_40, DIC_34 -->
+	<HardPoint Name="HP_Praetor_Ion_12">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_40</Attachment_Bone>
+			<Collision_Mesh>DIC_40</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_31</Fire_Bone_A>
+			<Fire_Bone_B>DIC_34</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_32, DIC_33, DIC_35 -->
+	<HardPoint Name="HP_Praetor_Ion_13">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_33</Attachment_Bone>
+			<Collision_Mesh>DIC_33</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_32</Fire_Bone_A>
+			<Fire_Bone_B>DIC_35</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_36, DIC_37, DIC_38 -->
+	<HardPoint Name="HP_Praetor_Ion_14">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_37</Attachment_Bone>
+			<Collision_Mesh>DIC_37</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_36</Fire_Bone_A>
+			<Fire_Bone_B>DIC_38</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_39, DIC_45, DIC_46 -->
+	<HardPoint Name="HP_Praetor_Ion_15">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_45</Attachment_Bone>
+			<Collision_Mesh>DIC_45</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_39</Fire_Bone_A>
+			<Fire_Bone_B>DIC_46</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_41, DIC_42, DIC_43 -->
+	<HardPoint Name="HP_Praetor_Ion_16">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_42</Attachment_Bone>
+			<Collision_Mesh>DIC_42</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_41</Fire_Bone_A>
+			<Fire_Bone_B>DIC_43</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_44 -->
+	<HardPoint Name="HP_Praetor_Ion_17">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_44</Attachment_Bone>
+			<Collision_Mesh>DIC_44</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_44</Fire_Bone_A>
+			<Fire_Bone_B>DIC_44</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_16, DIC_25, DIC_19 -->
+	<HardPoint Name="HP_Praetor_Ion_18">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_25</Attachment_Bone>
+			<Collision_Mesh>DIC_25</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_16</Fire_Bone_A>
+			<Fire_Bone_B>DIC_19</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_17, DIC_18, DIC_20 -->
+	<HardPoint Name="HP_Praetor_Ion_19">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_18</Attachment_Bone>
+			<Collision_Mesh>DIC_18</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_17</Fire_Bone_A>
+			<Fire_Bone_B>DIC_20</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_21, DIC_22, DIC_23 -->
+	<HardPoint Name="HP_Praetor_Ion_20">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_22</Attachment_Bone>
+			<Collision_Mesh>DIC_22</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_21</Fire_Bone_A>
+			<Fire_Bone_B>DIC_23</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_24, DIC_26, DIC_27 -->
+	<HardPoint Name="HP_Praetor_Ion_21">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_26</Attachment_Bone>
+			<Collision_Mesh>DIC_26</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_24</Fire_Bone_A>
+			<Fire_Bone_B>DIC_27</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- DIC_28, DIC_29 -->
+	<HardPoint Name="HP_Praetor_Ion_22">
+			<Type> HARD_POINT_WEAPON_ION_CANNON </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_IONCANNON</Tooltip_Text>
+			<Health>350.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Ion_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>DIC_28</Attachment_Bone>
+			<Collision_Mesh>DIC_28</Collision_Mesh>
+			<Damage_Decal>HP_M-L_BLAST</Damage_Decal>
+			<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>DIC_28</Fire_Bone_A>
+			<Fire_Bone_B>DIC_29</Fire_Bone_B>
+			<Fire_Cone_Width>120.0</Fire_Cone_Width>
+			<Fire_Cone_Height>70.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Ion_Cannon_Large</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>3.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>4.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.2</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2000.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Ion_Fire</Fire_SFXEvent>
+			<Fire_Inaccuracy_Distance> Fighter, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Bomber, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Transport, 70.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Corvette, 15.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Frigate, 1.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Capital, 10.0 </Fire_Inaccuracy_Distance>
+			<Fire_Inaccuracy_Distance> Super, 1.0 </Fire_Inaccuracy_Distance>
+	</HardPoint>
+
+	<!-- Con_Mil_01, Con_Mil_02 -->
+	<HardPoint Name="HP_Praetor_Missile_01">
+			<Type> HARD_POINT_WEAPON_MISSILE </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_CONCUSSIONMISSILE</Tooltip_Text>
+			<Health>250.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Missile_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>Con_Mil_01</Attachment_Bone>
+			<Collision_Mesh>Con_Mil_01</Collision_Mesh>
+			<Damage_Decal>HP_F-C_BLAST</Damage_Decal>
+			<Damage_Particles>HP_F-C_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>Con_Mil_01</Fire_Bone_A>
+			<Fire_Bone_B>Con_Mil_02</Fire_Bone_B>
+			<Fire_Cone_Width>130</Fire_Cone_Width>
+			<Fire_Cone_Height>90.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Concussion_Missile</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>15.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>15.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.4</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2100.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
+	</HardPoint>
+
+	<!-- Con_Mil_03, Con_Mil_04 -->
+	<HardPoint Name="HP_Praetor_Missile_02">
+			<Type> HARD_POINT_WEAPON_MISSILE </Type>
+			<Is_Targetable>Yes</Is_Targetable>
+			<Is_Destroyable>Yes</Is_Destroyable>
+			<Tooltip_Text>TEXT_WEAPON_CONCUSSIONMISSILE</Tooltip_Text>
+			<Health>250.0</Health>
+			<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+			<Death_Explosion_SFXEvent>Unit_Hardpoint_Missile_Death</Death_Explosion_SFXEvent>
+			<Attachment_Bone>Con_Mil_03</Attachment_Bone>
+			<Collision_Mesh>Con_Mil_03</Collision_Mesh>
+			<Damage_Decal>HP_F-C_BLAST</Damage_Decal>
+			<Damage_Particles>HP_F-C_EMITDAMAGE</Damage_Particles>
+			<Fire_Bone_A>Con_Mil_03</Fire_Bone_A>
+			<Fire_Bone_B>Con_Mil_04</Fire_Bone_B>
+			<Fire_Cone_Width>130</Fire_Cone_Width>
+			<Fire_Cone_Height>90.0</Fire_Cone_Height>
+			<Fire_Projectile_Type>Proj_Ship_Concussion_Missile</Fire_Projectile_Type>
+			<Fire_Min_Recharge_Seconds>15.0</Fire_Min_Recharge_Seconds>
+			<Fire_Max_Recharge_Seconds>15.0</Fire_Max_Recharge_Seconds>
+			<Fire_Pulse_Count>2</Fire_Pulse_Count>
+			<Fire_Pulse_Delay_Seconds>0.4</Fire_Pulse_Delay_Seconds>
+			<Fire_Range_Distance>2100.0</Fire_Range_Distance>
+			<Fire_SFXEvent>Unit_Missile_Fire</Fire_SFXEvent>
+	</HardPoint>
+
+	<HardPoint Name="HP_Praetor_Fighter_Bay">
+		<Type> HARD_POINT_FIGHTER_BAY </Type>
+		<Is_Targetable>Yes</Is_Targetable>
+		<Is_Destroyable>Yes</Is_Destroyable>
+		<Attachment_Bone>Root</Attachment_Bone>
+		<Collision_Mesh>Root</Collision_Mesh>
+		<Tooltip_Text>TEXT_FIGHTER_BAY_HARDPOINT</Tooltip_Text>
+		<Health>250.0</Health>
+		<Damage_Particles>HP_M-L_EMITDAMAGE</Damage_Particles>
+		<Death_Explosion_Particles> Large_Explosion_Space_Empire </Death_Explosion_Particles>
+		<Death_Explosion_SFXEvent>Unit_Hardpoint_Bay_Death</Death_Explosion_SFXEvent>
+	</HardPoint>
+
+</HardPoints>

@@ -44,11 +44,11 @@
 		<Armor_Type> Armor_Vengeance </Armor_Type>
         <Shield_Armor_Type />
 
-		<Affiliation>Underworld</Affiliation>
-		<Build_Cost_Credits>2800</Build_Cost_Credits>
+		<Affiliation>Underworld, Independant</Affiliation>
+		<Build_Cost_Credits>3055</Build_Cost_Credits>
 		<Build_Time_Seconds>25</Build_Time_Seconds>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline>0</Required_Timeline>
 		<Required_Ground_Base_Level>0</Required_Ground_Base_Level>
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
@@ -150,7 +150,7 @@
 		<Has_Space_Evaluator>True</Has_Space_Evaluator>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3300</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>3055</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>18</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -171,7 +171,7 @@
             <Stop_When_Activated>No</Stop_When_Activated>
    
             <!--<SFXEvent_GUI_Unit_Ability_Activated>Unit_Self_Destruct_Krayt_Class_Destroyer</SFXEvent_GUI_Unit_Ability_Activated>-->
-                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
    
          </Unit_Ability>
 
@@ -184,7 +184,7 @@
              <Expiration_Seconds>60.0</Expiration_Seconds>
              <SFXEvent_GUI_Unit_Ability_Activated>Unit_Stealth_On_Vengeance_Frigate</SFXEvent_GUI_Unit_Ability_Activated>
              <SFXEvent_GUI_Unit_Ability_Deactivated>Unit_Stealth_Off_Vengeance_Frigate</SFXEvent_GUI_Unit_Ability_Deactivated>
-             <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+             <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
          </Unit_Ability>
             
 		</Unit_Abilities_Data>
@@ -195,10 +195,15 @@
                 <Stealth_Color>255, 255, 255, 255</Stealth_Color>
                 <Stealth_Transition_Time>.5</Stealth_Transition_Time>
                 <SFXEvent_Activate></SFXEvent_Activate>
-                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
             </Stealth_Ability>
         </Abilities>
 
+	</SpaceUnit>
+
+	<SpaceUnit Name="Zsinj_Vengeance_Frigate">
+		<Variant_Of_Existing_Type>Vengeance_Frigate</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
 	</SpaceUnit>
 	
      <SpaceUnit Name="Vengeance_Death_Clone">

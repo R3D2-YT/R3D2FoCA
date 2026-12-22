@@ -2,6 +2,7 @@
 <HeroUnits>
 
 	<HeroUnit Name="Boba_Fett">
+		<Tech_Level>99</Tech_Level>	<!-- story-spawned or cut: never built -->
 		<Is_Named_Hero>Yes</Is_Named_Hero>
 		<Text_ID>TEXT_HERO_BOBA_FETT</Text_ID>
 		<Land_Model_Name>EI_BobaFett.alo</Land_Model_Name>
@@ -204,6 +205,7 @@
 	</HeroUnit>
 	
 	<HeroUnit Name="Boba_Fett_NoStealth">
+		<Tech_Level>99</Tech_Level>	<!-- story-spawned or cut: never built -->
 		<Is_Named_Hero>Yes</Is_Named_Hero>
 		<Text_ID>TEXT_HERO_BOBA_FETT</Text_ID>
 		<Land_Model_Name>EI_BobaFett.alo</Land_Model_Name>

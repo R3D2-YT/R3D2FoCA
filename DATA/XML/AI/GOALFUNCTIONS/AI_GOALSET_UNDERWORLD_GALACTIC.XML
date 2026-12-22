@@ -57,4 +57,26 @@
 		<Function>Should_Underworld_Build_Starbase</Function>
 	</Build_Underworld_Starbase>	
 
+
+	<!-- R3D2FoCA: galactic shipyards -->
+	<Build_Shipyard_Tier_I>
+		<Goal>Build_Shipyard_Tier_I</Goal>
+		<Function>Need_Shipyard_Tier_I</Function>
+	</Build_Shipyard_Tier_I>
+
+	<Build_Shipyard_Tier_II>
+		<Goal>Build_Shipyard_Tier_II</Goal>
+		<Function>Need_Shipyard_Tier_II</Function>
+	</Build_Shipyard_Tier_II>
+
+	<Build_Shipyard_Tier_III>
+		<Goal>Build_Shipyard_Tier_III</Goal>
+		<Function>Need_Shipyard_Tier_III</Function>
+	</Build_Shipyard_Tier_III>
+
+	<Build_Shipyard_Asteroid>
+		<Goal>Build_Shipyard_Asteroid</Goal>
+		<Function>Need_Shipyard_Asteroid</Function>
+	</Build_Shipyard_Asteroid>
+
 </FunctionSet>

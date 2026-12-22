@@ -1,0 +1,28 @@
+<?xml version="1.0"?>
+
+
+<Template>
+
+	<SpaceUnit Name="Chimera_Pellaeon">
+		<Variant_Of_Existing_Type>Star_Destroyer_II_E_No_Fighters</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PELLAEON</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_PELLAEON TEXT_COMMANDS TEXT_UNIT_STAR_DESTROYER_II </Encyclopedia_Text>
+		<Icon_Name>I_BUTTON_CAPTAIN_PELLAEON.TGA</Icon_Name>
+		<Affiliation>Empire</Affiliation>
+		<Is_Named_Hero>Yes</Is_Named_Hero>
+		
+		<Tech_Level>99</Tech_Level>
+
+		<Population_Value>7</Population_Value>
+
+		<Starting_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 2</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 1</Starting_Spawned_Units_Tech_0>
+
+		<Reserve_Spawned_Units_Tech_0>TIE_Fighter_Squadron, 8</Reserve_Spawned_Units_Tech_0> 
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 4</Reserve_Spawned_Units_Tech_0> 
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 4</Reserve_Spawned_Units_Tech_0> 
+		
+	</SpaceUnit>
+
+</Template>

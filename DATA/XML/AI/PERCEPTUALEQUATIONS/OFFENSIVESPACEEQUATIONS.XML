@@ -956,4 +956,21 @@
 		(2500 > Variable_Target.DistanceToNearestEnemy {Parameter_Category = GameObjectCategoryType[Frigate | Capital]})
 	</Need_To_Defend_Space_Station>
 
+
+	<!-- R3D2FoCA: skirmish only. Name kept from the old shipyard goal; since 2026-12-04 it builds the
+	research station (which sells the space upgrades) as soon as we don't own one.
+	Ranked above generic unit building (~1-11), but yields while saving for a station upgrade or refinery.
+	-->
+	<Tactical_Multiplayer_Should_Build_Shipyard_Space>
+		(Game.IsCampaignGame == 0)
+		*
+		(1 - Function_Is_Saving_For_Refineries_Space.Evaluate)
+		*
+		(1 - Function_Skirmish_Needs_New_Space_Station.Evaluate)
+		*
+		25.0
+		*
+		(Variable_Self.HasUnit {Parameter_Type = "Skirmish_Research_Station"} == 0)
+	</Tactical_Multiplayer_Should_Build_Shipyard_Space>
+
 </Equations>

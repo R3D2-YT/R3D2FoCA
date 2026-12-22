@@ -6,7 +6,7 @@
 		<Text_ID>TEXT_UNIT_MUNIFICENT</Text_ID>
 		<Encyclopedia_Good_Against> Corellian_Corvette Corellian_Gunboat Crusader_Gunship </Encyclopedia_Good_Against>
 		<Encyclopedia_Vulnerable_To> Y-wing Skipray_Blastboat Calamari_Cruiser </Encyclopedia_Vulnerable_To>
-		<GUI_Row> 1 </GUI_Row>
+		<GUI_Row>0</GUI_Row>
 		<Space_Model_Name>CIS_V_MUNIFICENT.alo</Space_Model_Name>
 		<Select_Box_Scale>350</Select_Box_Scale>
 		<Select_Box_Z_Adjust>-30</Select_Box_Z_Adjust>
@@ -55,7 +55,7 @@
 		<Squadron_Capacity>15</Squadron_Capacity>
 		<Transport_Capacity>12</Transport_Capacity>
 		<Number_per_Squadron>1</Number_per_Squadron>
-		<Build_Cost_Credits>3720</Build_Cost_Credits>
+		<Build_Cost_Credits>3150</Build_Cost_Credits>
 		<Piracy_Value_Credits>50</Piracy_Value_Credits>
 		<AI_Combat_Power>3600</AI_Combat_Power>
 		<Build_Time_Seconds>40</Build_Time_Seconds>
@@ -164,13 +164,13 @@
 		<Score_Cost_Credits> 2250</Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>3720</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>3150</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>25</Tactical_Build_Time_Seconds>
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
 		<!--<Build_Limit_Current_Per_Player>0</Build_Limit_Current_Per_Player>-->
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
-		<Population_Value>4</Population_Value>
+		<Population_Value>3</Population_Value>
 	</SpaceUnit>
 
 	<SpaceUnit Name="CIS_Munificent">
@@ -187,8 +187,12 @@
 
 	<SpaceUnit Name="Pentastar_Munificent">
 		<Variant_Of_Existing_Type>Munificent</Variant_Of_Existing_Type>
-		<Affiliation>Pentastar</Affiliation>
-		<Tech_Level>0</Tech_Level>
+		<GUI_Row>1</GUI_Row>
+		<Encyclopedia_Text>TEXT_TOOLTIP_MUNIFICENT TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_TIE_INTERCEPTOR_SQUADRON_2_6</Encyclopedia_Text>
+		<Tactical_Build_Cost_Multiplayer>5025</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>5025</Build_Cost_Credits>
+		<Affiliation>Pentastar, Independant</Affiliation>
+		<Tech_Level>1</Tech_Level>
 		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 2</Starting_Spawned_Units_Tech_0>
 
 		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 6</Reserve_Spawned_Units_Tech_0>

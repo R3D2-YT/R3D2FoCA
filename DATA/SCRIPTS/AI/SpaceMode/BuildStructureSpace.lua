@@ -49,7 +49,7 @@ function Definitions()
 	TaskForce = {
 	{
 		"MainForce"
-		,"UC_Empire_Defense_Satellite_Laser | UC_Rebel_Defense_Satellite_Laser | UC_Empire_Defense_Satellite_Missile | UC_Rebel_Defense_Satellite_Missile = 1"
+		,"UC_Empire_Defense_Satellite_Laser | UC_Rebel_Defense_Satellite_Laser | UC_Empire_Defense_Satellite_Missile | UC_Rebel_Defense_Satellite_Missile | UC_ZeroCommand_Defense_Satellite_Laser | UC_ZeroCommand_Defense_Satellite_Missile | UC_Pentastar_Defense_Satellite_Laser | UC_Pentastar_Defense_Satellite_Missile | UC_Zsinj_Defense_Satellite_Laser | UC_Zsinj_Defense_Satellite_Missile | UC_Maldrood_Defense_Satellite_Laser | UC_Maldrood_Defense_Satellite_Missile | UC_Eriadu_Defense_Satellite_Laser | UC_Eriadu_Defense_Satellite_Missile = 1"
 	}
 	}
 --	RequiredCategories = {"Structure"}

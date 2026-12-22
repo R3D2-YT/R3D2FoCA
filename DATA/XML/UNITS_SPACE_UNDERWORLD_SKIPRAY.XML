@@ -134,7 +134,7 @@
 				<Effective_Radius>300.0</Effective_Radius> 
                 <SFXEvent_GUI_Unit_Ability_Activated> Unit_Jam_Sensors_On_Skipray </SFXEvent_GUI_Unit_Ability_Activated> 				
 				<SFXEvent_GUI_Unit_Ability_Deactivated> Unit_Jam_Sensors_Off_Skipray </SFXEvent_GUI_Unit_Ability_Deactivated> 
-				<Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+				<Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
 			</Unit_Ability>
 
 			<Unit_Ability>
@@ -148,7 +148,7 @@
 			<Sensor_Jamming_Ability Name="Skipray_Sensor_Jamming">
 				<Activation_Style> User_Input </Activation_Style>
                 <Owner_Particle_Effect>Sensor_Jamming_Effect_Skipray</Owner_Particle_Effect>
-                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
 			</Sensor_Jamming_Ability>
 
 		</Abilities>
@@ -174,12 +174,12 @@
 		<Autoresolve_Health>200</Autoresolve_Health>
 		<Damage>15</Damage>
 		
-		<Affiliation>Underworld</Affiliation>
+		<Affiliation>Underworld, Independant</Affiliation>
 		<Political_Control>0</Political_Control>
-		<Build_Cost_Credits>500</Build_Cost_Credits>
+		<Build_Cost_Credits>1095</Build_Cost_Credits>
 		<Build_Time_Seconds>14</Build_Time_Seconds>
 		<Build_Tab_Space_Units>Yes</Build_Tab_Space_Units>
-		<Tech_Level>0</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline />
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Special_Structures>Tier_I_Shipyard</Required_Special_Structures>
@@ -211,7 +211,7 @@
      	<Max_Squad_Size> 3 </Max_Squad_Size>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>700</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>1605</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>14</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -227,7 +227,7 @@
 				<Recharge_Seconds>35.0</Recharge_Seconds> 
 				<Expiration_Seconds>30.0</Expiration_Seconds>
 				<Effective_Radius>300.0</Effective_Radius> 
-                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
 			</Unit_Ability>
 
 			<Unit_Ability>
@@ -241,12 +241,17 @@
 			<Sensor_Jamming_Ability Name="Skipray_Sensor_Jamming">
 				<Activation_Style> User_Input </Activation_Style>
                 <Owner_Particle_Effect>Sensor_Jamming_Effect_Skipray</Owner_Particle_Effect>
-                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
 			</Sensor_Jamming_Ability>
 
 		</Abilities>
 
 
+	</Squadron>
+
+	<Squadron Name="Zsinj_Skipray_Squadron">
+		<Variant_Of_Existing_Type>Skipray_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Zsinj</Affiliation>
 	</Squadron>
 
 

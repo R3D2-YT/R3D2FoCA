@@ -1,0 +1,32 @@
+{
+ "attacker_mix": {
+  "Damage_Con_Missile": 0.03975304328711822,
+  "Damage_Default": 0.3619420696897129,
+  "Damage_Diamond_Missile": 0.03453701292087741,
+  "Damage_IonCannon": 0.10628230220347791,
+  "Damage_IonCannon_LRG": 0.04639234401867757,
+  "Damage_Ion_Planet": 0.01057286609402415,
+  "Damage_Krayt_Damage_Blast": 0.0070485773960161,
+  "Damage_Mass_Driver_Space": 0.008948427953785733,
+  "Damage_Proton_Torp": 0.01741603629581396,
+  "Damage_Proton_Torp_Light": 0.004998689031437037,
+  "Damage_Turbolaser": 0.3621086311090591
+ },
+ "vs_mix": {
+  "Damage_ATAT": 1.0086521599393397,
+  "Damage_Blaster_T2B": 1.0031997318370827,
+  "Damage_Con_Missile": 1.0518380819847164,
+  "Damage_Default": 1.0,
+  "Damage_Diamond_Missile": 0.7329681798625146,
+  "Damage_IonCannon": 0.808201296760517,
+  "Damage_IonCannon_LRG": 1.213152005478261,
+  "Damage_Ion_Planet": 1.0055779569892473,
+  "Damage_Krayt_Damage_Blast": 0.7909996026441087,
+  "Damage_Laser_GRND": 1.0,
+  "Damage_Mass_Driver_Space": 1.2188711255059785,
+  "Damage_Proton_Torp": 1.875888577522428,
+  "Damage_Proton_Torp_Light": 1.489399752411403,
+  "Damage_Pulse_Cannon_Tank": 1.133270855793525,
+  "Damage_Turbolaser": 1.374788486923733
+ }
+}

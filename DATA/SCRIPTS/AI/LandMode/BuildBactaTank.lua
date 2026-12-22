@@ -50,7 +50,7 @@ function Definitions()
 	{
 		"MainForce"					
 		,"TaskForceRequired"
-		,"UC_Empire_Buildable_Bacta_Tank | UC_Rebel_Buildable_Bacta_Tank | UC_Pirate_Buildable_Bacta_Tank = 1"
+		,"UC_Empire_Buildable_Bacta_Tank | UC_Rebel_Buildable_Bacta_Tank | UC_Pirate_Buildable_Bacta_Tank | UC_ZeroCommand_Buildable_Bacta_Tank | UC_Pentastar_Buildable_Bacta_Tank | UC_Zsinj_Buildable_Bacta_Tank | UC_Maldrood_Buildable_Bacta_Tank | UC_Eriadu_Buildable_Bacta_Tank = 1"
 	}
 	}
 

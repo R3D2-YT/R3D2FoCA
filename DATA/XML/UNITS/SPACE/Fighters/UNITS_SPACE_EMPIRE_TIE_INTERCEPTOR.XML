@@ -169,12 +169,12 @@
 		<Is_Bomber>no</Is_Bomber>
 		<Autoresolve_Health>300</Autoresolve_Health>
 		<Damage>25</Damage>
-		<Affiliation>Empire</Affiliation>
+		<Affiliation>Empire, Independant</Affiliation>
 		<Political_Control>0</Political_Control>
-		<Build_Cost_Credits>375</Build_Cost_Credits>
+		<Build_Cost_Credits>535</Build_Cost_Credits>
 		<Build_Time_Seconds>15</Build_Time_Seconds>
 		<Build_Tab_Space_Units>No</Build_Tab_Space_Units>
-		<Tech_Level>4</Tech_Level>
+		<Tech_Level>1</Tech_Level>
 		<Required_Timeline />
 		<Required_Star_Base_Level>1</Required_Star_Base_Level>
 		<Required_Special_Structures />
@@ -217,7 +217,7 @@
 		</Unit_Abilities_Data>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>550</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>785</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>15</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -225,6 +225,17 @@
 		<!--<Build_Limit_Lifetime_Per_Player>0</Build_Limit_Lifetime_Per_Player>-->  
 		<!--<MULTIPLAYER SKIRMISH VALUES END>-->
 
+	</Squadron>
+
+	<!-- Starbase fighter (also built at the skirmish starbase) -->
+	<Squadron Name="Maldrood_TIE_Interceptor_Squadron">
+		<Variant_Of_Existing_Type>TIE_Interceptor_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Maldrood</Affiliation>
+	</Squadron>
+
+	<Squadron Name="Eriadu_TIE_Interceptor_Squadron">
+		<Variant_Of_Existing_Type>TIE_Interceptor_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Eriadu</Affiliation>
 	</Squadron>
 
 	<SpaceUnit Name="181st_Interceptor">
@@ -237,6 +248,8 @@
 
 	<Squadron Name="181st_Interceptor_Squadron">
 		<Variant_Of_Existing_Type>TIE_Interceptor_Squadron</Variant_Of_Existing_Type>
+		<Tactical_Build_Cost_Multiplayer>975</Tactical_Build_Cost_Multiplayer>
+		<Build_Cost_Credits>665</Build_Cost_Credits>
 		<Tech_Level>99</Tech_Level>
 		<Tactical_Health>100</Tactical_Health>
 		<Icon_Name>I_BUTTON_181ST.tga</Icon_Name>
@@ -246,6 +259,9 @@
 		
 	</Squadron>
 
-
+	<Squadron Name="TIE_Interceptor_Squadron_Pentastar">
+		<Variant_Of_Existing_Type>TIE_Interceptor_Squadron</Variant_Of_Existing_Type>
+		<Affiliation>Pentastar</Affiliation>
+	</Squadron>
 
 </TIE_Interceptor_Files>

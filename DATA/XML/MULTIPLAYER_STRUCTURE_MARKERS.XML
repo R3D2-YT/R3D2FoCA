@@ -6,7 +6,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> Rebel_Command_Center_Build_Pad, Imperial_Command_Center_Build_Pad, Underworld_Palace_Build_Pad, Independant_Command_Center_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Rebel_Command_Center_Build_Pad, Imperial_Command_Center_Build_Pad, Underworld_Palace_Build_Pad, Independant_Command_Center_Build_Pad, Warlord_Command_Center_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_CommandCenter.alo</Land_Model_Name>
 		<Scale_Factor>.65</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -20,7 +20,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> E_Ground_Barracks_Build_Pad, R_Ground_Barracks_Build_Pad, U_Ground_Merc_Outpost_Build_Pad, Independant_Ground_Barracks_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> E_Ground_Barracks_Build_Pad, R_Ground_Barracks_Build_Pad, U_Ground_Merc_Outpost_Build_Pad, Independant_Ground_Barracks_Build_Pad, Warlord_Barracks_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_InfantryBarracks.alo</Land_Model_Name>
 		<Scale_Factor>1</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -34,7 +34,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Light_Vehicle_Factory, E_Ground_Light_Vehicle_Factory, U_Ground_Droid_Works_Build_Pad, Independant_Ground_Light_Vehicle_Factory </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Light_Vehicle_Factory, E_Ground_Light_Vehicle_Factory, U_Ground_Droid_Works_Build_Pad, Independant_Ground_Light_Vehicle_Factory, Warlord_Light_Vehicle_Factory </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>rb_lightvehiclefactory.alo</Land_Model_Name>
 		<Scale_Factor>1.20</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -48,7 +48,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Heavy_Vehicle_Factory, E_Ground_Heavy_Vehicle_Factory, U_Ground_Arms_Depot_Build_Pad, Independant_Ground_Heavy_Vehicle_Factory_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Heavy_Vehicle_Factory, E_Ground_Heavy_Vehicle_Factory, U_Ground_Arms_Depot_Build_Pad, Independant_Ground_Heavy_Vehicle_Factory_Build_Pad, Warlord_Heavy_Vehicle_Factory </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>rb_heavyvehiclefactory.alo</Land_Model_Name>
 		<Scale_Factor>1.42</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -62,7 +62,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> Communications_Array_R, Communications_Array_E, Communications_Array_Independant </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Communications_Array_R, Communications_Array_E, Communications_Array_Independant, Communications_Array_Warlord </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_COMCENTER.ALO</Land_Model_Name>
 		<Scale_Factor>1</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -76,7 +76,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Research_Facility, E_Ground_Research_Facility </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Research_Facility, E_Ground_Research_Facility, Warlord_Research_Facility </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_ResearchFacility.alo</Land_Model_Name>
 		<Scale_Factor>1.40</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -90,7 +90,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> Power_Generator_E, Power_Generator_R, Power_Generator_Independant </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Power_Generator_E, Power_Generator_R, Power_Generator_Independant, Power_Generator_Warlord </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_SHIELD-GENERATOR.ALO</Land_Model_Name>
 		<Scale_Factor>.75</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -104,7 +104,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Base_Shield, E_Ground_Base_Shield, Independant_Ground_Base_Shield </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Base_Shield, E_Ground_Base_Shield, Independant_Ground_Base_Shield, Warlord_Ground_Base_Shield </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>NB_BASESHIELDGEN.ALO</Land_Model_Name>
 		<Scale_Factor>.75</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -118,7 +118,7 @@
 		<Text_ID>TEXT_ORBITAL_STATION_POSITION</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
-		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1 </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1, Skirmish_ZeroCommand_Star_Base_1, Skirmish_Pentastar_Star_Base_1, Skirmish_Zsinj_Star_Base_1, Skirmish_Maldrood_Star_Base_1, Skirmish_Eriadu_Star_Base_1 </Marker_For_Specific_Object_Type>
 		<Space_Model_Name>RB_STATION_01.ALO</Space_Model_Name>
 		<Land_Model_Name />
 		<Behavior>MARKER</Behavior>
@@ -139,7 +139,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> Rebel_Command_Center_Build_Pad, Imperial_Command_Center_Build_Pad, Underworld_Palace_Build_Pad, Independant_Command_Center_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Rebel_Command_Center_Build_Pad, Imperial_Command_Center_Build_Pad, Underworld_Palace_Build_Pad, Independant_Command_Center_Build_Pad, Warlord_Command_Center_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_CommandCenter.alo</Land_Model_Name>
 		<Scale_Factor>.65</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -153,7 +153,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> E_Ground_Barracks_Build_Pad, R_Ground_Barracks_Build_Pad, U_Ground_Merc_Outpost_Build_Pad, Independant_Ground_Barracks_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> E_Ground_Barracks_Build_Pad, R_Ground_Barracks_Build_Pad, U_Ground_Merc_Outpost_Build_Pad, Independant_Ground_Barracks_Build_Pad, Warlord_Barracks_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_InfantryBarracks.alo</Land_Model_Name>
 		<Scale_Factor>1</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -167,7 +167,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Light_Vehicle_Factory_Build_Pad, E_Ground_Light_Vehicle_Factory_Build_Pad, U_Ground_Droid_Works_Build_Pad, Independant_Ground_Light_Vehicle_Factory </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Light_Vehicle_Factory_Build_Pad, E_Ground_Light_Vehicle_Factory_Build_Pad, U_Ground_Droid_Works_Build_Pad, Independant_Ground_Light_Vehicle_Factory, Warlord_Light_Vehicle_Factory_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>rb_lightvehiclefactory.alo</Land_Model_Name>
 		<Scale_Factor>1.2</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -181,7 +181,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Heavy_Vehicle_Factory_Build_Pad, E_Ground_Heavy_Vehicle_Factory_Build_Pad, U_Ground_Arms_Depot_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Heavy_Vehicle_Factory_Build_Pad, E_Ground_Heavy_Vehicle_Factory_Build_Pad, U_Ground_Arms_Depot_Build_Pad, Warlord_Heavy_Vehicle_Factory_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>rb_heavyvehiclefactory.alo</Land_Model_Name>
 		<Scale_Factor>1.42</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -195,7 +195,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> Communications_Array_R_Build_Pad, Communications_Array_E_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Communications_Array_R_Build_Pad, Communications_Array_E_Build_Pad, Communications_Array_Warlord_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_COMCENTER.ALO</Land_Model_Name>
 		<Scale_Factor>1</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -209,7 +209,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Research_Facility_Build_Pad, E_Ground_Research_Facility_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Research_Facility_Build_Pad, E_Ground_Research_Facility_Build_Pad, Warlord_Research_Facility_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_ResearchFacility.alo</Land_Model_Name>
 		<Scale_Factor>1.40</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -223,7 +223,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> Power_Generator_R_Build_Pad, Power_Generator_E_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Power_Generator_R_Build_Pad, Power_Generator_E_Build_Pad, Power_Generator_Warlord_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_SHIELD-GENERATOR.ALO</Land_Model_Name>
 		<Scale_Factor>.75</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -237,7 +237,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Base_Shield_Build_Pad, E_Ground_Base_Shield_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Base_Shield_Build_Pad, E_Ground_Base_Shield_Build_Pad, Warlord_Ground_Base_Shield_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>NB_BASESHIELDGEN.ALO</Land_Model_Name>
 		<Scale_Factor>.75</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -251,7 +251,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> E_Small_Ground_Base_Shield_Build_Pad, R_Small_Ground_Base_Shield_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> E_Small_Ground_Base_Shield_Build_Pad, R_Small_Ground_Base_Shield_Build_Pad, Warlord_Small_Ground_Base_Shield_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>NB_BASESHIELDGEN_small.ALO</Land_Model_Name>
 		<Scale_Factor>.75</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -263,7 +263,7 @@
 	<MultiplayerStructureMarker Name="Team_00_Turbolaser_Structure_Position">
 		<Text_ID>TEXT_GROUND_TURBOLASER_TOWER</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
-		<Marker_For_Specific_Object_Type> R_Ground_Turbolaser_Tower_Build_Pad, E_Ground_Turbolaser_Tower_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Turbolaser_Tower_Build_Pad, E_Ground_Turbolaser_Tower_Build_Pad, Warlord_Ground_Turbolaser_Tower_Build_Pad </Marker_For_Specific_Object_Type>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
 		<Land_Model_Name>EB_TLTower.ALO</Land_Model_Name>
@@ -277,7 +277,7 @@
 	<MultiplayerStructureMarker Name="Team_00_BuildPads_Position">
 		<Text_ID>TEXT_EMPIRE_BUILD_PAD</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
-		<Marker_For_Specific_Object_Type> Rebel_Build_Pad, Empire_Build_Pad, Underworld_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Rebel_Build_Pad, Empire_Build_Pad, Underworld_Build_Pad, Warlord_Build_Pad </Marker_For_Specific_Object_Type>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
 		<Land_Model_Name>NB_BasePad.alo</Land_Model_Name>
@@ -292,7 +292,7 @@
 		<Text_ID>TEXT_ORBITAL_STATION_POSITION</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
-		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1 </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1, Skirmish_ZeroCommand_Star_Base_1, Skirmish_Pentastar_Star_Base_1, Skirmish_Zsinj_Star_Base_1, Skirmish_Maldrood_Star_Base_1, Skirmish_Eriadu_Star_Base_1 </Marker_For_Specific_Object_Type>
 		<Space_Model_Name>EB_STATION_01.ALO</Space_Model_Name>
 		<Land_Model_Name />
 		<Behavior>MARKER</Behavior>
@@ -303,7 +303,7 @@
 
 	<MultiplayerStructureMarker Name="Team_00_Reinforcement_Point_Plus2_Cap">
 		<Is_Marker>Yes</Is_Marker>
-		<Marker_For_Specific_Object_Type> Reinforcement_Point_Underworld, Reinforcement_Point_Rebel, Reinforcement_Point_Empire </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Reinforcement_Point_Underworld, Reinforcement_Point_Rebel, Reinforcement_Point_Empire, Reinforcement_Point_ZeroCommand, Reinforcement_Point_Pentastar, Reinforcement_Point_Zsinj, Reinforcement_Point_Maldrood, Reinforcement_Point_Eriadu </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>W_Pedistal_Rebel.alo</Land_Model_Name>
 		<Behavior>MARKER</Behavior>
 		<Is_Discardable>false</Is_Discardable>  
@@ -320,7 +320,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> Rebel_Command_Center_Build_Pad, Imperial_Command_Center_Build_Pad, Underworld_Palace_Build_Pad, Independant_Command_Center_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Rebel_Command_Center_Build_Pad, Imperial_Command_Center_Build_Pad, Underworld_Palace_Build_Pad, Independant_Command_Center_Build_Pad, Warlord_Command_Center_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_CommandCenter.alo</Land_Model_Name>
 		<Scale_Factor>.65</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -334,7 +334,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> E_Ground_Barracks_Build_Pad, R_Ground_Barracks_Build_Pad, U_Ground_Merc_Outpost_Build_Pad, Independant_Ground_Barracks_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> E_Ground_Barracks_Build_Pad, R_Ground_Barracks_Build_Pad, U_Ground_Merc_Outpost_Build_Pad, Independant_Ground_Barracks_Build_Pad, Warlord_Barracks_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_InfantryBarracks.alo</Land_Model_Name>
 		<Scale_Factor>1</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -348,7 +348,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Light_Vehicle_Factory_Build_Pad, E_Ground_Light_Vehicle_Factory_Build_Pad, U_Ground_Droid_Works_Build_Pad, Independant_Ground_Light_Vehicle_Factory </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Light_Vehicle_Factory_Build_Pad, E_Ground_Light_Vehicle_Factory_Build_Pad, U_Ground_Droid_Works_Build_Pad, Independant_Ground_Light_Vehicle_Factory, Warlord_Light_Vehicle_Factory_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>rb_lightvehiclefactory.alo</Land_Model_Name>
 		<Scale_Factor>1.2</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -362,7 +362,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Heavy_Vehicle_Factory_Build_Pad, E_Ground_Heavy_Vehicle_Factory_Build_Pad, U_Ground_Arms_Depot_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Heavy_Vehicle_Factory_Build_Pad, E_Ground_Heavy_Vehicle_Factory_Build_Pad, U_Ground_Arms_Depot_Build_Pad, Warlord_Heavy_Vehicle_Factory_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>rb_heavyvehiclefactory.alo</Land_Model_Name>
 		<Scale_Factor>1.42</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -376,7 +376,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> Communications_Array_R_Build_Pad, Communications_Array_E_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Communications_Array_R_Build_Pad, Communications_Array_E_Build_Pad, Communications_Array_Warlord_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_COMCENTER.ALO</Land_Model_Name>
 		<Scale_Factor>1</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -390,7 +390,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Research_Facility_Build_Pad, E_Ground_Research_Facility_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Research_Facility_Build_Pad, E_Ground_Research_Facility_Build_Pad, Warlord_Research_Facility_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_ResearchFacility.alo</Land_Model_Name>
 		<Scale_Factor>1.40</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -404,7 +404,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> Power_Generator_R_Build_Pad, Power_Generator_E_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Power_Generator_R_Build_Pad, Power_Generator_E_Build_Pad, Power_Generator_Warlord_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_SHIELD-GENERATOR.ALO</Land_Model_Name>
 		<Scale_Factor>.75</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -418,7 +418,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Base_Shield_Build_Pad, E_Ground_Base_Shield_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Base_Shield_Build_Pad, E_Ground_Base_Shield_Build_Pad, Warlord_Ground_Base_Shield_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>NB_BASESHIELDGEN.ALO</Land_Model_Name>
 		<Scale_Factor>.75</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -432,7 +432,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> E_Small_Ground_Base_Shield_Build_Pad, R_Small_Ground_Base_Shield_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> E_Small_Ground_Base_Shield_Build_Pad, R_Small_Ground_Base_Shield_Build_Pad, Warlord_Small_Ground_Base_Shield_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>NB_BASESHIELDGEN_small.ALO</Land_Model_Name>
 		<Scale_Factor>.75</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -444,7 +444,7 @@
 	<MultiplayerStructureMarker Name="Team_01_Turbolaser_Structure_Position">
 		<Text_ID>TEXT_GROUND_TURBOLASER_TOWER</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
-		<Marker_For_Specific_Object_Type> R_Ground_Turbolaser_Tower_Build_Pad, E_Ground_Turbolaser_Tower_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Turbolaser_Tower_Build_Pad, E_Ground_Turbolaser_Tower_Build_Pad, Warlord_Ground_Turbolaser_Tower_Build_Pad </Marker_For_Specific_Object_Type>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
 		<Land_Model_Name>EB_TLTower.ALO</Land_Model_Name>
@@ -458,7 +458,7 @@
 	<MultiplayerStructureMarker Name="Team_01_BuildPads_Position">
 		<Text_ID>TEXT_EMPIRE_BUILD_PAD</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
-		<Marker_For_Specific_Object_Type> Rebel_Build_Pad, Empire_Build_Pad, Underworld_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Rebel_Build_Pad, Empire_Build_Pad, Underworld_Build_Pad, Warlord_Build_Pad </Marker_For_Specific_Object_Type>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
 		<Land_Model_Name>NB_BasePad.alo</Land_Model_Name>
@@ -473,7 +473,7 @@
 		<Text_ID>TEXT_ORBITAL_STATION_POSITION</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
-		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1 </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1, Skirmish_ZeroCommand_Star_Base_1, Skirmish_Pentastar_Star_Base_1, Skirmish_Zsinj_Star_Base_1, Skirmish_Maldrood_Star_Base_1, Skirmish_Eriadu_Star_Base_1 </Marker_For_Specific_Object_Type>
 		<Space_Model_Name>EB_STATION_01.ALO</Space_Model_Name>
 		<Land_Model_Name />
 		<Behavior>MARKER</Behavior>
@@ -484,7 +484,7 @@
 
 	<MultiplayerStructureMarker Name="Team_01_Reinforcement_Point_Plus2_Cap">
 		<Is_Marker>Yes</Is_Marker>
-		<Marker_For_Specific_Object_Type> Reinforcement_Point_Underworld, Reinforcement_Point_Rebel, Reinforcement_Point_Empire </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Reinforcement_Point_Underworld, Reinforcement_Point_Rebel, Reinforcement_Point_Empire, Reinforcement_Point_ZeroCommand, Reinforcement_Point_Pentastar, Reinforcement_Point_Zsinj, Reinforcement_Point_Maldrood, Reinforcement_Point_Eriadu </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>W_Pedistal_Rebel.alo</Land_Model_Name>
 		<Behavior>MARKER</Behavior>
 		<Is_Discardable>false</Is_Discardable>  
@@ -501,7 +501,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> Rebel_Command_Center_Build_Pad, Imperial_Command_Center_Build_Pad, Underworld_Palace_Build_Pad, Independant_Command_Center_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Rebel_Command_Center_Build_Pad, Imperial_Command_Center_Build_Pad, Underworld_Palace_Build_Pad, Independant_Command_Center_Build_Pad, Warlord_Command_Center_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_CommandCenter.alo</Land_Model_Name>
 		<Scale_Factor>.65</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -515,7 +515,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> E_Ground_Barracks_Build_Pad, R_Ground_Barracks_Build_Pad, U_Ground_Merc_Outpost_Build_Pad, Independant_Ground_Barracks_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> E_Ground_Barracks_Build_Pad, R_Ground_Barracks_Build_Pad, U_Ground_Merc_Outpost_Build_Pad, Independant_Ground_Barracks_Build_Pad, Warlord_Barracks_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_InfantryBarracks.alo</Land_Model_Name>
 		<Scale_Factor>1</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -529,7 +529,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Light_Vehicle_Factory_Build_Pad, E_Ground_Light_Vehicle_Factory_Build_Pad, U_Ground_Droid_Works_Build_Pad, Independant_Ground_Light_Vehicle_Factory </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Light_Vehicle_Factory_Build_Pad, E_Ground_Light_Vehicle_Factory_Build_Pad, U_Ground_Droid_Works_Build_Pad, Independant_Ground_Light_Vehicle_Factory, Warlord_Light_Vehicle_Factory_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>rb_lightvehiclefactory.alo</Land_Model_Name>
 		<Scale_Factor>1.2</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -543,7 +543,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Heavy_Vehicle_Factory_Build_Pad, E_Ground_Heavy_Vehicle_Factory_Build_Pad, U_Ground_Arms_Depot_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Heavy_Vehicle_Factory_Build_Pad, E_Ground_Heavy_Vehicle_Factory_Build_Pad, U_Ground_Arms_Depot_Build_Pad, Warlord_Heavy_Vehicle_Factory_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>rb_heavyvehiclefactory.alo</Land_Model_Name>
 		<Scale_Factor>1.42</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -557,7 +557,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> Communications_Array_R_Build_Pad, Communications_Array_E_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Communications_Array_R_Build_Pad, Communications_Array_E_Build_Pad, Communications_Array_Warlord_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_COMCENTER.ALO</Land_Model_Name>
 		<Scale_Factor>1</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -571,7 +571,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Research_Facility_Build_Pad, E_Ground_Research_Facility_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Research_Facility_Build_Pad, E_Ground_Research_Facility_Build_Pad, Warlord_Research_Facility_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_ResearchFacility.alo</Land_Model_Name>
 		<Scale_Factor>1.40</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -585,7 +585,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> Power_Generator_R_Build_Pad, Power_Generator_E_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Power_Generator_R_Build_Pad, Power_Generator_E_Build_Pad, Power_Generator_Warlord_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>RB_SHIELD-GENERATOR.ALO</Land_Model_Name>
 		<Scale_Factor>.75</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -599,7 +599,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> R_Ground_Base_Shield_Build_Pad, E_Ground_Base_Shield_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Base_Shield_Build_Pad, E_Ground_Base_Shield_Build_Pad, Warlord_Ground_Base_Shield_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>NB_BASESHIELDGEN.ALO</Land_Model_Name>
 		<Scale_Factor>.75</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -613,7 +613,7 @@
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
-		<Marker_For_Specific_Object_Type> E_Small_Ground_Base_Shield_Build_Pad, R_Small_Ground_Base_Shield_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> E_Small_Ground_Base_Shield_Build_Pad, R_Small_Ground_Base_Shield_Build_Pad, Warlord_Small_Ground_Base_Shield_Build_Pad </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>NB_BASESHIELDGEN_small.ALO</Land_Model_Name>
 		<Scale_Factor>.75</Scale_Factor>
 		<Behavior>MARKER</Behavior>
@@ -625,7 +625,7 @@
 	<MultiplayerStructureMarker Name="Team_02_Turbolaser_Structure_Position">
 		<Text_ID>TEXT_GROUND_TURBOLASER_TOWER</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
-		<Marker_For_Specific_Object_Type> R_Ground_Turbolaser_Tower_Build_Pad, E_Ground_Turbolaser_Tower_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> R_Ground_Turbolaser_Tower_Build_Pad, E_Ground_Turbolaser_Tower_Build_Pad, Warlord_Ground_Turbolaser_Tower_Build_Pad </Marker_For_Specific_Object_Type>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
 		<Land_Model_Name>EB_TLTower.ALO</Land_Model_Name>
@@ -639,7 +639,7 @@
 	<MultiplayerStructureMarker Name="Team_02_BuildPads_Position">
 		<Text_ID>TEXT_EMPIRE_BUILD_PAD</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
-		<Marker_For_Specific_Object_Type> Rebel_Build_Pad, Empire_Build_Pad, Underworld_Build_Pad </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Rebel_Build_Pad, Empire_Build_Pad, Underworld_Build_Pad, Warlord_Build_Pad </Marker_For_Specific_Object_Type>
 		<Galactic_Model_Name />
 		<Space_Model_Name />
 		<Land_Model_Name>NB_BasePad.alo</Land_Model_Name>
@@ -654,7 +654,7 @@
 		<Text_ID>TEXT_ORBITAL_STATION_POSITION</Text_ID>
 		<Is_Marker>Yes</Is_Marker>
 		<Galactic_Model_Name />
-		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1 </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Skirmish_Rebel_Star_Base_1, Skirmish_Empire_Star_Base_1, Skirmish_Underworld_Star_Base_1, Skirmish_INDEPENDANT_Star_Base_1, Skirmish_ZeroCommand_Star_Base_1, Skirmish_Pentastar_Star_Base_1, Skirmish_Zsinj_Star_Base_1, Skirmish_Maldrood_Star_Base_1, Skirmish_Eriadu_Star_Base_1 </Marker_For_Specific_Object_Type>
 		<Space_Model_Name>EB_STATION_01.ALO</Space_Model_Name>
 		<Land_Model_Name />
 		<Behavior>MARKER</Behavior>
@@ -665,7 +665,7 @@
 
 	<MultiplayerStructureMarker Name="Team_02_Reinforcement_Point_Plus2_Cap">
 		<Is_Marker>Yes</Is_Marker>
-		<Marker_For_Specific_Object_Type> Reinforcement_Point_Underworld, Reinforcement_Point_Rebel, Reinforcement_Point_Empire </Marker_For_Specific_Object_Type>
+		<Marker_For_Specific_Object_Type> Reinforcement_Point_Underworld, Reinforcement_Point_Rebel, Reinforcement_Point_Empire, Reinforcement_Point_ZeroCommand, Reinforcement_Point_Pentastar, Reinforcement_Point_Zsinj, Reinforcement_Point_Maldrood, Reinforcement_Point_Eriadu </Marker_For_Specific_Object_Type>
 		<Land_Model_Name>W_Pedistal_Rebel.alo</Land_Model_Name>
 		<Behavior>MARKER</Behavior>
 		<Is_Discardable>false</Is_Discardable>  

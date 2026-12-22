@@ -1,0 +1,27 @@
+<?xml version="1.0"?>
+<!-- Warlord Zsinj's flagship: named hero version of the Reaper (Executor-class) -->
+<Zsinj_Heroes>
+
+	<UniqueUnit Name="Iron_Fist">
+		<Variant_Of_Existing_Type>Reaper_Super_Star_Destroyer_No_Fighters</Variant_Of_Existing_Type>
+
+		<Icon_Name>I_BUTTON_ZSINJ.TGA</Icon_Name>
+
+		<Text_ID>TEXT_HERO_IRONFIST</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_ZSINJ </Encyclopedia_Text>
+
+		<Affiliation>Zsinj</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Is_Named_Hero>Yes</Is_Named_Hero>
+		<!-- TIE Raptors are Zsinj's main fighter (replace TIE Fighters) -->
+		<Starting_Spawned_Units_Tech_0>TIE_Raptor_Squadron, 3</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 1</Starting_Spawned_Units_Tech_0>
+		<Starting_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 3</Starting_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Raptor_Squadron, 16</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Interceptor_Squadron, 5</Reserve_Spawned_Units_Tech_0>
+		<Reserve_Spawned_Units_Tech_0>TIE_Bomber_Squadron, 16</Reserve_Spawned_Units_Tech_0>
+		<Build_Cost_Credits>50755</Build_Cost_Credits>
+		<Tactical_Build_Cost_Multiplayer>40000</Tactical_Build_Cost_Multiplayer>
+	</UniqueUnit>
+
+</Zsinj_Heroes>

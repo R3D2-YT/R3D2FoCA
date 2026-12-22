@@ -314,6 +314,9 @@
         <Starting_Forces> Rebel, EQR_Bothawui, Rebel_Star_Base_2 </Starting_Forces>
         <Starting_Forces> Rebel, EQR_Bothawui, Rebel_X-Wing_Squadron </Starting_Forces>
         <Starting_Forces> Rebel, EQR_Bothawui, Nebulon_B_Frigate </Starting_Forces>
+        <Starting_Forces> Rebel, EQR_Bothawui, Bothan_Assault_Cruiser </Starting_Forces>
+        <Starting_Forces> Rebel, EQR_Bothawui, Bothan_Heavy_Assault_Cruiser </Starting_Forces>
+        <Starting_Forces> Rebel, EQR_Bothawui, Bothan_Corvette </Starting_Forces>
         <Starting_Forces> Rebel, EQR_Bothawui, Rebel_Tibanna_Gas_Extractor </Starting_Forces>
 
         <!-- Bothawui Land Forces -->

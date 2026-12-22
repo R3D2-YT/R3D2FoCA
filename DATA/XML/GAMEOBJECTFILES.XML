@@ -23,6 +23,13 @@
 	<File>SpaceProps.xml</File>
 	<File>Research_Dummies.xml</File>
 	<File>SpaceUnitsCapital.xml</File>
+	<File>UNITS\SPACE\Capital\Units_Space_MC80B.xml</File>
+	<File>UNITS\SPACE\Capital\Units_Space_Starhawk.xml</File>
+	<File>UNITS\SPACE\Capital\Units_Space_Nebula.xml</File>
+	<File>UNITS\SPACE\Capital\Units_Space_Endurance.xml</File>
+	<File>UNITS\SPACE\Capital\Units_Space_MC85.xml</File>
+	<File>UNITS\SPACE\Capital\Units_Space_Home_One.xml</File>
+	<File>UNITS\HERO\Units_Hero_Mon_Remonda.XML</File>
 	<File>SpaceUnitsFighters.xml</File>
 	<File>SpaceUnitsCorvettes.xml</File>
 	<File>SpaceUnitsFrigates.xml</File>
@@ -43,6 +50,9 @@
 	<File>StarBases.xml</File>
 	<File>STARBASES_ZERO_COMMAND.xml</File>
 	<File>STARBASES_PENTASTAR.xml</File>
+	<File>STARBASES_ZSINJ.xml</File>
+	<File>STARBASES_MALDROOD.xml</File>
+	<File>STARBASES_ERIADU.xml</File>
 	<File>STARBASES_INDEPENDANT.XML</File>
 
 	<File>Structures\Shipyards\Shipyards.xml</File>
@@ -52,6 +62,7 @@
 	<File>SPECIALSTRUCTURES_INDEPENDANT.xml</File>
 
 	<File>Squadrons.xml</File>
+	<File>UNITS\SPACE\Fighters\UNITS_SPACE_REBEL_EWING.XML</File>
 <!--
 	<File>Planets.xml</File>
 	<File>PLANETS_EQR.xml</File>-->
@@ -111,7 +122,6 @@
 	<File>UNITS\LAND\Units_Rebel_MPTL.xml</File>
 	<File>UNITS\LAND\Units_EMPIRE_TIE_TANK.xml</File>
 	<File>UNITS\LAND\Units_ATAP.xml</File>
-	<File>UNITS\LAND\UNITS_LAND_ATTE.xml</File>
 	<File>UNITS\LAND\UNITS_LAND_A5_JUGGERNAUT.xml</File>
 
 	<!-- Fighters -->
@@ -121,29 +131,45 @@
 	<File>UNITS\SPACE\FIGHTERS\Units_Space_Empire_TIE_Defender.xml</File>
 	<File>UNITS\SPACE\FIGHTERS\Units_Space_Empire_TIE_Interceptor.xml</File>
 	<File>UNITS\SPACE\FIGHTERS\Units_Space_Empire_TIE_Phantom.xml</File>
+	<File>UNITS\SPACE\FIGHTERS\UNITS_SPACE_REBEL_T70_XWING.XML</File>
+	<File>UNITS\SPACE\FIGHTERS\UNITS_SPACE_ZSINJ_TIE_RAPTOR.XML</File>
 
 	<!-- Corvettes-->
 	<File>UNITS\SPACE\CORVETTE\UNITS_SPACE_RAIDER.XML</File>
+	<File>UNITS\SPACE\Corvette\Units_Space_Bothan_Corvette.xml</File>
+	<File>UNITS\SPACE\Corvette\Units_Space_Star_Galleon.xml</File>
+	<File>UNITS\SPACE\Frigate\Units_Space_Sacheen.xml</File>
+	<File>UNITS\SPACE\Frigate\Units_Space_Hajen.xml</File>
+	<File>UNITS\SPACE\Cruiser\Units_Space_Hynestian.xml</File>
+	<File>UNITS\SPACE\Cruiser\Units_Space_Defender_Cruiser.xml</File>
 
 	<!-- Frigates -->
 
 	<File>UNITS\SPACE\FRIGATE\UNITS_SPACE_LANCER.XML</File>
 	<File>UNITS\SPACE\FRIGATE\UNITS_SPACE_NEBULONB.XML</File>
+	<File>UNITS\SPACE\Frigate\UNITS_SPACE_NEBULONC.XML</File>
 	<File>UNITS\SPACE\FRIGATE\UNITS_SPACE_INTERCEPTOR3.XML</File>
 
 	<!-- Light Cruisers -->
 
 	<File>UNITS\SPACE\LIGHT_CRUISER\UNITS_SPACE_CARRACK.xml</File>
+	<File>UNITS\SPACE\Frigate\UNITS_SPACE_VELOX.XML</File>
 	<File>UNITS\SPACE\LIGHT_CRUISER\UNITS_SPACE_ARQUITENS.xml</File>
 
 	<!-- Cruisers -->
 
 	<File>UNITS\SPACE\CRUISER\UNITS_SPACE_QUASAR.xml</File>
 	<File>UNITS\SPACE\CRUISER\Assault_Frigate_MKI.xml</File>
+	<File>UNITS\SPACE\Cruiser\Units_Space_Bothan_Assault_Cruiser.xml</File>
 	<File>UNITS\SPACE\CRUISER\Assault_Frigate_MKII.xml</File>
 	<File>UNITS\SPACE\CRUISER\UNITS_SPACE_REBEL_MC40.xml</File>
 	<File>UNITS\SPACE\CRUISER\UNITS_SPACE_STRIKE.xml</File>
+	<File>UNITS\SPACE\Cruiser\UNITS_SPACE_EIDOLON.XML</File>
+	<File>UNITS\SPACE\Cruiser\UNITS_SPACE_INTERDICTOR_STRIKE.XML</File>
 	<File>UNITS\SPACE\CRUISER\UNITS_SPACE_DREADNOUGHT_E.xml</File>
+	<File>UNITS\HERO\Units_Hero_Bel_Iblis.XML</File>
+	<File>UNITS\SPACE\Cruiser\UNITS_SPACE_IMPERIAL_SUPPORT_CRUISER.XML</File>
+	<File>UNITS\SPACE\Cruiser\UNITS_SPACE_NEUTRON_STAR.XML</File>
 	<File>UNITS\SPACE\CRUISER\UNITS_SPACE_ACCLAMATOR.XML</File>
 	<File>UNITS\SPACE\CRUISER\UNITS_SPACE_TONFALK.XML</File>
 	<File>UNITS\SPACE\CRUISER\UNITS_SPACE_VINDICATOR.XML</File>
@@ -156,11 +182,17 @@
 	<File>UNITS\SPACE\LIGHT_CAPITAL\UNITS_SPACE_GLADIATOR.XML</File>
 	<File>UNITS\SPACE\LIGHT_CAPITAL\Units_Space_VENATOR.XML</File>
 	<File>UNITS\SPACE\LIGHT_CAPITAL\Units_Space_Victory_I.XML</File>
+	<File>UNITS\SPACE\Light_Capital\Units_Space_Procursator.xml</File>
+	<File>UNITS\SPACE\FIGHTERS\UNITS_SPACE_EMPIRE_MISSILE_BOAT.XML</File>
+	<File>UNITS\SPACE\FIGHTERS\UNITS_SPACE_EMPIRE_PREYBIRD.XML</File>
 	<File>UNITS\SPACE\LIGHT_CAPITAL\Units_Space_Dauntless.XML</File>
+	<File>UNITS\SPACE\Light_Capital\Units_Space_Bothan_Heavy_Assault_Cruiser.xml</File>
 
 	<!-- Capital Ships -->
 	<File>UNITS\SPACE\CAPITAL\Units_Space_Invincible.Xml</File>
 	<File>UNITS\SPACE\CAPITAL\UNITS_SPACE_STAR_DESTROYER.XML</File>
+	<File>UNITS\SPACE\Capital\Units_Space_Resurgent.xml</File>
+	<File>UNITS\SPACE\Capital\Units_Space_Praetor.xml</File>
 	<File>UNITS\SPACE\CAPITAL\UNITS_SPACE_STAR_DESTROYER_II.XML</File>
 	<File>UNITS\SPACE\CAPITAL\UNITS_SPACE_TECTOR_STAR_DESTROYER.XML</File>
 
@@ -172,6 +204,8 @@
 	<File>UNITS\HERO\Units_Hero_Kaine.xml</File>
 	<File>UNITS\HERO\Units_Hero_Isard.xml</File>
 	<File>UNITS\HERO\Units_Hero_Harrsk.xml</File>
+	<File>UNITS\HERO\Units_Hero_Teradoc.XML</File>
+	<File>UNITS\HERO\Units_Hero_Zsinj.XML</File>
 
 
 
@@ -182,6 +216,7 @@
 
 	<File>Units_Hero_Empire_Thrawn.xml</File>
 	<File>Units_Space_Empire_Executor.xml</File>
+	<File>UNITS\SPACE\Capital\Units_Space_MandatorIV.xml</File>
 	
 	<File>Units_Land_Empire_DarkTroopers.xml</File>
 	<File>Units_Land_Empire_Lancet.xml</File>
@@ -195,6 +230,7 @@
 	<File>Units_Hero_Rebel_Yoda.xml</File>
 	<File>Units_Hero_Rebel_LukeSkywalker.xml</File>
 	<File>Units_Hero_Rebel_Gargantuan.xml</File>
+	<File>UNITS\LAND\UNITS_LAND_GARGANTUAN.XML</File>
 	<File>Units_Hero_Rebel_Rogue_Squadron.xml</File>
 
 	<File>Units_Land_Rebel_Gallofree_HTT.xml</File>
@@ -258,8 +294,14 @@
 	<File>Mobile_Defense_Units.XML</File>
 	<File>Multiplayer_Structure_Markers.XML</File>
 	<File>UpgradeObjects_Underworld.XML</File>
+	<File>UpgradeObjects_Factions.xml</File>
+	<File>UpgradeObjects_Research.xml</File>
 	<File>Corruption_Special_Units.XML</File>
 
 
 
+	<!-- Zsinj -->
+	<!-- Maldrood -->
+	<!-- Eriadu -->
+	<File>UNITS\HERO\Units_Hero_Delvardus.XML</File>	<!-- after UNITS_SPACE_STAR_DESTROYER: variant of Eriadu_Praetor_Battlecruiser -->
 </Game_Object_Files>

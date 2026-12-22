@@ -525,11 +525,13 @@
 	<!-- Tyber's Flagship  -->
 
 	<UniqueUnit Name="The_Peacebringer">
+		<Population_Value>6</Population_Value>
 
 		<Variant_Of_Existing_Type>Krayt_Class_Destroyer</Variant_Of_Existing_Type>
+		<Build_Cost_Credits>12295</Build_Cost_Credits>
 
 		<Text_ID>TEXT_HERO_PEACEBRINGER</Text_ID>
-		<Encyclopedia_Text> TEXT_TOOLTIP_PEACEBRINGER </Encyclopedia_Text>
+		<Encyclopedia_Text>TEXT_TOOLTIP_PEACEBRINGER TEXT_FIGHTERS_DIVIDER TEXT_FIGHTERS_HEADER TEXT_FIGHTERS_STARVIPER_SQUADRON_2_8</Encyclopedia_Text>
 		<Encyclopedia_Unit_Class> TEXT_ENCYCLOPEDIA_CLASS_CRIMELORD </Encyclopedia_Unit_Class>
 
 		<Space_Model_Name>Uv_Aggressor_Merciless.ALO</Space_Model_Name>
@@ -567,10 +569,10 @@
 			HP_KRAYT_TURBOLASER_RIGHT_1,
 			HP_KRAYT_TURBOLASER_RIGHT_2,
 			HP_KRAYT_TURBOLASER_RIGHT_3,
-			HP_KRAYT_TRACTOR_DUMMY,
+			<!-- HP_KRAYT_TRACTOR_DUMMY: decorative, needs HP_trac_00_bone which the Aggressor models don't have -->
 			HP_KRAYT_ENGINES_1,
-			HP_KRAYT_ENGINES_2
-			HP_Krayt_Fighter_Bay_00,
+			HP_KRAYT_ENGINES_2,
+			HP_Krayt_Fighter_Bay_00
 		</HardPoints>
 
 		<SFXEvent_Select>Unit_Select_Tyber_Zann_Space</SFXEvent_Select>
@@ -614,7 +616,7 @@
 		<Score_Cost_Credits> 50000 </Score_Cost_Credits>
 
 		<!--<MULTIPLAYER SKIRMISH VALUES BEGIN>-->
-		<Tactical_Build_Cost_Multiplayer>5800</Tactical_Build_Cost_Multiplayer>
+		<Tactical_Build_Cost_Multiplayer>12295</Tactical_Build_Cost_Multiplayer>
 		<Tactical_Build_Time_Seconds>20</Tactical_Build_Time_Seconds>
 		<Tactical_Build_Prerequisites />
 		<Tactical_Production_Queue>Tactical_Units</Tactical_Production_Queue>
@@ -641,7 +643,7 @@
              <GUI_Activated_Ability_Name>Stealth_Peacebringer</GUI_Activated_Ability_Name> 
              <Recharge_Seconds>10.0</Recharge_Seconds>
              <Expiration_Seconds>180.0</Expiration_Seconds>
-             <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+             <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
              <SFXEvent_GUI_Unit_Ability_Activated>Unit_Cloak_Tyber_Zann</SFXEvent_GUI_Unit_Ability_Activated>
          </Unit_Ability>
       
@@ -654,7 +656,7 @@
                 <Stealth_Color>255, 255, 255, 255</Stealth_Color>
                 <Stealth_Transition_Time>.3</Stealth_Transition_Time>
                 <SFXEvent_Activate>Unit_Lightsaber_Projectile_Block</SFXEvent_Activate>
-                <Must_Be_Bought_On_Black_Market>Yes</Must_Be_Bought_On_Black_Market>
+                <Must_Be_Bought_On_Black_Market>No</Must_Be_Bought_On_Black_Market>
 			</Stealth_Ability>
 
 			<Combat_Bonus_Ability Name="Tyber_Zann_Combat_Bonus">

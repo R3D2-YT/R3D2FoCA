@@ -70,7 +70,7 @@
 		*
 		(1 - Variable_Target.Type.IsType {Parameter_Type = "Skirmish_Build_Pad"
 											,Parameter_Type = "Rebel_Build_Pad" 
-											,Parameter_Type = "Empire_Build_Pad"
+											,Parameter_Type = "Empire_Build_Pad", Parameter_Type = "Warlord_Build_Pad"
 											,Parameter_Type = "Underworld_Build_Pad"
 											,Parameter_Type = "Rebel_Build_Pad_Offensive"
 											,Parameter_Type = "Empire_Build_Pad_Offensive"
@@ -89,15 +89,15 @@
 			(Function_Num_Refineries.Evaluate > 0)
 			*
 			(Variable_Target.Type.IsType {Parameter_Type = "Power_Generator_R_Build_Pad"
-												,Parameter_Type = "Power_Generator_E_Build_Pad"})
+												,Parameter_Type = "Power_Generator_E_Build_Pad", Parameter_Type = "Power_Generator_Warlord_Build_Pad"})
 			+
 			(1.0 - Function_Skirmish_Upgrade_Tech.Evaluate)
 			*
 			(30 * (Variable_Target.Location.EnemyForce == 0.0))
 			-
 			10 * (Variable_Target.Type.IsType {Parameter_Type = "Communications_Array_R_Build_Pad"
-												,Parameter_Type = "Communications_Array_E_Build_Pad"
-												,Parameter_Type = "E_Ground_Research_Facility_Build_Pad"
+												,Parameter_Type = "Communications_Array_E_Build_Pad", Parameter_Type = "Communications_Array_Warlord_Build_Pad"
+												,Parameter_Type = "E_Ground_Research_Facility_Build_Pad", Parameter_Type = "Warlord_Research_Facility_Build_Pad"
 												,Parameter_Type = "R_Ground_Research_Facility_Build_Pad"})
 		)
 		*
@@ -109,10 +109,10 @@
 		*
 		(1 - Function_Is_Saving_For_Refineries_Land.Evaluate)
 		*
-		(1 - Variable_Target.Type.IsType {Parameter_Type = "E_Ground_Barracks_Build_Pad",
+		(1 - Variable_Target.Type.IsType {Parameter_Type = "E_Ground_Barracks_Build_Pad", Parameter_Type = "Warlord_Barracks_Build_Pad",
 											Parameter_Type = "R_Ground_Barracks_Build_Pad",
 											Parameter_Type = "U_Ground_Merc_Outpost_Build_Pad",
-											Parameter_Type = "Imperial_Command_Center_Build_Pad",
+											Parameter_Type = "Imperial_Command_Center_Build_Pad", Parameter_Type = "Warlord_Command_Center_Build_Pad",
 											Parameter_Type = "Rebel_Command_Center_Build_Pad",
 											Parameter_Type = "Underworld_Palace_Build_Pad"})
 		*
@@ -122,7 +122,7 @@
 	<Tactical_Multiplayer_Should_Build_Barracks>
 		Function_Tactical_Multiplayer_Should_Build_Structure_Generic_Land.Evaluate
 		*
-		Variable_Target.Type.IsType {Parameter_Type = "E_Ground_Barracks_Build_Pad",
+		Variable_Target.Type.IsType {Parameter_Type = "E_Ground_Barracks_Build_Pad", Parameter_Type = "Warlord_Barracks_Build_Pad",
 										Parameter_Type = "R_Ground_Barracks_Build_Pad",
 										Parameter_Type = "U_Ground_Merc_Outpost_Build_Pad"}
 		*
@@ -136,7 +136,7 @@
 		*
 		Function_Tactical_Multiplayer_Should_Build_Structure_Generic_Land.Evaluate
 		*
-		Variable_Target.Type.IsType {Parameter_Type = "Imperial_Command_Center_Build_Pad",
+		Variable_Target.Type.IsType {Parameter_Type = "Imperial_Command_Center_Build_Pad", Parameter_Type = "Warlord_Command_Center_Build_Pad",
 										Parameter_Type = "Rebel_Command_Center_Build_Pad",
 										Parameter_Type = "Underworld_Palace_Build_Pad"}
 	</Tactical_Multiplayer_Should_Build_Command_Center>
@@ -172,9 +172,9 @@
 		(Function_Num_Open_Land_Econ_Structure_Build_Locations.Evaluate > 0)
 		*
 		(4 > Variable_Self.TacticalBuiltStructureCount{Parameter_Type = "Rebel_Mineral_Processor"
-														,Parameter_Type = "Empire_Mineral_Processor"
+														,Parameter_Type = "Empire_Mineral_Processor", Parameter_Type = "Warlord_Mineral_Processor"
 														,Parameter_Type = "Underworld_Mineral_Processor"
-														,Parameter_Type = "Skirmish_Ground_Mining_Facility_E"
+														,Parameter_Type = "Skirmish_Ground_Mining_Facility_E", Parameter_Type = "Skirmish_Ground_Mining_Facility_Warlord"
 														,Parameter_Type = "Skirmish_Ground_Mining_Facility_R"
 														,Parameter_Type = "Skirmish_Ground_Mining_Facility_U"})
 		*
@@ -186,9 +186,9 @@
 
 	<Num_Refineries>
 		Variable_Self.TacticalBuiltStructureCount{Parameter_Type = "Rebel_Mineral_Processor"
-													,Parameter_Type = "Empire_Mineral_Processor"
+													,Parameter_Type = "Empire_Mineral_Processor", Parameter_Type = "Warlord_Mineral_Processor"
 													,Parameter_Type = "Underworld_Mineral_Processor"
-													,Parameter_Type = "Skirmish_Ground_Mining_Facility_E"
+													,Parameter_Type = "Skirmish_Ground_Mining_Facility_E", Parameter_Type = "Skirmish_Ground_Mining_Facility_Warlord"
 													,Parameter_Type = "Skirmish_Ground_Mining_Facility_R"
 													,Parameter_Type = "Skirmish_Ground_Mining_Facility_U"}
 	</Num_Refineries>
@@ -246,10 +246,10 @@
 		(
 			Function_Should_Burn_Units_Land.Evaluate
 			+
-			(Variable_Self.TacticalBuiltStructureCount {Parameter_Type = "Skirmish_Ground_Mining_Facility_E", 
+			(Variable_Self.TacticalBuiltStructureCount {Parameter_Type = "Skirmish_Ground_Mining_Facility_E", Parameter_Type = "Skirmish_Ground_Mining_Facility_Warlord", 
 														Parameter_Type = "Skirmish_Ground_Mining_Facility_R",
 														Parameter_Type = "Skirmish_Ground_Mining_Facility_U",
-														Parameter_Type = "Empire_Mineral_Processor", 
+														Parameter_Type = "Empire_Mineral_Processor", Parameter_Type = "Warlord_Mineral_Processor", 
 														Parameter_Type = "Rebel_Mineral_Processor",
 														Parameter_Type = "Underworld_Mineral_Processor"} >= 1)	
 			*
@@ -319,11 +319,11 @@
 	We've ever reached a point where we managed to upgrade tech (don't want to regress and build low level infantry late game when we have other options)
 	-->
 	<Is_Initial_Skirmish_State_Established>
-		Variable_Self.HasUnit {Parameter_Type = "E_Ground_Barracks", 
+		Variable_Self.HasUnit {Parameter_Type = "E_Ground_Barracks", Parameter_Type = "Warlord_Barracks", 
 								Parameter_Type = "R_Ground_Barracks", 
 								Parameter_Type = "U_Ground_Barracks"}
 		*
-		Variable_Self.HasUnit {Parameter_Type = "Imperial_Command_Center", 
+		Variable_Self.HasUnit {Parameter_Type = "Imperial_Command_Center", Parameter_Type = "Warlord_Command_Center", 
 								Parameter_Type = "Rebel_Command_Center",
 								Parameter_Type = "U_Ground_Palace"}
 		*
@@ -384,7 +384,7 @@
 	<Skirmish_Needs_Magic_Cash_Drop_Land>
 		50.0
 		*
-		Variable_Self.HasUnit {Parameter_Type = "Imperial_Command_Center", 
+		Variable_Self.HasUnit {Parameter_Type = "Imperial_Command_Center", Parameter_Type = "Warlord_Command_Center", 
 								Parameter_Type = "Rebel_Command_Center",
 								Parameter_Type = "U_Ground_Palace"}
 		*

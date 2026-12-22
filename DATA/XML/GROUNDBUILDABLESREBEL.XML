@@ -136,6 +136,7 @@
 	<GroundBuildable Name="UC_Rebel_Buildable_Repair_Facility">
 
 		<Variant_Of_Existing_Type> UC_Rebel_Buildable_Abstract_Type </Variant_Of_Existing_Type>
+		<Affiliation>Rebel, Independant</Affiliation>
 
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>TEXT_TOOLTIP_REP_TURRET</Encyclopedia_Text>
@@ -172,6 +173,7 @@
 	<GroundBuildable Name="UC_Rebel_Buildable_Bacta_Tank">
 
 		<Variant_Of_Existing_Type> UC_Rebel_Buildable_Abstract_Type </Variant_Of_Existing_Type>
+		<Affiliation>Rebel, Independant</Affiliation>
 
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>TEXT_TOOLTIP_HEAL_TURRET</Encyclopedia_Text>
@@ -197,6 +199,7 @@
 	<GroundBuildable Name="UC_Rebel_Buildable_Anti_Aircraft_Turret">
 
 		<Variant_Of_Existing_Type> UC_Rebel_Buildable_Abstract_Type </Variant_Of_Existing_Type>
+		<Affiliation>Rebel, Independant</Affiliation>
 
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_TURRET</Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>TEXT_TOOLTIP_AA_TURRET</Encyclopedia_Text>
@@ -225,6 +228,7 @@
 	<GroundBuildable Name="UC_Rebel_Buildable_Anti_Infantry_Turret">
 
 		<Variant_Of_Existing_Type> UC_Rebel_Buildable_Abstract_Type </Variant_Of_Existing_Type>
+		<Affiliation>Rebel, Independant</Affiliation>
 
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_TURRET</Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>TEXT_TOOLTIP_AI_TURRET</Encyclopedia_Text>
@@ -256,6 +260,7 @@
 	<GroundBuildable Name="UC_Rebel_Buildable_Anti_Vehicle_Turret">
 
 		<Variant_Of_Existing_Type> UC_Rebel_Buildable_Abstract_Type </Variant_Of_Existing_Type>
+		<Affiliation>Rebel, Independant</Affiliation>
 
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_TURRET</Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>TEXT_TOOLTIP_AV_TURRET</Encyclopedia_Text>
@@ -286,6 +291,7 @@
 	<GroundBuildable Name="UC_Rebel_Buildable_Sensor_Node">
 
 		<Variant_Of_Existing_Type> UC_Rebel_Buildable_Abstract_Type </Variant_Of_Existing_Type>
+		<Affiliation>Rebel, Independant</Affiliation>
 
 		<Encyclopedia_Unit_Class>TEXT_ENCYCLOPEDIA_CLASS_STRUCTURE</Encyclopedia_Unit_Class>
 		<Encyclopedia_Text>TEXT_TOOLTIP_SENSOR_NODE</Encyclopedia_Text>

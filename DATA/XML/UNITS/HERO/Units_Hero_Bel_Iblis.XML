@@ -1,0 +1,22 @@
+<?xml version="1.0"?>
+<!-- Peregrine: Garm Bel Iblis's Dreadnought heavy cruiser. Named hero version of the Dreadnought
+     (Rebel model), replacing his old Gargantuan hero team. Spawned by story/starting forces, so it can't be built. -->
+<Peregrine_Data>
+
+	<SpaceUnit Name="Peregrine">
+		<Variant_Of_Existing_Type>Dreadnought_No_Fighters</Variant_Of_Existing_Type>
+		<Text_ID>TEXT_UNIT_PEREGRINE</Text_ID>
+		<Encyclopedia_Text> TEXT_TOOLTIP_PEREGRINE </Encyclopedia_Text>
+		<Icon_Name>i_button_RI_garm_bel.tga</Icon_Name>
+		<Space_Model_Name>Nv_DreadnaughtHeavyCruiser_Rebel.alo</Space_Model_Name>
+		<Affiliation>Rebel</Affiliation>
+		<Tech_Level>99</Tech_Level>
+		<Is_Named_Hero>Yes</Is_Named_Hero>
+		<SFXEvent_Select>Unit_Select_Gargantuan</SFXEvent_Select>
+		<SFXEvent_Move>Unit_Move_Gargantuan</SFXEvent_Move>
+		<SFXEvent_Fleet_Move>Unit_Fleet_Move_Gargantuan</SFXEvent_Fleet_Move>
+		<SFXEvent_Attack>Unit_Attack_Gargantuan</SFXEvent_Attack>
+		<SFXEvent_Guard>Unit_Guard_Gargantuan</SFXEvent_Guard>
+	</SpaceUnit>
+
+</Peregrine_Data>
